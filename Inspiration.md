@@ -34,7 +34,8 @@
 * [Grids galore! ](https://github.com/b2renger/p5js_patterns) Experiments with p5js on pattern, generative and grid design - Feb 13, 2020
 
 ### Visualization
-* [One Perfect Cube](http://www.florianjenett.de/one-perfect-cube/)
+* [Stranger Visions by Heather Dewey-Hagborg](https://deweyhagborg.com/projects/stranger-visions)
+* [One Perfect Cube by Florian Jenett](http://www.florianjenett.de/one-perfect-cube/)
 * [Nicholas Felton](http://feltron.com/)
 * [Wind Map](http://hint.fm/wind/)
 * [Fathom Information Design](http://fathom.info/)
