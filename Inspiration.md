@@ -8,7 +8,7 @@
 
 ### Processing / p5.js
 * [Processing Examples](https://processing.org/examples) <!-- * [Processing Exhibition](http://processing.org/exhibition/) -->
-* [p5.js Gallery](https://p5js.org/showcase/)
+* [p5.js Showcase](https://showcase.p5js.org/) <!-- https://p5js.org/showcase -->
 * [p5.js Examples](https://p5js.org/examples/)
 * [p5art.tumblr.com](http://p5art.tumblr.com/)
 
