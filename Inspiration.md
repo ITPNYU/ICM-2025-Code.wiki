@@ -200,6 +200,9 @@
 * [This app knows how you feel — from the look on your face](https://youtu.be/o3VwYIazybI)
 * [social turkers: crowdsourced dating](http://socialturkers.com/), Lauren Lee McCarthy
 
+### AI Art
+* [In the age of AI art, what can originality look like?](https://www.ted.com/talks/eileen_isagon_skyers_in_the_age_of_ai_art_what_can_originality_look_like), Eileen Isagon Skyers 2023
+
 ### History
 
 * [genesis of the term "Computational Media" by Michael Mills](https://www.imillsie.com/nyu-itp)
