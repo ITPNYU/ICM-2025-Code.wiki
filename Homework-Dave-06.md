@@ -14,6 +14,7 @@
    - Write a blog post about how computation applies to *your* interests, **due 24 hours before the next class**.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2025-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
 
 * READ AND WATCH:
+   - Why everyone should learn to code. [Alejandro Piad Morffis](https://substack.com/@apiad)
    - Follow the **TO THE LESSON** Link:
       - Watch *before* HW: [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
       - Watch *after* HW: [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
