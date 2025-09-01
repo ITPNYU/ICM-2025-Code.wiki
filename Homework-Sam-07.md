@@ -8,10 +8,10 @@
 | | [Coding Lab](https://codinglab.itp.io/) |
 | | ICM Help Sessions TBD |
 
-# Homework Submission
-Homework is due at the start of class time.   
-You can submit homework [here](https://forms.gle/dj6errUB2sdpnda86)  
-You can view submitted homework here
+## Homework Submission
+Homework is due at the start of class time.
+* Submit homework [here](https://forms.gle/dj6errUB2sdpnda86)  
+* View past homework submissions here.
 
 # About
 ### Expectations & Class Manifesto
@@ -48,7 +48,7 @@ A typical week structure might look like:
     * Apply new material to the upcoming assignment
     * Write blog post documenting your progress
 
-## Use of Generative Artificial Intelligence (AI) Tools: 
+### Use of Generative Artificial Intelligence (AI) Tools: 
 For the first 7 weeks of this course I would highly encourage you to to _avoid_ using AI or any external tools (other than the p5 reference) in this class. We will cover effective use cases later in the semester, but you will find you can go much further executing your ideas when you have a solid understanding of the core coding techniques.   
   
 With this in mind:
