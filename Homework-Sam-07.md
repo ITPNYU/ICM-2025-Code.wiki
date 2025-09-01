@@ -1,16 +1,89 @@
 # Important Resources and Links
 
-| Office Hours |  |
+| Office Hours & Extra Help|  |
 | ----------- | ----------- |
-| Zoom: Friday 11:30 - 3:30 | Book [here](https://calendly.com/samanthaheckle/30min) |
-| In-person | By appt. Send an email. |
+| Sam Office Hours | Zoom: Friday 11:30 - 3:30. Book [here](https://calendly.com/samanthaheckle/30min) |
+|  | In-person: By appt. Email `sam.heckle@nyu.edu` |
+| On floor | [ITP Help Page](https://itp.nyu.edu/help/office-hours/) to find residents, staff, and faculty.|
+| | [Coding Lab](https://codinglab.itp.io/) |
+| | ICM Help Sessions TBD |
 
+# Homework Submission
+Homework is due at the start of class time.   
+You can submit homework [here](https://forms.gle/dj6errUB2sdpnda86)  
+You can view submitted homework here
 
-<details>
+# About
+### Expectations & Class Manifesto
+1. Be curious!
+    * What [questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions) are you asking? What do you not know? How can you find those answers?
+2. Practice!
+    * Learning to code takes time! You *will* have to do a lot of work outside of class to understand what is going on in the context of your own projects  
+3. Low Stress **NOT** Low Effort
+    * Did you learn something new? write it in your documentation!
+    * Did you struggle? write it in your documentation!
+    * Did you accomplish what you wanted? write it in your documentation!
+    * If you made a solid attempt and wrote documentation (via a blog post) you get credit.
+
+### Class Format
+
+Broadly – this is similar to a math class.
+
+You will be taught in class:  
+* syntax of how the coding language works
+* application of how to use the coding language in a broad sense
+
+Outside of class:  
+* practice the syntax
+* contextualize the content in your own projects
+
+A typical week structure might look like:  
+1. Review previous week’s assignment and questions
+2. Introduce new content
+3. Practice new content in class
+    * You should be following along the demos!
+4. Refresh and Apply:
+    * Review [Weekly ICM notes](https://github.com/ITPNYU/ICM-2025-Code?tab=readme-ov-file). This always includes extra videos / readings that might activate an interest not discussed in class. 
+    * Review in-class demos & slides
+    * Apply new material to the upcoming assignment
+    * Write blog post documenting your progress
+
+## Use of Generative Artificial Intelligence (AI) Tools: 
+For the first 7 weeks of this course I would highly encourage you to to _avoid_ using AI or any external tools (other than the p5 reference) in this class. We will cover effective use cases later in the semester, but you will find you can go much further executing your ideas when you have a solid understanding of the core coding techniques.   
+  
+With this in mind:
+* You MAY use AI in the initial stages of research, idea generation, and drafting.
+* You MAY use AI for language translation.
+* However, you MAY NOT not rely on AI output for significant portions of your final project form unless it is a necessary part of your project concept.
+* If you use AI at any stage in the creation of your project (including initial stages, idea generation, drafting, language translation, and final form), you must properly cite and disclose this use. This should include details on the specific tool and version used, as well as the nature of your usage (for example, in programming code, images, and/or text/writing).
+* Citation should reference both the platform and any creator (“style of”) names or references.
+* Please follow [this citation guide](https://guides.library.harvard.edu/c.php?g=1330621&p=10046069)
+* If you fail to disclose the use of AI, you will receive a 0 on the assignment.
+
+<details open>
 <summary>
 
 # Week 1
 
 </summary>
+
+## Outline
+* syllabus & intros
+* intro to coding
+* setup [p5.js web editor account](https://editor.p5js.org/)
+
+## Resources & Demos
+* [ICM Week 1 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/01_intro.md)
+* [Week 1 Worksheet](https://docs.google.com/document/d/1IlZGuLzdnrUZO75BkwIOVlWTEb5Zt9r5/edit?tab=t.0#heading=h.gjdgxs)
+
+## Assignment
+- [ ] Create an external blog (wordpress, notion, google docs, github repo, self-hosted (feel free to ask me about self-hosting!))
+- [ ] Create a drawing with 2D primitive shapes. Options to create a "self" portrait or a sketch of a beloved childhood pet. Shapes include – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. 
+- [ ] Write a blog post about how computation applies to your interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2025-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor? Did you post any issues to github?
+- [ ] Optional:
+    - [ ] Read: [The Critical Engineers Manifesto](https://criticalengineering.org/). Feel free to note any thoughts on this post or any other related readings in your aforementioned blog post.
+    - [ ] Watch: [Coding Train 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)
+        * option to read: [Getting Started with p5.js](https://www.amazon.com/Getting-Started-p5-js-Interactive-JavaScript/dp/1457186772), available for [free through NYU Libraries](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+
 
 </details>
