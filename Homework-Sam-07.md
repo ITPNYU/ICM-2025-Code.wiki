@@ -6,7 +6,7 @@
 |  | In-person: By appt. Email `sam.heckle@nyu.edu` |
 | On floor | [ITP Help Page](https://itp.nyu.edu/help/office-hours/) to find residents, staff, and faculty.|
 | | [Coding Lab](https://codinglab.itp.io/) |
-| | ICM Help Sessions TBD |
+| | ICM Help Sessions Tuesdays 3-4PM (Room 426) |
 
 ## Homework Submission
 Homework is due at the start of class time.
