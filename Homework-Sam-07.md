@@ -75,6 +75,10 @@ With this in mind:
 ## Resources & Demos
 * [ICM Week 1 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/01_intro.md)
 * [Week 1 Worksheet](https://docs.google.com/document/d/1IlZGuLzdnrUZO75BkwIOVlWTEb5Zt9r5/edit?tab=t.0#heading=h.gjdgxs)
+* [Slides](https://docs.google.com/presentation/d/1rvS37yEkWJ4-PibBc7rRZ1j32GyQMIL9N8XDB2VspdM/edit?usp=sharing)
+* [Demo](https://editor.p5js.org/samheckle/sketches/JgeWu_YqR)
+* [Curve Visualization](https://editor.p5js.org/samheckle/sketches/VIr36n9gq)
+* [Color Names](https://htmlcolorcodes.com/color-names/)
 
 ## Assignment
 - [ ] Create an external blog (wordpress, notion, google docs, github repo, self-hosted (feel free to ask me about self-hosting!))
