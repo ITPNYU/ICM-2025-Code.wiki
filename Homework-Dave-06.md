@@ -1,4 +1,7 @@
 # Week 1
+* Class Notes
+   - [Notes @ Notion](https://colonelpanix.notion.site/ICM-Fall-2025-Week-1-2631fa2e49d9812e881be83c0c6575eb?source=copy_link)
+
 * RESOURCES FROM CLASS:
    - [p5 Editor](https://editor.p5js.org/) 
    - [p5 Reference](https://p5js.org/reference/)
