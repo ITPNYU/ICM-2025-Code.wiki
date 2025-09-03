@@ -11,7 +11,7 @@
 ## Contents
 
 - [About Our Section](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#about-our-section)
-- [Week 1 • Sept 8 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-1--sept-3--introduction-and-drawing-in-p5js)
+- [Week 1 • Sept 8 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-1--sept-8--introduction-and-drawing-in-p5js)
 - Week 2 • Sept 15 • Animation with Variables
 - Week 3 • Sept 22 • Interaction with Conditionals
 - Week 4 • Sept 29 • Repetition with Loops
