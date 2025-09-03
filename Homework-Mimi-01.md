@@ -3,6 +3,7 @@
    - [p5 Editor](https://editor.p5js.org/) 
    - [p5 Reference](https://p5js.org/reference/)
    - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
+   - [Doomscrolling AI Articles](https://drive.google.com/drive/folders/1cPo3n0YWy2_Urc5XIwUewzmg34994w9T?usp=sharing)
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
