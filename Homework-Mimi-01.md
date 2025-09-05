@@ -29,3 +29,4 @@
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Kayla Shomar-Corbett -- [Self Portrait](https://editor.p5js.org/roxwav/sketches/tx_PNb7Gh)
