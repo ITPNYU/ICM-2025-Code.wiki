@@ -29,4 +29,4 @@
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Kayla Shomar-Corbett -- [intro to comp media -- week 1] (https://www.tumblr.com/kscitp?source=share) [Self Portrait](https://editor.p5js.org/roxwav/sketches/tx_PNb7Gh)
+   * Kayla Shomar-Corbett -- [intro to comp media week 1](https://www.tumblr.com/kscitp?source=share) [Self Portrait](https://editor.p5js.org/roxwav/sketches/tx_PNb7Gh)
