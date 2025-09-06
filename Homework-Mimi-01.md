@@ -23,6 +23,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
+- arjun -- no questions at the moment. 
 
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
@@ -30,3 +31,4 @@
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Kayla Shomar-Corbett -- [intro to comp media week 1](https://www.tumblr.com/kscitp?source=share) [Self Portrait](https://editor.p5js.org/roxwav/sketches/tx_PNb7Gh)
+* arjun -- [computational-interest blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/how-computation-applies-to-my-interests), [process-blog for sketch](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/self-portrait) , [self-portrait](https://editor.p5js.org/arjuncodes/sketches/6X2x2oCX5). 
