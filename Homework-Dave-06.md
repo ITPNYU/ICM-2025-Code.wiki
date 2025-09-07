@@ -33,4 +33,4 @@
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-1. Yuqin Guo   Blog: https://yuqinguoicm.addpotion.com/   Self Portrait: https://editor.p5js.org/yg3785/sketches/wXbETj4Dt
+1. Yuqin Guo   [Blog](https://yuqinguoicm.addpotion.com/), [Self Portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt)
