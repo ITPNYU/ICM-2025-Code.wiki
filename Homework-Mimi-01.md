@@ -25,6 +25,8 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - arjun -- no questions at the moment. 
    - Elisa -- How to change the position of "curve", for this function still a bit confused. Which when I create self portrait I wish can use "curve" to make hair or eyelashes.
+   - Cathy -- How to know where to put the control points on a bezier curve. It was hard for me to visualize where to put the control points and how to would affect the curve. 
+
 
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
