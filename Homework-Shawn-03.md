@@ -34,5 +34,5 @@
    * Richard(Qian) --  [1. FloorPlan Class on P5.Js - a practice of shapes](https://editor.p5js.org/ludwig.peking/sketches/fa0GZUDS6) AND [2. A ZOOG ](https://editor.p5js.org/ludwig.peking/sketches/MSNkYQemf) AND [BLOG/Github](https://github.com/ludwigpeking/ICMBlog2025_Richard_Qian_Li?tab=readme-ov-file)
    * Yuechen-- [My ICM Blog](https://www.notion.so/Welcome-to-ITP-ICM-Blog-266d824c4c32803196f1c4f2f2a54b5f?source=copy_link), [My 2D "Self Portrait" with My Plant and Dog](https://editor.p5js.org/YuechenLiu/sketches/zUP7AlUnc)
    * Minglu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Shentong Yu -- [Week 1 - My Interests & Self Portrait](https://www.notion.so/Week-1-My-Interests-Self-Portrait-266a9f1b920d80f58a56ecb82c4e8d96?source=copy_link), [I eat paaasta!](https://editor.p5js.org/sy2794/sketches/sqjL-5eXD) -- any other
+   * Shentong Yu -- [Week 1 - My Interests & Self Portrait](https://www.notion.so/Week-1-My-Interests-Self-Portrait-266a9f1b920d80f58a56ecb82c4e8d96?source=copy_link), [Self Portrait - I eat paaasta!](https://editor.p5js.org/sy2794/sketches/sqjL-5eXD)
 
