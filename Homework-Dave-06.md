@@ -25,7 +25,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - Name (optional) -- Question: Why is it that this is like this and that is like that?
+   - Yuqin Guo - Question:  I found the formula I used first could affect the rest formula. I tried using a “push()” or “pop()”, but they didn’t work. Why is that?
 
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
@@ -33,4 +33,3 @@
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
 1. Yuqin Guo   Blog: https://yuqinguoicm.addpotion.com/   Self Portrait: https://editor.p5js.org/yg3785/sketches/wXbETj4Dt
-Question:  I found the formula I used first could affect the rest formula. I tried using a “push()” or “pop()”, but they didn’t work. Why is that?
