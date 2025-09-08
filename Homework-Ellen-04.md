@@ -140,7 +140,7 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
 ### Examples
 
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
-- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/PV2BFVl6-)
+- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/e8AtoA_BQ)
 
 ### Assignment due the night before our next class
 
