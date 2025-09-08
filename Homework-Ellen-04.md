@@ -6,7 +6,7 @@
 | Student Hours  | Fri 1:30pm – 3:30pm [Sign up here](https://calendar.google.com/calendar/u/0/appointments/AcZssZ2nxjeYXV4KB9fwbbOC8YwHfwNY-TVN4s0voJk=)|
 | Support | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help, starts 9/22)<br>[How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 | ICM Help Sessions  | Tue 3:00pm - 4:00pm @ Room 426 | 
-| Additional Materials  | [Submit creative assignments](https://forms.gle/WrB5sQN4ogA9mPqf6)<br>[Assignment responses](https://docs.google.com/spreadsheets/d/1rps1o5-mhHQNy4qI1sON9-EWYc8fL9QG4v5e7z6nJCc/edit?resourcekey=&gid=158820014#gid=158820014)<br>[Our Miro board](https://tinyurl.com/icm25-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2025-Code)<br>p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>Patt Vira's [Make Art with Code](https://www.youtube.com/@pattvira)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Jack B. Du's [My Coding Show](https://www.youtube.com/@mycodingshow)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
+| Additional Materials  | [Submit creative assignments](https://forms.gle/WrB5sQN4ogA9mPqf6)<br>[Assignment responses](https://docs.google.com/spreadsheets/d/1rps1o5-mhHQNy4qI1sON9-EWYc8fL9QG4v5e7z6nJCc/edit?gid=158820014#gid=158820014)<br>[Our Miro board](https://tinyurl.com/icm25-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2025-Code)<br>p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>Patt Vira's [Make Art with Code](https://www.youtube.com/@pattvira)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Jack B. Du's [My Coding Show](https://www.youtube.com/@mycodingshow)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
 
 ## Contents
 
@@ -79,7 +79,7 @@ sketch, and answer these questions to complete the assignment:
 Submit the creative assignments using [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6)*.
 
 A big part of learning at ITP is learning from each other. Here is the spreadsheet with [everyone's
-responses](https://docs.google.com/spreadsheets/d/1qtVp1xLcHFJ0wyZUXnUL8BtITQ3GSK8yYBRXgPOB0J4/edit?gid=982036120#gid=982036120)*.
+responses](https://docs.google.com/spreadsheets/d/1rps1o5-mhHQNy4qI1sON9-EWYc8fL9QG4v5e7z6nJCc/edit?gid=158820014#gid=158820014)*.
 
 *Log in to your NYU account to access the document.
 
