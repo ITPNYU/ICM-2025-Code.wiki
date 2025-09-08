@@ -37,4 +37,4 @@
    * arjun -- [computational-interest blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/how-computation-applies-to-my-interests), [process-blog for sketch](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/self-portrait) , [self-portrait](https://editor.p5js.org/arjuncodes/sketches/6X2x2oCX5). 
    * Elisa -- [Computing respones / Interest and Portrait process](https://www.figma.com/design/i2E2bAGSQRbZGulFJwiYjp/Comp-Media?node-id=0-1&t=pUSHcQm9lndOwBrS-1)
    * Jua -- [Week 1.] (https://www.notion.so/Intro-to-Comp-Media-2676da1aec6280b7a155e05efa2eb6b7), [self-portrait] (https://editor.p5js.org/Juakimmie/sketches/8d2fmTHjz)
-
+   * Yuning Chen(Raven) --[computational interest blog](https://www.notion.so/How-computation-applies-to-my-interests-26742ee31e9d81feb67ddc5cbba54f95?source=copy_link),[self-portrait](https://editor.p5js.org/Raven2950/sketches/8rmbGSYyG)
