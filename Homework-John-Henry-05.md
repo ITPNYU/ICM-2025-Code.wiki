@@ -2,6 +2,60 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 - [Week 1 • Sept 8 • Introduction and Drawing in p5.js](#week-1--sept-8--introduction-and-drawing-in-p5js)
 
+# About
+
+- [words from Sam](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Sam-07#about)
+
+### Expectations & Class Manifesto
+
+1. Be curious!
+   - What [questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions) are you asking? What do you not know? How can you find those answers?
+2. Practice!
+   - Learning to code takes time! You _will_ have to do a lot of work outside of class to understand what is going on in the context of your own projects
+3. Low Stress **NOT** Low Effort
+   - Did you learn something new? write it in your documentation!
+   - Did you struggle? write it in your documentation!
+   - Did you accomplish what you wanted? write it in your documentation!
+   - If you made a solid attempt and wrote documentation (via a blog post) you get credit.
+
+### Class Format
+
+You will be taught in class:
+
+- syntax of how the coding language works
+- application of how to use the coding language in a broad sense
+
+Outside of class:
+
+- practice the syntax
+- contextualize the content in your own projects
+
+A typical week structure might look like:
+
+1. Review previous week’s assignment and questions
+2. Introduce new content
+3. Practice new content in class
+   - You should be following along the demos!
+4. Refresh and Apply:
+   - Review [Weekly ICM notes](https://github.com/ITPNYU/ICM-2025-Code?tab=readme-ov-file). This always includes extra videos / readings that might activate an interest not discussed in class.
+   - Review in-class demos & slides
+   - Apply new material to the upcoming assignment
+   - Write blog post documenting your progress
+
+### Use of Generative Artificial Intelligence (AI) Tools:
+
+For the first 7 weeks of this course I would highly encourage you to to _avoid_ using AI or any external tools (other than the p5 reference) in this class. We will cover effective use cases later in the semester, but you will find you can go much further executing your ideas when you have a solid understanding of the core coding techniques.
+
+With this in mind:
+
+- You MAY use AI in the initial stages of research, idea generation, and drafting.
+- You MAY use AI for language translation.
+- However, you MAY NOT not rely on AI output for significant portions of your final project form unless it is a necessary part of your project concept.
+- If you use AI at any stage in the creation of your project (including initial stages, idea generation, drafting, language translation, and final form), you must properly cite and disclose this use. This should include details on the specific tool and version used, as well as the nature of your usage (for example, in programming code, images, and/or text/writing).
+- Citation should reference both the platform and any creator (“style of”) names or references.
+- Please follow [this citation guide](https://guides.library.harvard.edu/c.php?g=1330621&p=10046069)
+- If you fail to disclose the use of AI, you will receive a 0 on the assignment.
+
 ## Support
 
 - [My Office Hours](https://calendar.app.google/5nCCZmxPQipKhbPP8)
@@ -19,13 +73,18 @@ All assignments are **due the night before class**
 
 - [ICM s5 2025 Class Notes](https://docs.google.com/document/d/1OhhucyvKpaS5eRqpO5FPzSTSAld6mvoOBBjZOhSq5OQ/edit?usp=sharing)
 
-## Sketches from class
+## My Sketches from class
 
 [My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
 
+<details open>
+<summary>
+
 ## Week 1 • Sept 8 • Introduction and Drawing in p5.js
 
-### [Week 1 Slides]()
+</summary>
+
+### [Week 1 Slides](https://docs.google.com/presentation/d/1SeLaNyFD4lnMVN_Fv-TAr9IUO2VrbVDMjfHkUBQjoJQ/edit?slide=id.p#slide=id.p)
 
 ### In class:
 
@@ -109,5 +168,7 @@ All assignments are **due the night before class**
   - genesis of Scratch programming environment and mention of my Lingo programming language.
 
   - time: ~40min
+
+</details>
 
 ---
