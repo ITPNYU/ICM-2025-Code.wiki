@@ -38,6 +38,6 @@
    * Kurt Qian -- [First time with p5.js](https://www.notion.so/ICM-Sep7-First-Time-With-P5-2671cbe4702a80fc8b44ff16660fab7c), [me](https://editor.p5js.org/kurtqian2002/sketches/3X3P3ECel)
    * Minglu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Shentong Yu -- [Week 1 - My Interests & Self Portrait](https://www.notion.so/Week-1-My-Interests-Self-Portrait-266a9f1b920d80f58a56ecb82c4e8d96?source=copy_link), [Self Portrait - I eat paaasta!](https://editor.p5js.org/sy2794/sketches/sqjL-5eXD)
-   * Minami Matsumoto -- [Week 1](Link to Blog Post), [Self Portrait](https://editor.p5js.org/mm14264/sketches/2XLoAFxQ8)
+   * Minami Matsumoto -- [Week 1](https://www.notion.so/Minami-ICM-268771e09b35803fb854c2f9fa6cf4e1?source=copy_link), [Self Portrait](https://editor.p5js.org/mm14264/sketches/2XLoAFxQ8)
 
 
