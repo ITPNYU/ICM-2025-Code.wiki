@@ -111,4 +111,65 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
 
 ## Week 1 • Sept 8 • Introduction and Drawing in p5.js
 
-Coming soon!
+- Welcome! and introductions
+- Course overview
+- What is p5.js (p5)?
+- p5 web editor
+- p5 functions
+- On learning to code (and AI)
+- Syllabus, schedule, assignment
+- What can we do with creative coding?
+
+### Resources
+
+- [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/01_intro.md)
+- [Learning to Learn (to
+  program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/)
+  by Paul Curzon
+- [Digital Color
+  Meter](https://support.apple.com/guide/digital-color-meter/welcome/mac) on
+  Macs
+- Drawing arcs and curves
+  - [p5 Learn: Arcs and Curves](https://archive.p5js.org/learn/curves.html)
+  - [How to Draw Arcs in p5.js](https://www.youtube.com/watch?v=IWLpIJMVRtg)
+  - Sam Heckle's [Drawing curves in p5 visualization
+    tool](https://editor.p5js.org/samheckle/sketches/VIr36n9gq)
+  - Allison Parrish's [`quadraticVertex()`](https://editor.p5js.org/allison.parrish/sketches/HysPl9FT7) and [`bezier()`](https://editor.p5js.org/allison.parrish/sketches/H1QQ3Nt67) demos
+  - Programming Design Systems [curve animations](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l) (scroll down)
+
+### Examples
+
+- HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/PV2BFVl6-)
+
+### Assignment due the night before our next class
+
+- DO (if you haven't already)
+  - Complete a *very quick* [pre-class survey](https://forms.gle/a37eFd3BRQ4aXDxf6) (NYU login required) to tell me a little bit about yourself.
+  - Create a [p5 web editor](https://editor.p5js.org/) account.
+  - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
+- WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr 20min
+- PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1mW6skxHhBzQl2LVOxWNKxVCjfeV4GvuzhU0J-moF7yY/edit?tab=t.0)
+- CREATE • SELF-PORTRAIT
+  - Draw a simple “self-portrait” with a pen/pencil on paper.
+  - Then, try your best to recreate it in code using p5.
+  - Think about what a self-portrait means to you. Is it a depiction of what you
+    look like? A bridge between your private and public regard? Or a collection
+    of your lived experiences?
+  - Consult the [p5 Reference](https://p5js.org/reference/).
+  - Add comments to your code to describe the different parts.
+  - Reflect a little on the process: How did it feel to translate an idea into
+    code? What’s the difference between sketching something with pen and paper,
+    and drawing with code?
+  - Submit your documentation on [our homework
+    form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+  - Here is Ellen's example: [self portrait
+    drawing](https://drive.google.com/file/d/1G33PzRp-B7pwe8BCDANxM5Q6OfmzBt5n/view?usp=drive_link)
+    | [self portrait p5 sketch](https://editor.p5js.org/enickles/sketches/BebCG6qZB)
+- WATCH (AFTER EXERCISES)
+  - [Coding Train Videos
+    2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about variables, `random()`, and `map()` ~1hr
+  - Optional:
+    [Variable](https://www.pattvira.com/intro-to-creative-coding/variable) by
+    Patt Vira ~9min
