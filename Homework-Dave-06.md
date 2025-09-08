@@ -37,4 +37,4 @@
 1. Yuqin Guo   [Blog](https://yuqinguoicm.addpotion.com/week-1), [Self Portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt)
 2. Olivia -- [Week 1 Reflect](https://file.notion.so/f/f/4a2c4b45-4b26-8162-a09d-0003e7331f94/f6f72d60-51be-42db-85b5-d20ef88c04ef/week1.pdf?table=block&id=268c4b45-4b26-8097-84fa-f5b4971a9b51&spaceId=4a2c4b45-4b26-8162-a09d-0003e7331f94&expirationTimestamp=1757368800000&signature=ohfGs1miMuGs6R_nVCtpwdDAB3d78nNvY5Rn9loJm30&downloadName=week1.pdf), [self portrait](https://editor.p5js.org/olibiabi/sketches/SwVzY0d3x) 
 3. Haoyu_Wang -- https://www.haoyu15.com/services-6, https://editor.p5js.org/Wh1earn/sketches/1r-OWX6-d
-4.Merma MA -- [Blog] (https://www.notion.so/ICM-Week-1-Homework-2630f38a654280209b03fbfcfbbb3d7d?source=copy_link) [Self Portrait](https://editor.p5js.org/Merma/sketches/FLgTZbW2J)
+4.Merma MA -- [Blog](https://www.notion.so/ICM-Week-1-Homework-2630f38a654280209b03fbfcfbbb3d7d?source=copy_link) [Self Portrait](https://editor.p5js.org/Merma/sketches/FLgTZbW2J)
