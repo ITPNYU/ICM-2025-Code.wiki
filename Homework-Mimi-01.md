@@ -26,6 +26,7 @@
    - arjun -- no questions at the moment. 
    - Elisa -- How to change the position of "curve", for this function still a bit confused. Which when I create self portrait I wish can use "curve" to make hair or eyelashes.
    - Cathy -- How to know where to put the control points on a bezier curve. It was hard for me to visualize where to put the control points and how to would affect the curve. 
+   - Julia -- How to draw a rotated ellipse?
 
 
                                                                                                                      
