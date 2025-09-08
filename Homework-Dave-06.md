@@ -28,12 +28,12 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Yuqin Guo - Question:  I found the formula I used first could affect the rest formula. I tried using a “push()” or “pop()”, but they didn’t work. Why is that?
    - Olivia - Question 1:  Could we upload an image to p5, or do we need to draw everything in p5? Question 2: How to use ‘rotate’ and ‘angleMode’, and what's the difference between them? Question 3: In the video, it says, “the canvas size is 400*400, but the last pixel of the x and y axes is 399?” Does that mean if I want to locate the shape on the bottom left corner, I need to write (399,399)?
+   - Haoyu - Wonder how the 'angleMode' and 'rotate' exactly worked, sometimes I'm using it successfully but sometimes mess due to the change of the origin position of the graph.
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
 1. Yuqin Guo   [Blog](https://yuqinguoicm.addpotion.com/week-1), [Self Portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt)
-2. Olivia -- [Week 1 Reflect](https://file.notion.so/f/f/4a2c4b45-4b26-8162-a09d-0003e7331f94/d80ae9d2-c61a-4e5e-bbdc-fe9a36a2cb36/week1.pdf?table=block&id=268c4b45-4b26-8000-b872-d387bc4c9c87&spaceId=4a2c4b45-4b26-8162-a09d-0003e7331f94&expirationTimestamp=1757376000000&signature=d_LRVHesUniXjfCIIZf8Pm6KVco22MQakloWZjjgmF0&downloadName=week1.pdf), [self portrait](https://editor.p5js.org/olibiabi/sketches/SwVzY0d3x)
-
-3 Haoyu_Wang -- https://www.haoyu15.com/services-6, https://editor.p5js.org/Wh1earn/sketches/1r-OWX6-d
+2. Olivia -- [Week 1 Reflect](https://file.notion.so/f/f/4a2c4b45-4b26-8162-a09d-0003e7331f94/d80ae9d2-c61a-4e5e-bbdc-fe9a36a2cb36/week1.pdf?table=block&id=268c4b45-4b26-8000-b872-d387bc4c9c87&spaceId=4a2c4b45-4b26-8162-a09d-0003e7331f94&expirationTimestamp=1757376000000&signature=d_LRVHesUniXjfCIIZf8Pm6KVco22MQakloWZjjgmF0&downloadName=week1.pdf), [self portrait](https://editor.p5js.org/olibiabi/sketches/SwVzY0d3x) 
+3. Haoyu_Wang -- https://www.haoyu15.com/services-6, https://editor.p5js.org/Wh1earn/sketches/1r-OWX6-d
