@@ -1,4 +1,4 @@
-ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
+ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 - [Week 1 • Sept 8 • Introduction and Drawing in p5.js](#week-1--sept-8--introduction-and-drawing-in-p5js)
 
@@ -80,7 +80,7 @@ All assignments are **due the night before class**
     Log into the NYU network
     [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
 
-- PRACTICE • [Week 1 Worksheet]()
+- PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1vpcGDXMBhVDK9Ex-VcMSX1xOyCO0hVJx/edit#heading=h.gjdgxs)
 
 - CREATE • SELF-PORTRAIT
 
@@ -88,7 +88,7 @@ All assignments are **due the night before class**
   - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
   - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
 
-  - Submit your assignment on [our homework form]().
+  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
 
 - WATCH (and code along!) (AFTER EXERCISES):
 
