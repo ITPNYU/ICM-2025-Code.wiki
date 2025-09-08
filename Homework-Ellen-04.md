@@ -126,9 +126,11 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
 - [Learning to Learn (to
   program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/)
   by Paul Curzon
-- [Digital Color
+- Getting started with color
+  - [Digital Color
   Meter](https://support.apple.com/guide/digital-color-meter/welcome/mac) on
   Macs
+  - [RGB mixer tool](https://editor.p5js.org/enickles/full/uB9PBM-w4)
 - Drawing arcs and curves
   - [p5 Learn: Arcs and Curves](https://archive.p5js.org/learn/curves.html)
   - [How to Draw Arcs in p5.js](https://www.youtube.com/watch?v=IWLpIJMVRtg)
