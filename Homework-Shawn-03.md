@@ -39,5 +39,6 @@
    * Minglu -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Shentong Yu -- [Week 1 - My Interests & Self Portrait](https://www.notion.so/Week-1-My-Interests-Self-Portrait-266a9f1b920d80f58a56ecb82c4e8d96?source=copy_link), [Self Portrait - I eat paaasta!](https://editor.p5js.org/sy2794/sketches/sqjL-5eXD)
    * Minami Matsumoto -- [Week 1 Blog](https://www.notion.so/Minami-ICM-268771e09b35803fb854c2f9fa6cf4e1?source=copy_link), [Self Portrait](https://editor.p5js.org/mm14264/sketches/2XLoAFxQ8)
+   * Kassia Kang -- [Week 1](https://kassiakang.wordpress.com/2025/09/08/week-1-2/), [First Week of School](https://editor.p5js.org/KassiaKang/sketches/omDO-nPGb)
 
 
