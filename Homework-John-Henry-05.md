@@ -15,7 +15,9 @@ Submit all assignments using [our homework form](https://forms.gle/hKcFygpJhZ2bo
 
 All assignments are **due the night before class**
 
-#### [Homework Form (Responses)]()
+#### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/17jSwYmOSg4gz3FoAhqi3toF6BMD5iRAFx4C5hqbXX6Y/edit?resourcekey=&gid=1767062492#gid=1767062492)
+
+- [ICM s5 2025 Class Notes](https://docs.google.com/document/d/1OhhucyvKpaS5eRqpO5FPzSTSAld6mvoOBBjZOhSq5OQ/edit?usp=sharing)
 
 ## Sketches from class
 
