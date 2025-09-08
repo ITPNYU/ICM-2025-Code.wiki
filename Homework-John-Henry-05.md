@@ -65,7 +65,7 @@ With this in mind:
 
 ## Homework Form
 
-Submit all assignments using [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A)
+Submit all assignments using [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7)
 
 All assignments are **due the night before class**
 
