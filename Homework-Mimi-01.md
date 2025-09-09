@@ -29,6 +29,7 @@
    - Julia -- How to draw a rotated ellipse?
    - Jianing Lin -— Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
    - Gerardo -- How can we use loops in javascript to upscale the number of iterations of an element like curve? as well as can we illustrate movement using loops?
+   - Jasmine -- What are some smart good ways to measure a image when we have to reproduce it as accurate as possible? I used my ruler to measure the width and height of shapes and their positions for worksheet 3, curious if anyone has smarter ways.  
 
 
                                                                                                                      
