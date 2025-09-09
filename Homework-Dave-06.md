@@ -41,3 +41,4 @@
 4. Merma MA -- [Blog](https://www.notion.so/ICM-Week-1-Homework-2630f38a654280209b03fbfcfbbb3d7d?source=copy_link) [Self Portrait](https://editor.p5js.org/Merma/sketches/FLgTZbW2J)
 5. Marcy Deng --[Blog](https://www.notion.so/WEEK1-268db8a3939180078b85cef9e7fd755f), [Self Portrait](https://editor.p5js.org/md6434/sketches/y3LnJ5dRE)
 6. Leo Zheng -- [Blog](https://leozhengblog.notion.site/Leo-Zheng-2675eb5fd59f80619fcccb734363af5f?source=copy_link) [Self Portrait](https://editor.p5js.org/leoz1019/sketches/2THG09wU2)
+7. Baron Xi -- [Blog](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link) [Self Portrait](https://editor.p5js.org/bx2255/sketches/nIoki9zih)
