@@ -44,3 +44,4 @@
    * Yiyu Qi(Julia) -- [Computation Interests Blog](https://www.notion.so/ICM-Class-1-2683423a5af380dfabb9e3d5f24b1d35?source=copy_link),[Self Portrait](https://editor.p5js.org/yq2595/sketches/_JhMaBotw)
    * Zhiwei Li(Steve) -- [Intro to Comp Media](https://www.notion.so/Intro-to-comp-media-268f8870eb5c80ec9decc2d65877f7cf?source=copy_link), [Self Portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq)
    * Hexiang Qiu(Allen) -- [Computational Media: Code blog](https://www.notion.so/Computational-Media-Code-blog-269a1cbb2c3380739326c19d5c7135b2?source=copy_link), [Self Sketch](https://editor.p5js.org/hq2216/sketches/7I7L0DujZ)
+   * Nnenna Udumah -- [Comp Med Blog: https://www.notion.so/Nnenna-s-Comp-Media-Blog-263066ee34fe80ee96a8dadb6ed563fa?source=copy_link] [Self Portrait: https://editor.p5js.org/nnennaswork/sketches/4ibCfJc_5]
