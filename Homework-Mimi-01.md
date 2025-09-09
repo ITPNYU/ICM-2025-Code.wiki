@@ -28,6 +28,7 @@
    - Cathy -- How to know where to put the control points on a bezier curve. It was hard for me to visualize where to put the control points and how to would affect the curve. 
    - Julia -- How to draw a rotated ellipse?
    - Jianing Lin -— Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
+   - Gerardo -- How can we use loops in javascript to upscale the number of iterations of an element like curve? as well as can we illustrate movement using loops?
 
 
                                                                                                                      
