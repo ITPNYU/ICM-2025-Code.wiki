@@ -11,7 +11,7 @@
 ## Homework Submission
 Homework is due at the start of class time.
 * Submit homework [here](https://forms.gle/dj6errUB2sdpnda86)  
-* View past homework submissions here.
+* View past homework submissions [here](https://docs.google.com/spreadsheets/d/1FfkdRparO6ZfOYvKhdZYh7CsQM6AkW3AdPpN655W-Fs/edit?usp=sharing).
 
 # About
 ### Expectations & Class Manifesto
