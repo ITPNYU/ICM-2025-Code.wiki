@@ -29,6 +29,7 @@
    - Yuqin Guo - Question:  I found the formula I used first could affect the rest formula. I tried using a “push()” or “pop()”, but they didn’t work. Why is that?
    - Olivia - Question 1:  Could we upload an image to p5, or do we need to draw everything in p5? Question 2: How to use ‘rotate’ and ‘angleMode’, and what's the difference between them? Question 3: In the video, it says, “the canvas size is 400*400, but the last pixel of the x and y axes is 399?” Does that mean if I want to locate the shape on the bottom right corner, I need to write (399,399)?
    - Haoyu - Wonder how the 'angleMode' and 'rotate' exactly worked, sometimes I'm using it successfully but sometimes mess due to the change of the origin position of the graph.
+   - Marcy - Are there any basic rules of writing codes? For example, in the second question in the worksheet, why does"let x=50" have to be outside setup() and draw() ? I put it inside draw() at first but it makes all the other xs fail.
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
@@ -38,3 +39,4 @@
 2. Olivia -- [Week 1 Reflect](https://file.notion.so/f/f/4a2c4b45-4b26-8162-a09d-0003e7331f94/f6f72d60-51be-42db-85b5-d20ef88c04ef/week1.pdf?table=block&id=268c4b45-4b26-8097-84fa-f5b4971a9b51&spaceId=4a2c4b45-4b26-8162-a09d-0003e7331f94&expirationTimestamp=1757368800000&signature=ohfGs1miMuGs6R_nVCtpwdDAB3d78nNvY5Rn9loJm30&downloadName=week1.pdf), [self portrait](https://editor.p5js.org/olibiabi/sketches/SwVzY0d3x) 
 3. Haoyu_Wang -- https://www.haoyu15.com/services-6, https://editor.p5js.org/Wh1earn/sketches/1r-OWX6-d
 4.Merma MA -- [Blog](https://www.notion.so/ICM-Week-1-Homework-2630f38a654280209b03fbfcfbbb3d7d?source=copy_link) [Self Portrait](https://editor.p5js.org/Merma/sketches/FLgTZbW2J)
+5.
