@@ -60,7 +60,7 @@ With this in mind:
 * Please follow [this citation guide](https://guides.library.harvard.edu/c.php?g=1330621&p=10046069)
 * If you fail to disclose the use of AI, you will receive a 0 on the assignment.
 
-<details open>
+<details>
 <summary>
 
 # Week 1
@@ -88,6 +88,34 @@ With this in mind:
     - [ ] Read: [The Critical Engineers Manifesto](https://criticalengineering.org/). Feel free to note any thoughts on this post or any other related readings in your aforementioned blog post.
     - [ ] Watch: [Coding Train 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)
         * option to read: [Getting Started with p5.js](https://www.amazon.com/Getting-Started-p5-js-Interactive-JavaScript/dp/1457186772), available for [free through NYU Libraries](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+
+
+</details>
+
+<details open>
+<summary>
+
+# Week 2
+
+</summary>
+
+## Outline
+* homework review in small groups
+* intro to variables
+
+## Resources & Demos
+* [ICM Week 2 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/02_animation.md)
+* [Week 2 Worksheet](https://docs.google.com/document/d/1MfmEdNnI9QpCekSgaZO6I96OJCuJvQ_Z/edit#heading=h.gjdgxs)
+
+## Assignment
+- [ ] Create a sketch that relates a static and a variable element. Think about comparing two opposing words, or visualizing a proverb. Illustrate your words or proverb using a single sketch with multiple (more than one) animating element. Examples of static elements: position, dimension, stroke thickness, color values. Examples of variable elements: time (`frameCount`), `mouseX`, `mouseY`, `random()`. You are not limited by these elements, think about the best way to visualize the relationship between the words with motion. 
+- [ ] Write a blog post documenting your artistic process. 
+- [ ] Optional Review:
+    - [ ] Review Variable Videos [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)
+        - [ ] Option to read instead: Getting Started with p5: Chapter 5 (Response). | [Chapter 5 Code](https://github.com/lmccart/gswp5.js-code)
+    - [ ] Review [Transformation Videos](https://thecodingtrain.com/tracks/transformations-in-p5)
+        - [ ] Option to read instead: Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+
 
 
 </details>
