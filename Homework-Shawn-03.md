@@ -44,5 +44,5 @@
    * Kassia Kang -- [Week 1](https://kassiakang.wordpress.com/2025/09/08/week-1-2/), [First Week of School](https://editor.p5js.org/KassiaKang/sketches/omDO-nPGb)
    * Noora -- [Intro to Computational Media](https://www.notion.so/Intro-to-Computational-Media-265400f5c186808ba189c1f33abc8d36?source=copy_link),
               [ICM W01_SelfPortrait_Noora](https://editor.p5js.org/noora0816/sketches/T8CZe738N)
-
+* Jaocb Watkins -- Week One Home Work(https://oremoose.github.io/GradBlog/ICM/Week-One-Home-work), [Self-Portrait](https://editor.p5js.org/Oremoose/sketches/mE21zwd6V)
 
