@@ -26,6 +26,7 @@
    - Shentong -- I don't understand how I can find the right number to use in the curve() function. -> Probably need further explanation on how control points and anchor points work with each other.
   - Jacob -- For the attributes rectMode() and elipisMode(),cant you explain "RADIUS" better?
    - Kassia -- I don’t fully understand the necessity of using colorMode(). What is the difference between HSB and HSL, and in what situations would one be more useful than the other compared to RGB?
+-- Let's go over [this in class](https://editor.p5js.org/shawn/sketches/lwcASCJEY)
   - Noora -- What does **Computation** mean in this course?
 
 
