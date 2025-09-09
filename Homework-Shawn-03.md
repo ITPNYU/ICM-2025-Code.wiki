@@ -26,6 +26,7 @@
    - Shentong -- I don't understand how I can find the right number to use in the curve() function. -> Probably need further explanation on how control points and anchor points work with each other.
   - Jacob -- For the attributes rectMode() and elipisMode(),cant you explain "RADIUS" better?
    - Kassia -- I don’t fully understand the necessity of using colorMode(). What is the difference between HSB and HSL, and in what situations would one be more useful than the other compared to RGB?
+  - Noora -- What does **Computation** mean in this course?
 
 
                                                                                                                      
@@ -41,5 +42,7 @@
    * Shentong Yu -- [Week 1 - My Interests & Self Portrait](https://www.notion.so/Week-1-My-Interests-Self-Portrait-266a9f1b920d80f58a56ecb82c4e8d96?source=copy_link), [Self Portrait - I eat paaasta!](https://editor.p5js.org/sy2794/sketches/sqjL-5eXD)
    * Minami Matsumoto -- [Week 1 Blog](https://www.notion.so/Minami-ICM-268771e09b35803fb854c2f9fa6cf4e1?source=copy_link), [Self Portrait](https://editor.p5js.org/mm14264/sketches/2XLoAFxQ8)
    * Kassia Kang -- [Week 1](https://kassiakang.wordpress.com/2025/09/08/week-1-2/), [First Week of School](https://editor.p5js.org/KassiaKang/sketches/omDO-nPGb)
+   * Noora -- [Intro to Computational Media](https://www.notion.so/Intro-to-Computational-Media-265400f5c186808ba189c1f33abc8d36?source=copy_link),
+              [ICM W01_SelfPortrait_Noora](https://editor.p5js.org/noora0816/sketches/T8CZe738N)
 
 
