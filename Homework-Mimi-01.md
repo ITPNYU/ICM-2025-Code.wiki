@@ -27,7 +27,7 @@
    - Elisa -- How to change the position of "curve", for this function still a bit confused. Which when I create self portrait I wish can use "curve" to make hair or eyelashes.
    - Cathy -- How to know where to put the control points on a bezier curve. It was hard for me to visualize where to put the control points and how to would affect the curve. 
    - Julia -- How to draw a rotated ellipse?
-   - Jianing -— Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
+   - Jianing Lin -— Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
 
 
                                                                                                                      
@@ -40,7 +40,7 @@
    * Elisa -- [Computing respones / Interest and Portrait process](https://www.figma.com/design/i2E2bAGSQRbZGulFJwiYjp/Comp-Media?node-id=0-1&t=pUSHcQm9lndOwBrS-1)
    * Jua -- [Week 1.] (https://www.notion.so/Intro-to-Comp-Media-2676da1aec6280b7a155e05efa2eb6b7), [self-portrait] (https://editor.p5js.org/Juakimmie/sketches/8d2fmTHjz)
    * Yuning Chen(Raven) --[computational interest blog](https://www.notion.so/How-computation-applies-to-my-interests-26742ee31e9d81feb67ddc5cbba54f95?source=copy_link),[self-portrait](https://editor.p5js.org/Raven2950/sketches/8rmbGSYyG)
-   * Jianing Lin -- [Computation as Care & Connection](https://www.notion.so/Computation-as-Care-Connection-26699ad6b53c81d4a7c1e7d1b7c8f0d2?source=copy_link), [“Self” Portrait Blog](https://www.notion.so/Self-Portrait-26899ad6b53c808b834eeda6be46b2d3?source=copy_link), [Self Portrait](https://editor.p5js.org/Jianing-Lin/sketches/LQyvUEAHT)
+   * Jianing Lin(Valerie) -- [Computation as Care & Connection](https://www.notion.so/Computation-as-Care-Connection-26699ad6b53c81d4a7c1e7d1b7c8f0d2?source=copy_link), [“Self” Portrait Blog](https://www.notion.so/Self-Portrait-26899ad6b53c808b834eeda6be46b2d3?source=copy_link), [Self Portrait](https://editor.p5js.org/Jianing-Lin/sketches/LQyvUEAHT)
    * Yiyu Qi(Julia) -- [Computation Interests Blog](https://www.notion.so/ICM-Class-1-2683423a5af380dfabb9e3d5f24b1d35?source=copy_link),[Self Portrait](https://editor.p5js.org/yq2595/sketches/_JhMaBotw)
    * Zhiwei Li(Steve) -- [Intro to Comp Media](https://www.notion.so/Intro-to-comp-media-268f8870eb5c80ec9decc2d65877f7cf?source=copy_link), [Self Portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq)
    * Hexiang Qiu(Allen) -- [Computational Media: Code blog](https://www.notion.so/Computational-Media-Code-blog-269a1cbb2c3380739326c19d5c7135b2?source=copy_link), [Self Sketch](https://editor.p5js.org/hq2216/sketches/7I7L0DujZ)
