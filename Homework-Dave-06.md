@@ -27,7 +27,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Yuqin Guo - Question:  I found the formula I used first could affect the rest formula. I tried using a “push()” or “pop()”, but they didn’t work. Why is that?
-   - Olivia - Question 1:  Could we upload an image to p5, or do we need to draw everything in p5? Question 2: How to use ‘rotate’ and ‘angleMode’, and what's the difference between them? Question 3: In the video, it says, “the canvas size is 400*400, but the last pixel of the x and y axes is 399?” Does that mean if I want to locate the shape on the bottom left corner, I need to write (399,399)?
+   - Olivia - Question 1:  Could we upload an image to p5, or do we need to draw everything in p5? Question 2: How to use ‘rotate’ and ‘angleMode’, and what's the difference between them? Question 3: In the video, it says, “the canvas size is 400*400, but the last pixel of the x and y axes is 399?” Does that mean if I want to locate the shape on the bottom right corner, I need to write (399,399)?
    - Haoyu - Wonder how the 'angleMode' and 'rotate' exactly worked, sometimes I'm using it successfully but sometimes mess due to the change of the origin position of the graph.
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
