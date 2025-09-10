@@ -1,8 +1,5 @@
 # Week 2
 
-* RESOURCES FROM CLASS:
-   * [width-2-height corners](https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
-
 * TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and variables.)
 [Worksheet](https://docs.google.com/document/d/1aeZIQwVhC5zcMJ047_Ai0hfWCi5asauM/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) Post a url to your answers on the Google Doc.
 
