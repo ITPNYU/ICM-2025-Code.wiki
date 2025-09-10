@@ -54,4 +54,4 @@
   * Gerardo Abogado -- [Self-Portrait Week 1 Blog] https://giav2030.wordpress.com/2025/09/09/self-portrait-icm-week-1-blog/
   * Jasmine Chou -- [Week 1 Blog](https://www.notion.so/Week-1-269325e137c6809cb327d56b3916133a?source=copy_link) [Self Portrait](https://editor.p5js.org/sc8142/sketches/OKufgVvhI)
   * Lingwu Li -- [Blog](https://www.notion.so/Week-1-26793d2e6df680939ff4e4d55aef8b54?source=copy_link) [Self Portrait!](https://editor.p5js.org/Lingwuli05/sketches/YelwkSw9x)
-  * Jisoo Kim -- [Blog](https://alpine-offer-4da.notion.site/Intro-to-Comp-Media-263ff2fa374080a291b4db1e828e3ac1?source=copy_link) [self Portrait - daydreaming](https://editor.p5js.org/jk9077itp/sketches/53NDvRhbH)
+  * Jisoo Kim -- [Blog](https://alpine-offer-4da.notion.site/Intro-to-Comp-Media-263ff2fa374080a291b4db1e828e3ac1?source=copy_link), [self Portrait - daydreaming](https://editor.p5js.org/jk9077itp/sketches/53NDvRhbH)
