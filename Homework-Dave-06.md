@@ -5,7 +5,7 @@ insta: @ColonelPanix
 # Week 2
 
 * RESOURCES FROM CLASS:
-   * [width-2-height corners](https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
+   * [width-2-height corners] (https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
    * [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-2-Data-Variables-2631fa2e49d981ba8228c4cf3f0ba1b7?source=copy_link)
 
 * TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and variables.)
