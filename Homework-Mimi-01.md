@@ -31,7 +31,7 @@
    - Gerardo -- How can we use loops in javascript to upscale the number of iterations of an element like curve? as well as can we illustrate movement using loops?
    - Jasmine -- What are some good ways to measure an image when we need to reproduce it as accurately as possible? For worksheet 3, I used a ruler to measure the width, height, and positions of the shapes, but I’m curious if anyone has smarter ways.  
    — Lingwu -- The fill() function in this editor confuses me. It seems that it can only fill the closed shape produced by a single line of code. I don’t know how to, for example, draw several lines first, combine them into a closed shape, and then apply fill to that shape.
-   — Jisoo -- Is there a way to erase or delete a shape other than redrawing? I've used mouseIsPressed function with if, else to make the pen to look like it's moving. And when I did, both of the line(representing a pen) remained on the canvas while pressing and unpressing the mouse. I had to redraw what's under the pen layer to fake the movement. I'm curious if I could make the pen move without redrawing what's under. 
+   - Jisoo -- Is there a way to erase or delete a shape other than redrawing? I've used mouseIsPressed function with if, else to make the pen to look like it's moving. And when I did, both of the line(representing a pen) remained on the canvas while pressing and unpressing the mouse. I had to redraw what's under the pen layer to fake the movement. I'm curious if I could make the pen move without redrawing what's under. 
 
 
 
