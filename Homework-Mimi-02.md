@@ -32,3 +32,4 @@
    * Betty Zhang -- [Week 1 - 2025.9.4] https://www.notion.so/Intro-to-Comp-Media-Blog-263e739d23aa81f59e7ac602df826481?source=copy_link
                     [Betty-selfportrait] https://editor.p5js.org/bettyz-mushroom/sketches/ovtsyurDb
    * Antonia Zamorano -- Blog= https://www.notion.so/Anto-s-ICM-blog-264a09d3b6a9808d95c4f1066d5e6627?source=copy_link // GitLink= https://github.com/ahz2032/icm
+   * Aditya De -- Untitled , Aditya Self Portrait https://editor.p5js.org/ad7944/sketches/_Aq95weqL
