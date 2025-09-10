@@ -1,11 +1,11 @@
 # WEEK 2
 
 * RESOURCES FROM CLASS:
-   * 
-   * 
+   * TBD
+   * TBD
 
 * TEST YOURSELF: 
-[Worksheet]() Post a url to your answers on the Google Doc.
+TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and variables.)[Worksheet](https://docs.google.com/document/d/1rTFNKNMAtJQ84nYObsDsl-ZZDYJ2OHII/edit#heading=h.gjdgxs) Post a url to your answers on the Google Doc.
 
 * DO: 
    * Consider the following cliches / pearls of wisdom: [No man is an island.](https://web.cs.dal.ca/~johnston/poetry/island.html) [There is no such thing as a new idea.](https://www.goodreads.com/quotes/843880-there-is-no-such-thing-as-a-new-idea-it) [Everything is related to everything else.](https://gisgeography.com/tobler-first-law-of-geography/) [It’s all relative.](https://www.amnh.org/exhibitions/einstein/time/its-all-relative) The world is defined through relationships and those relationships shape our perspectives. Use variables to build in some relationships between two or more elements in your sketch and think about how the perception of what’s happening is different depending on which element's perspective you take on. Think about:
@@ -13,7 +13,7 @@
       * How are they related? 
          * Is it a positive or negative relationship? [Example sketch.](https://editor.p5js.org/icm4.0/sketches/GmzxUn0VB)
          * Is it an amplifying or diminishing relationship? [Example sketch.](https://editor.p5js.org/icm4.0/sketches/1nRJqSAqK)
-   * You should definitely take a mathematical approach to answering these questions but you can also take a figurative, metaphorical approach. 
+   * You might take a mathematical approach to answering these questions but you can also take a figurative, metaphorical approach. 
    * The elements common to all of your sketches are: position, dimensions, stroke thickness, color values. Can you relate one or more of these elements to:
       * itself over time (so it changes over time)
       * a different element in your sketch
