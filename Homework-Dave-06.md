@@ -47,3 +47,5 @@
 7. Alua -- [Week 1](https://www.notion.so/Week-1-269f985ceec080bd81f3f8ae441defd6?source=copy_link), [Self Portrait](https://editor.p5js.org/aluadesigns/sketches/k42QxKIKi)
 8.Yutong [Blog]https://wistful-prepared-b4b.notion.site/Week-1-26969abe4bf08110bd20fbd71cbb0bab?source=copy_link  [Self Portrait] https://editor.p5js.org/dino2001/sketches/n4dlCxGSC
 9. Tianchen [Week 1 - Self Portrait](https://comfortable-drink-522.notion.site/Week-1-Self-Portrait-26a9066e2c7880898d6aee9f7afb660a), [Self Portrait draft 2](https://editor.p5js.org/tianchengong/sketches/wN6ky3HoX)
+10. Zhiwei Li(Steve) -- [Intro to Comp Media](https://www.notion.so/Intro-to-comp-media-268f8870eb5c80ec9decc2d65877f7cf?source=copy_link), [Self Portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq)
+11. Hexiang Qiu(Allen) -- [Computational Media: Code blog](https://www.notion.so/Computational-Media-Code-blog-269a1cbb2c3380739326c19d5c7135b2?source=copy_link), [Self Sketch](https://editor.p5js.org/hq2216/sketches/7I7L0DujZ)
