@@ -1,3 +1,7 @@
+# Contact Info
+email: des8963@nyu.edu
+insta: @ColonelPanix
+
 # Week 2
 
 * RESOURCES FROM CLASS:
