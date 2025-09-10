@@ -44,3 +44,4 @@
 7. Baron Xi -- [Blog](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link) [Self Portrait](https://editor.p5js.org/bx2255/sketches/nIoki9zih)
 8. Zixuan Wang -- [Blog] (https://www.notion.so/intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link)
 [Self Portrait] (https://editor.p5js.org/zw4947/sketches/kDBeMLCpV）
+9. Tianchen Gong -- [Week 1 - Self Portrait](https://comfortable-drink-522.notion.site/Week-1-Self-Portrait-26a9066e2c7880898d6aee9f7afb660a)
