@@ -45,3 +45,4 @@
 6. Leo Zheng -- [Blog](https://leozhengblog.notion.site/Leo-Zheng-2675eb5fd59f80619fcccb734363af5f?source=copy_link) [Self Portrait](https://editor.p5js.org/leoz1019/sketches/2THG09wU2)
 7. Alua -- [Week 1](https://www.notion.so/Week-1-269f985ceec080bd81f3f8ae441defd6?source=copy_link), [Self Portrait](https://editor.p5js.org/aluadesigns/sketches/k42QxKIKi)
 8.Yutong [Blog]https://wistful-prepared-b4b.notion.site/Week-1-26969abe4bf08110bd20fbd71cbb0bab?source=copy_link  [Self Portrait] https://editor.p5js.org/dino2001/sketches/n4dlCxGSC
+9. Tianchen [Week 1 - Self Portrait](https://comfortable-drink-522.notion.site/Week-1-Self-Portrait-26a9066e2c7880898d6aee9f7afb660a), [Self Portrait draft 2](https://editor.p5js.org/tianchengong/sketches/wN6ky3HoX)
