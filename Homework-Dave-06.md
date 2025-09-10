@@ -93,4 +93,4 @@ insta: @ColonelPanix
 10. Zhiwei Li(Steve) -- [Intro to Comp Media](https://www.notion.so/Intro-to-comp-media-268f8870eb5c80ec9decc2d65877f7cf?source=copy_link), [Self Portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq)
 11. Hexiang Qiu(Allen) -- [Computational Media: Code blog](https://www.notion.so/Computational-Media-Code-blog-269a1cbb2c3380739326c19d5c7135b2?source=copy_link), [Self Sketch](https://editor.p5js.org/hq2216/sketches/7I7L0DujZ)
 12. Zixuan Wang(Lydia) -- [blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Self Portrait](https://editor.p5js.org/zw4947/sketches/kDBeMLCpV)
-12. Bolong Xi(Baron) -- [blog](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [Self Portrait](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link)
+12. Bolong Xi(Baron) -- [blog](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [Self Portrait](https://editor.p5js.org/bx2255/sketches/nIoki9zih)
