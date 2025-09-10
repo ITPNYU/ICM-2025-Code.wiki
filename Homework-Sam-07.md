@@ -75,6 +75,7 @@ With this in mind:
 ## Resources & Demos
 * [ICM Week 1 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/01_intro.md)
 * [Week 1 Worksheet](https://docs.google.com/document/d/1IlZGuLzdnrUZO75BkwIOVlWTEb5Zt9r5/edit?tab=t.0#heading=h.gjdgxs)
+    * Worksheets will be completed in-class and are otherwise optional for extra practice. Please make a copy of the worksheet into your own google drive and work from there.
 * [Slides](https://docs.google.com/presentation/d/1rvS37yEkWJ4-PibBc7rRZ1j32GyQMIL9N8XDB2VspdM/edit?usp=sharing)
 * [Demo](https://editor.p5js.org/samheckle/sketches/JgeWu_YqR)
 * [Curve Visualization](https://editor.p5js.org/samheckle/sketches/VIr36n9gq)
@@ -105,7 +106,18 @@ With this in mind:
 
 ## Resources & Demos
 * [ICM Week 2 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/02_animation.md)
-* [Week 2 Worksheet](https://docs.google.com/document/d/1MfmEdNnI9QpCekSgaZO6I96OJCuJvQ_Z/edit#heading=h.gjdgxs)
+   * Review the ICM notes
+* [Week 2 Worksheet](https://docs.google.com/document/d/1BsZvQqsUjSjyf68dv0d_GTnTECMXTE7t/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+    * Worksheets will be completed in-class and are otherwise optional for extra practice. Please make a copy of the worksheet into your own google drive and work from there. 
+* [Slides](https://docs.google.com/presentation/d/1nqXHZkTZgZ-UCHI61CmDSVXCruV87cu0DHkI2n4GrTU/edit?usp=sharing)
+* Demos
+   * [Basic Variables](https://editor.p5js.org/samheckle/sketches/AhHAUbjjq)
+        * `let`, `=`, `push()`, `pop()`, `translate()`
+   * [Advanced variables](https://editor.p5js.org/samheckle/sketches/1JZIyLaXQ)
+        * `random()`, `lerpColor()`, `sin()`, `frameCount`
+
+## Misc Links
+* [Color Palette Generator](https://coolors.co/)
 
 ## Assignment
 - [ ] Create a sketch that relates a static and a variable element. Think about comparing two opposing words, or visualizing a proverb. Illustrate your words or proverb using a single sketch with multiple (more than one) animating element. Examples of static elements: position, dimension, stroke thickness, color values. Examples of variable elements: time (`frameCount`), `mouseX`, `mouseY`, `random()`. You are not limited by these elements, think about the best way to visualize the relationship between the words with motion. 
