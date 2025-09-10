@@ -43,4 +43,5 @@
 5. Marcy Deng --[Blog](https://www.notion.so/WEEK1-268db8a3939180078b85cef9e7fd755f), [Self Portrait](https://editor.p5js.org/md6434/sketches/y3LnJ5dRE)
 6. Leo Zheng -- [Blog](https://leozhengblog.notion.site/Leo-Zheng-2675eb5fd59f80619fcccb734363af5f?source=copy_link) [Self Portrait](https://editor.p5js.org/leoz1019/sketches/2THG09wU2)
 7. Alua -- [Week 1](https://www.notion.so/Week-1-269f985ceec080bd81f3f8ae441defd6?source=copy_link), [Self Portrait](https://editor.p5js.org/aluadesigns/sketches/k42QxKIKi)
-8.Yutong [Blog]  [Self Portrait] https://editor.p5js.org/dino2001/sketches/n4dlCxGSC
+
+8.Yutong [Blog]https://wistful-prepared-b4b.notion.site/Week-1-26969abe4bf08110bd20fbd71cbb0bab?source=copy_link  [Self Portrait] https://editor.p5js.org/dino2001/sketches/n4dlCxGSC
