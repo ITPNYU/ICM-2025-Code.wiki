@@ -70,7 +70,7 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    - Kassia -- I don’t fully understand the necessity of using colorMode(). What is the difference between HSB and HSL, and in what situations would one be more useful than the other compared to RGB?
 -- Let's go over [this in class](https://editor.p5js.org/shawn/sketches/lwcASCJEY)
   - Noora -- What does **Computation** mean in this course?
-  - Minglu -- Following Yuechen’s question, how do you to draw an arc counterclockwise?
+  - Minglu -- Following Yuechen’s question, how do you to draw an arc clockwise using radian values? I cannnot figure out so I used angleMode(DEGREES) as an easier alternative instead. But is there any situation where radians are more useful?
 
 
                                                                                                                      
