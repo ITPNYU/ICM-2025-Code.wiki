@@ -30,6 +30,8 @@
    - Jianing Lin -— Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
    - Gerardo -- How can we use loops in javascript to upscale the number of iterations of an element like curve? as well as can we illustrate movement using loops?
    - Jasmine -- What are some good ways to measure an image when we need to reproduce it as accurately as possible? For worksheet 3, I used a ruler to measure the width, height, and positions of the shapes, but I’m curious if anyone has smarter ways.  
+   — Lingwu -- The fill() function in this editor confuses me. It seems that it can only fill the closed shape produced by a single line of code. I don’t know how to, for example, draw several lines first, combine them into a closed shape, and then apply fill to that shape.
+
 
 
                                                                                                                      
@@ -50,4 +52,4 @@
   * Maythana Paquete -- [Comp Media Blog Week One](https://www.notion.so/Week-One-269a4e4e80a68024be3ad6a41c6c54a5?source=copy_link) | [Self Portrait](https://editor.p5js.org/mpaquete/sketches/p895Nqj6j)
   * Gerardo Abogado -- [Self-Portrait Week 1 Blog] https://giav2030.wordpress.com/2025/09/09/self-portrait-icm-week-1-blog/
   * Jasmine Chou -- [Week 1 Blog](https://www.notion.so/Week-1-269325e137c6809cb327d56b3916133a?source=copy_link) [Self Portrait](https://editor.p5js.org/sc8142/sketches/OKufgVvhI)
-  * Lingwu Li -- [Self Portrait!](https://editor.p5js.org/Lingwuli05/sketches/YelwkSw9x)
+  * Lingwu Li -- [Blog](https://www.notion.so/Week-1-26793d2e6df680939ff4e4d55aef8b54?source=copy_link) [Self Portrait!](https://editor.p5js.org/Lingwuli05/sketches/YelwkSw9x)
