@@ -47,7 +47,7 @@
    * Zhiwei Li(Steve) -- [Intro to Comp Media](https://www.notion.so/Intro-to-comp-media-268f8870eb5c80ec9decc2d65877f7cf?source=copy_link), [Self Portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq)
    * Hexiang Qiu(Allen) -- [Computational Media: Code blog](https://www.notion.so/Computational-Media-Code-blog-269a1cbb2c3380739326c19d5c7135b2?source=copy_link), [Self Sketch](https://editor.p5js.org/hq2216/sketches/7I7L0DujZ)
   * Nnenna Udumah -- [Comp Med Blog: week 1](https://www.notion.so/Nnenna-s-Comp-Media-Blog-263066ee34fe80ee96a8dadb6ed563fa?source=copy_link), [Self Portrait](https://editor.p5js.org/nnennaswork/sketches/4ibCfJc_5) 
-  * Maythana Paquete -- [Comp Media Blog Week One](https://www.notion.so/Week-One-269a4e4e80a68024be3ad6a41c6c54a5?source=copy_link)|[Self Portrait](https://editor.p5js.org/mpaquete/sketches/p895Nqj6j)
+  * Maythana Paquete -- [Comp Media Blog Week One](https://www.notion.so/Week-One-269a4e4e80a68024be3ad6a41c6c54a5?source=copy_link) | [Self Portrait](https://editor.p5js.org/mpaquete/sketches/p895Nqj6j)
   * Gerardo Abogado -- [Self-Portrait Week 1 Blog] https://giav2030.wordpress.com/2025/09/09/self-portrait-icm-week-1-blog/
   * Jasmine Chou -- [Week 1 Blog](https://www.notion.so/Week-1-269325e137c6809cb327d56b3916133a?source=copy_link) [Self Portrait](https://editor.p5js.org/sc8142/sketches/OKufgVvhI)
   * Lingwu Li -- [Self Portrait!](https://editor.p5js.org/Lingwuli05/sketches/YelwkSw9x)
