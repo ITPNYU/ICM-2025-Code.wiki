@@ -50,3 +50,4 @@
   * Maythana Paquete -- [Comp Media Blog Week One](https://www.notion.so/Week-One-269a4e4e80a68024be3ad6a41c6c54a5?source=copy_link)
   * Gerardo Abogado -- [Self-Portrait Week 1 Blog] https://giav2030.wordpress.com/2025/09/09/self-portrait-icm-week-1-blog/
   * Jasmine Chou -- [Week 1 Blog](https://www.notion.so/Week-1-269325e137c6809cb327d56b3916133a?source=copy_link) [Self Portrait](https://editor.p5js.org/sc8142/sketches/OKufgVvhI)
+  * Lingwu Li -- [Self Portrait!](https://editor.p5js.org/Lingwuli05/sketches/YelwkSw9x)
