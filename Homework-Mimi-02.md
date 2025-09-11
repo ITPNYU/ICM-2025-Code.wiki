@@ -25,6 +25,7 @@
    - How can we know the coordinations of each point quickly?
    - Cathy -- How to know where to put the control points on a bezier curve. It was hard for me to visualize where to put the control points and how that would affect the curve. 
    - What's the meaning of those empty () in coding?
+   - How can we control a number of commands as a group?
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
@@ -37,4 +38,6 @@
    * Cathy Doss -- Computation as connection https://www.notion.so/Week-1-267fa643e37b8035bb8cc6c62bc5ba03?source=copy_link , Cathy Doss-Week 1: Self Portrait : https://editor.p5js.org/cvd9683-gif/sketches/Zy1gAjNMT
    * Liesl Ge -- https://editor.p5js.org/Lieslge/sketches/RgWBU9T59
    * Brian Bishop -- [Coding Computation](https://www.notion.so/bjb2018/p5js-intro-26bcc69c745e80c2945adcff98e42ee5?source=copy_link), [Bald Brian Self Portrait](https://editor.p5js.org/bthedrop/sketches/ERrZc6ywS)
-   * Alyssa Li --[ICM Blog](https://www.notion.so/ICM-Blog-26a137cd3718806bb840d27c45e87936?source=copy_link),[Sketch](https://editor.p5js.org/alyssalij/sketches/tnUn0zpyE)
+   * Alyssa Li --[ICM Blog](https://www.notion.so/ICM-Blog-26a137cd3718806bb840d27c45e87936?source=copy_link),[Sketch]
+(https://editor.p5js.org/alyssalij/sketches/tnUn0zpyE)
+   * Michael Nadav -- https://editor.p5js.org/MichaelNadavNYU/sketches/mKM4fEf8F
