@@ -2,6 +2,9 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 - [Week 1 • Sept 8 • Introduction and Drawing in p5.js](#week-1--sept-8--introduction-and-drawing-in-p5js)
 
+<details open>
+<summary>
+
 # About
 
 - [words from Sam](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Sam-07#about)
@@ -76,6 +79,8 @@ All assignments are **due the night before class**
 ## My Sketches from class
 
 [My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
+
+</details>
 
 <details open>
 <summary>
