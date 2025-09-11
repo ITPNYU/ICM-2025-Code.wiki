@@ -34,4 +34,4 @@
    * Antonia Zamorano -- Blog= https://www.notion.so/Anto-s-ICM-blog-264a09d3b6a9808d95c4f1066d5e6627?source=copy_link // GitLink= https://github.com/ahz2032/icm
    * Aditya De -- Why ICM? https://rococo-swan-aa71cf.netlify.app/ , Aditya Self Portrait https://editor.p5js.org/ad7944/sketches/_Aq95weqL
    * Cathy Doss --  , Cathy Doss-Week 1: Self Portrait : https://editor.p5js.org/cvd9683-gif/sketches/Zy1gAjNMT
-   * https://editor.p5js.org/Lieslge/sketches/RgWBU9T59
+   * Liesl Ge -- https://editor.p5js.org/Lieslge/sketches/RgWBU9T59
