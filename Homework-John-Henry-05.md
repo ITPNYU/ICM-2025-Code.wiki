@@ -7,6 +7,8 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 # About
 
+</summary>
+
 - [words from Sam](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Sam-07#about)
 
 ### Expectations & Class Manifesto
