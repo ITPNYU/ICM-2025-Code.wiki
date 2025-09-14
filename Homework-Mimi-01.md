@@ -27,6 +27,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   - How to use one shape to mask another like a template?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
