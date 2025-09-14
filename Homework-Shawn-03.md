@@ -37,6 +37,7 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Richard --  [Draw A Mandala with/fighting P5](https://editor.p5js.org/ludwig.peking/sketches/_Zq-KT6hX) AND [Dance to a P5 canvas and it gives you a Mandala ](https://editor.p5js.org/ludwig.peking/sketches/XOWIEkJyo) 
+   * Yuechen Liu -- [My ICM Week2 Blog](https://www.notion.so/Colorful-Bloom-Event-Trace-26ed824c4c328012870afcf9eea95885?source=copy_link), [Colorful Bloom & Event Trace](https://editor.p5js.org/YuechenLiu/sketches/qqvc8QXdo)
 
 
 
