@@ -27,9 +27,11 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   - Valerie -- How to use one shape to mask another like a template?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+   * Valerie -- [CAT with Code Blog](https://www.notion.so/CAT-with-Code-26e99ad6b53c806890c5f517b05a7c96?source=copy_link), [CAT](https://editor.p5js.org/Valerie-Lin/sketches/iWO9C6Mkz) 
 
 ***
 
@@ -61,7 +63,7 @@
    - arjun -- no questions at the moment. 
    - Elisa -- How to change the position of "curve", for this function still a bit confused. Which when I create self portrait I wish can use "curve" to make hair or eyelashes.
    - Julia -- How to draw a rotated ellipse?
-   - Jianing Lin -— Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
+   - Jianing Lin -- Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
    - Gerardo -- How can we use loops in javascript to upscale the number of iterations of an element like curve? as well as can we illustrate movement using loops?
    - Jasmine -- What are some good ways to measure an image when we need to reproduce it as accurately as possible? For worksheet 3, I used a ruler to measure the width, height, and positions of the shapes, but I’m curious if anyone has smarter ways.  
    — Lingwu -- The fill() function in this editor confuses me. It seems that it can only fill the closed shape produced by a single line of code. I don’t know how to, for example, draw several lines first, combine them into a closed shape, and then apply fill to that shape.
@@ -79,7 +81,7 @@
    * Elisa -- [Computing respones / Interest and Portrait process](https://www.figma.com/design/i2E2bAGSQRbZGulFJwiYjp/Comp-Media?node-id=0-1&t=pUSHcQm9lndOwBrS-1), [Self portrait](https://editor.p5js.org/TIEElisa/sketches/n6z358dtO)
    * Jua -- [Week 1.] (https://www.notion.so/Intro-to-Comp-Media-2676da1aec6280b7a155e05efa2eb6b7), [self-portrait] (https://editor.p5js.org/Juakimmie/sketches/8d2fmTHjz)
    * Yuning Chen(Raven) --[computational interest blog](https://www.notion.so/How-computation-applies-to-my-interests-26742ee31e9d81feb67ddc5cbba54f95?source=copy_link),[self-portrait](https://editor.p5js.org/Raven2950/sketches/8rmbGSYyG)
-   * Jianing Lin(Valerie) -- [Computation as Care & Connection](https://www.notion.so/Computation-as-Care-Connection-26699ad6b53c81d4a7c1e7d1b7c8f0d2?source=copy_link), [“Self” Portrait Blog](https://www.notion.so/Self-Portrait-26899ad6b53c808b834eeda6be46b2d3?source=copy_link), [Self Portrait](https://editor.p5js.org/Jianing-Lin/sketches/LQyvUEAHT)
+   * Jianing Lin(Valerie) -- [Computation as Care & Connection](https://www.notion.so/Computation-as-Care-Connection-26699ad6b53c81d4a7c1e7d1b7c8f0d2?source=copy_link), [“Self” Portrait Blog](https://www.notion.so/Self-Portrait-26899ad6b53c808b834eeda6be46b2d3?source=copy_link), [Self Portrait](https://editor.p5js.org/Valerie-Lin/sketches/LQyvUEAHT)
    * Yiyu Qi(Julia) -- [Computation Interests Blog](https://www.notion.so/ICM-Class-1-2683423a5af380dfabb9e3d5f24b1d35?source=copy_link),[Self Portrait](https://editor.p5js.org/yq2595/sketches/_JhMaBotw)
   * Nnenna Udumah -- [Comp Med Blog: week 1](https://www.notion.so/Nnenna-s-Comp-Media-Blog-263066ee34fe80ee96a8dadb6ed563fa?source=copy_link), [Self Portrait](https://editor.p5js.org/nnennaswork/sketches/4ibCfJc_5) 
   * Maythana Paquete -- [Comp Media Blog Week One](https://www.notion.so/Week-One-269a4e4e80a68024be3ad6a41c6c54a5?source=copy_link) | [Self Portrait](https://editor.p5js.org/mpaquete/sketches/p895Nqj6j)
