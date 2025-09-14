@@ -179,8 +179,6 @@ All assignments are **due the night before class**
 
 </details>
 
----
-
 <details open>
 <summary>
 
