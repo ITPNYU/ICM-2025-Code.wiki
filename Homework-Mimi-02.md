@@ -30,7 +30,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
-   * Lingwu Li -- [blog](https://www.notion.so/Week-2-26e93d2e6df680808254eb82666a76e5?source=copy_link) [Sketch](https://editor.p5js.org/Lingwuli05/sketches/g9UIY5fwz)
+   * Lingwu Li -- [Blog](https://www.notion.so/Week-2-26e93d2e6df680808254eb82666a76e5?source=copy_link) [Sketch](https://editor.p5js.org/Lingwuli05/sketches/g9UIY5fwz)
 
 ***
 
