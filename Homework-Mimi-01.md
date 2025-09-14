@@ -27,7 +27,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
-   - How to use one shape to mask another like a template?
+   - Valerie -- How to use one shape to mask another like a template?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
@@ -63,7 +63,7 @@
    - arjun -- no questions at the moment. 
    - Elisa -- How to change the position of "curve", for this function still a bit confused. Which when I create self portrait I wish can use "curve" to make hair or eyelashes.
    - Julia -- How to draw a rotated ellipse?
-   - Jianing Lin -— Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
+   - Jianing Lin -- Why doesn’t rect(width-100,200,120,300); create a mirror image like the triangle symmetry? What’s the formula to make rectangles symmetrical across the center of the canvas?
    - Gerardo -- How can we use loops in javascript to upscale the number of iterations of an element like curve? as well as can we illustrate movement using loops?
    - Jasmine -- What are some good ways to measure an image when we need to reproduce it as accurately as possible? For worksheet 3, I used a ruler to measure the width, height, and positions of the shapes, but I’m curious if anyone has smarter ways.  
    — Lingwu -- The fill() function in this editor confuses me. It seems that it can only fill the closed shape produced by a single line of code. I don’t know how to, for example, draw several lines first, combine them into a closed shape, and then apply fill to that shape.
