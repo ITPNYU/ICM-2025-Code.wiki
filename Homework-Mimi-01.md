@@ -30,7 +30,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
-   * Valerie -- [Title of Blog Post](Link to Blog Post), [CAT](https://editor.p5js.org/Valerie-Lin/sketches/iWO9C6Mkz) 
+   * Valerie -- [[Title of Blog Post](https://editor.p5js.org/Valerie-Lin/sketches/iWO9C6Mkz)](https://www.notion.so/CAT-with-Code-26e99ad6b53c806890c5f517b05a7c96?source=copy_link), [CAT](https://editor.p5js.org/Valerie-Lin/sketches/iWO9C6Mkz) 
 
 ***
 
