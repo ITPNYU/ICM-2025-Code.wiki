@@ -6,7 +6,7 @@ insta: @ColonelPanix
 
 * RESOURCES FROM CLASS:
    * [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-2-Data-Variables-2631fa2e49d981ba8228c4cf3f0ba1b7?source=copy_link)
-   * [Extra Video on Push/Pop/Transforms](https://colonelpanix.notion.site/Push-Pop-and-Transforms-26e1fa2e49d98072ba29e48c9400dcf9?source=copy_link)
+   * [Extra Video on Push/Pop/Transforms](https://colonelpanix.notion.site/Push-Pop-and-Transforms-26e1fa2e49d98072ba29e48c9400dcf9?source=copy_link) Also note that there is a Shiffman Transformation Video below
 
 
 * TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and variables.)
