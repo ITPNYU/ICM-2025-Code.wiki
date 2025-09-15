@@ -29,6 +29,8 @@ All assignments are **due the night before class**
 
 - [Shared Drive](https://drive.google.com/drive/folders/1eX-ig3lNgXiOStH0vpDBrZR2M9rzmtak)
 
+- [Inspiration](https://github.com/ITPNYU/ICM-2025-Code/wiki/Inspiration)
+
 </details>
 
 <details open>
@@ -220,7 +222,7 @@ With this in mind:
 
 ### Variables and Expressions
 
-- [circleX modulo](https://editor.p5js.org/jht9629-nyu/sketches/HkG6bo5KG) Expressions
+- [circleX remainder](https://editor.p5js.org/jht9629-nyu/sketches/HkG6bo5KG) Expressions
 
 - [circleX buttons](https://editor.p5js.org/jht9629-nyu/sketches/57DXiQJnK) Buttons to change variables
 
