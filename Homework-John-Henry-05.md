@@ -8,6 +8,8 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 # Support
 
+</summary>
+
 - [My Office Hours](https://calendar.app.google/5nCCZmxPQipKhbPP8)
 - [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule)
 - [The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)
@@ -24,6 +26,11 @@ All assignments are **due the night before class**
 - [ICM s5 2025 Class Notes](https://docs.google.com/document/d/1OhhucyvKpaS5eRqpO5FPzSTSAld6mvoOBBjZOhSq5OQ/edit?usp=sharing)
 
 - [My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
+
+</details>
+
+<details open>
+<summary>
 
 # About
 
