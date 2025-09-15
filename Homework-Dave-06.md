@@ -39,6 +39,7 @@ insta: @ColonelPanix
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+   * Yuqin [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l)
 
 ***
 
