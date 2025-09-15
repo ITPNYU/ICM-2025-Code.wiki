@@ -5,7 +5,6 @@ insta: @ColonelPanix
 # Week 2
 
 * RESOURCES FROM CLASS:
-   * [width-2-height corners](https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
    * [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-2-Data-Variables-2631fa2e49d981ba8228c4cf3f0ba1b7?source=copy_link)
    * [Extra Video on Push/Pop/Transforms](https://colonelpanix.notion.site/Push-Pop-and-Transforms-26e1fa2e49d98072ba29e48c9400dcf9?source=copy_link)
 
