@@ -28,6 +28,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Valerie -- How to use one shape to mask another like a template?
+   - Jua -- I’m still trying to understand the purpose of practicing rectangles with line() instead of simply using rect(). For me it felt quite challenging, and I would love to learn if there is a gentler or simpler approach to moving a rectangle with line() without calculating all four corners.
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
