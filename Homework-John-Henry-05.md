@@ -6,6 +6,25 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 <details open>
 <summary>
 
+# Support
+
+- [My Office Hours](https://calendar.app.google/5nCCZmxPQipKhbPP8)
+- [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule)
+- [The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)
+- [How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+
+# Homework Form
+
+Submit all assignments using [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7)
+
+All assignments are **due the night before class**
+
+- [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/17jSwYmOSg4gz3FoAhqi3toF6BMD5iRAFx4C5hqbXX6Y/edit?resourcekey=&gid=1767062492#gid=1767062492)
+
+- [ICM s5 2025 Class Notes](https://docs.google.com/document/d/1OhhucyvKpaS5eRqpO5FPzSTSAld6mvoOBBjZOhSq5OQ/edit?usp=sharing)
+
+- [My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
+
 # About
 
 </summary>
@@ -61,27 +80,6 @@ With this in mind:
 - Citation should reference both the platform and any creator (“style of”) names or references.
 - Please follow [this citation guide](https://guides.library.harvard.edu/c.php?g=1330621&p=10046069)
 - If you fail to disclose the use of AI, you will receive a 0 on the assignment.
-
-## Support
-
-- [My Office Hours](https://calendar.app.google/5nCCZmxPQipKhbPP8)
-- [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule)
-- [The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)
-- [How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
-
-## Homework Form
-
-Submit all assignments using [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7)
-
-All assignments are **due the night before class**
-
-#### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/17jSwYmOSg4gz3FoAhqi3toF6BMD5iRAFx4C5hqbXX6Y/edit?resourcekey=&gid=1767062492#gid=1767062492)
-
-- [ICM s5 2025 Class Notes](https://docs.google.com/document/d/1OhhucyvKpaS5eRqpO5FPzSTSAld6mvoOBBjZOhSq5OQ/edit?usp=sharing)
-
-## My Sketches from class
-
-[My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
 
 </details>
 
