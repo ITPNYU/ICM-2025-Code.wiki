@@ -28,6 +28,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Valerie -- How to use one shape to mask another like a template?
+   - Jua -- Is there a simpler way to move a rectangle with line() without calculating all four corners?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
