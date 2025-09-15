@@ -42,6 +42,7 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Yuechen Liu -- [My ICM Week2 Blog](https://www.notion.so/Colorful-Bloom-Event-Trace-26ed824c4c328012870afcf9eea95885?source=copy_link), [Colorful Bloom & Event Trace](https://editor.p5js.org/YuechenLiu/sketches/qqvc8QXdo)
    * Shentong Yu -- [Week 2 Blog Post](https://www.notion.so/Week-2-Learning-Notes-Sketch-26aa9f1b920d8031829bc41f6d3d2327?source=copy_link), [Week 2 - DJ](https://editor.p5js.org/sy2794/sketches/cdV0Qkk3o)
    * Noora Zhang -- [ICM WEEK02](https://www.notion.so/WEEK02-26a400f5c186802da007f08ed07dc242?pvs=25)
+   * Kassia Kang -- [WEEK 2](link), [Relationship](https://editor.p5js.org/KassiaKang/sketches/rDkcR6BTO)
 
 
 
