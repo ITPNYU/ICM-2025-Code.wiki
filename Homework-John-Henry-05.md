@@ -15,7 +15,7 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 - [The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)
 - [How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
-# Homework Form
+## Homework
 
 Submit all assignments using [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7)
 
@@ -26,6 +26,8 @@ All assignments are **due the night before class**
 - [ICM s5 2025 Class Notes](https://docs.google.com/document/d/1OhhucyvKpaS5eRqpO5FPzSTSAld6mvoOBBjZOhSq5OQ/edit?usp=sharing)
 
 - [My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
+
+- [Shared Drive](https://drive.google.com/drive/folders/1eX-ig3lNgXiOStH0vpDBrZR2M9rzmtak)
 
 </details>
 
