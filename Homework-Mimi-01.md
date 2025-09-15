@@ -33,6 +33,7 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Valerie -- [CAT with Code Blog](https://www.notion.so/CAT-with-Code-26e99ad6b53c806890c5f517b05a7c96?source=copy_link), [CAT](https://editor.p5js.org/Valerie-Lin/sketches/iWO9C6Mkz) 
+   * Jua -- blog (https://www.notion.so/Week-2-26c6da1aec6280439fbcc2de51b7c7f1), self portrait_2 (https://editor.p5js.org/Juakimmie/sketches/8sJd5VZ0R)
 
 ***
 
