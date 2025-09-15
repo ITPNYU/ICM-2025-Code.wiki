@@ -12,7 +12,7 @@
 
 - [About Our Section](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#about-our-section)
 - [Week 1 • Sept 8 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-1--sept-8--introduction-and-drawing-in-p5js)
-- Week 2 • Sept 15 • Animation with Variables
+- [Week 2 • Sept 15 • Animation with Variables](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-2--sept-15--animation-with-variables)
 - Week 3 • Sept 22 • Interaction with Conditionals
 - Week 4 • Sept 29 • Repetition with Loops
 - Week 5 • Oct 6 • Organization with Functions
@@ -175,3 +175,53 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
   - Optional:
     [Variable](https://www.pattvira.com/intro-to-creative-coding/variable) by
     Patt Vira ~9min
+
+## Week 2 • Sept 15 • Animation with Variables
+
+### In class
+
+- Share our homework
+- Logging values to the Console
+- Introduction to variables
+- `setup()` vs `draw()`
+- Animating shapes
+- Variable scope
+- p5 system variables
+
+### Examples
+
+- [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/02_animation.md)
+- [console.log with variables](https://editor.p5js.org/enickles/sketches/AgSdjajBP)
+- [animated shape](https://editor.p5js.org/enickles/sketches/ZZ7tctrPP)
+- [variable scope](https://editor.p5js.org/enickles/sketches/OaWhodCyO)
+- [style settings in `draw()`](https://editor.p5js.org/enickles/sketches/o5AQiZCCtn)
+- [responsive rect](https://editor.p5js.org/enickles/sketches/HtSuKHvqN)
+- Rotating and drawing custom shapes (and using the `translate()` function)
+  - [Coding Train Videos 9.1-9.3](https://www.youtube.com/watch?v=o9sgjuh-CBM) and [9.22](https://www.youtube.com/watch?v=76fiD5DvzeQ)
+  - Rotating shapes p5 example demo series
+    - [`translate()`](https://editor.p5js.org/enickles/sketches/iO6eLwHF5)
+    - [`translate()` + `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
+    - [`translate()` + `rotate()` + `push()` + `pop()`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
+    - [`translate()` + `rotate()` with multicolor squares](https://editor.p5js.org/enickles/sketches/nQ64Yb-kG)
+- Other portraits [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) | [Data Selfie by Hang Do Thi Duc and Regina Flores](https://dataselfie.it/#/about) | [Stranger Visions by Heather Dewey-Hagborg](https://deweyhagborg.com/projects/stranger-visions) | [Weird Faces by Matthias Dörfelt](https://www.mokafolio.de/works/Weird-Faces) | [parametric expression by Mike Pelletier](https://mikepelletier.net/Parametric-Expression) | [Emoji Script by Travess Smalley](https://www.folia.app/works/2/) | [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) | [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
+
+### Assignment due the night before our next class
+
+- WATCH (OPTIONAL) • [Coding Train Videos 16.1-16.2](https://www.youtube.com/watch?v=q8SHaDQdul0) about keywords let, var, and const ~20 min
+- PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/1H1tlsydmcJfhR2SS3Pye2KqokFf6aM_KZ44TkTcaJ9k/edit?tab=t.0)
+- CREATE • OPPOSITES
+  - Choose a pair of words with opposite meanings, such as “order” and “chaos,”
+    “ascend” and “descend,” “empty” and “full”, or your own! Create one sketch
+    to represent the pair of your choice.
+  - Consider illustrating the opposite meanings through composition of elements, selection of colors, or any time-based change or movement.
+  - Think about what you can do to make your audience sense or think of the two words without having to spell them out.
+  - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+- WATCH
+  - [Coding Train Videos
+    3.1-3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about conditional statements ~1hr
+  - Optional: Patt Vira’s tutorials on [Conditionals (Boolean
+    Expression)](https://www.pattvira.com/intro-to-creative-coding/conditionals-boolean-expression)
+    and [Conditionals (If, Else If,
+    Else)](https://www.pattvira.com/intro-to-creative-coding/conditionals-if-else-if-else)
+    ~20min
