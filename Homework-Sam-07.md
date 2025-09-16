@@ -128,6 +128,44 @@ With this in mind:
     - [ ] Review [Transformation Videos](https://thecodingtrain.com/tracks/transformations-in-p5)
         - [ ] Option to read instead: Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
 
+</details>
+
+
+<details open>
+<summary>
+
+# Week 3
+
+</summary>
+
+## Outline
+* Homework share
+* Variable Types
+* Introduction to Conditionals
+
+## Links and Resources to Review
+* Review [ICM Week 3 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/03_interaction.md)
+   * The weekly ICM notes should be reviewed
+* Practice [Week 3 Worksheet](https://docs.google.com/document/d/1NHoUwBm79tLKldonFNaINmg0KA0mbhOp/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+    * Worksheets will be completed in-class and are otherwise optional for extra practice. Please make a copy of the worksheet into your own google drive and work from there. 
+* Review Conditional Videos [Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals)
+    * Videos cover extra material that might warrant a secondary explanation or perspective.
+
+### Slides and Demos
+* Slides
+* Demos
+   * 
+
+## Misc Links
+
+## Assignment
+- [ ] [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a single sketch that asks people to make difficult choices that have surprising consequences.
+    * Which choices are easier, harder? Which choices are false choices?
+    * What internal or external factors influence the choice? How do others’ choices affect your choices?
+    * What choices surprise you with unexpected outcomes?
+    * Can you combine choices to create hard-to-predict results? (Hint: Use `&&` and `||`)
+- [ ] Write a blog post documenting your artistic process. 
+
 
 
 </details>
