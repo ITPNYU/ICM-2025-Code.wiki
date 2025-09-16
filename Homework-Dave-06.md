@@ -41,6 +41,9 @@ insta: @ColonelPanix
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l)
    * Zhiwei [self-portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq); [YinYang](https://editor.p5js.org/zl6424-oss/sketches/Q8LaOULK2); [blog](https://www.notion.so/week-2-269f8870eb5c80079358e8c7ce3828a5?source=copy_link)
+   * Hexiang（Allen） [self2](https://editor.p5js.org/hq2216/sketches/vP3vbYiQz); [relationship](https://editor.p5js.org/hq2216/sketches/7kUbx--it）
+
+
 
 ***
 
