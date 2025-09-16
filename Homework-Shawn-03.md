@@ -34,7 +34,8 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Your Name -- Your question
    * Shentong Yu -- I have problem with Worksheet Q6. I am not sure why the way I declare some variable depends on other variable didn't work as expected. Please refer to my sketch [here](https://editor.p5js.org/sy2794/sketches/PUtw7egRE)
    * Noora -- Is there an easy way to make my sketch run draw() only every x frames, instead of on every frame? 
-
+   * Kassia Kang -- I'm also confused about question 6 on the worksheet. Could we go over the math behind the positioning?
+ 
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
