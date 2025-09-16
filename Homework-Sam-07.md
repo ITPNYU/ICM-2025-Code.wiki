@@ -152,7 +152,7 @@ With this in mind:
     * Videos cover extra material that might warrant a secondary explanation or perspective.
 
 ### Slides and Demos
-* Slides
+* [Slides](https://docs.google.com/presentation/d/1WVOIrYBOnBCOQz6TlK3lIObOM7rPawz17kG3TLjHDo4/edit?usp=sharing)
 * Demos
    * 
 
