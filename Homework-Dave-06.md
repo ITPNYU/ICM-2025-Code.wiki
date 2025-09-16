@@ -45,7 +45,7 @@ insta: @ColonelPanix
    * Marcy Deng [blog post](https://www.notion.so/WEEK2-26ddb8a3939180cdb1bbd0643745119b?source=copy_link), [self-portrait](https://editor.p5js.org/md6434/sketches/1z1-cwdIh);
    * Bolong Xi [blog post](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [block](https://editor.p5js.org/bx2255/sketches/UCaDevF7h);
    * Kylie Rah [blog post]
-   * Merma [self2](https://editor.p5js.org/Merma/sketches/nR0z9qH_y) [blog post]
+   * Merma [self2](https://editor.p5js.org/Merma/sketches/nR0z9qH_y) [blog post](https://www.notion.so/ICM-Week-2-Homework-2700f38a654280edbbdbdcabd1b3b47e?source=copy_link)
 
 ***
 
