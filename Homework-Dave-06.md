@@ -93,7 +93,7 @@ insta: @ColonelPanix
 3. Haoyu_Wang -- https://www.haoyu15.com/services-6, https://editor.p5js.org/Wh1earn/sketches/1r-OWX6-d
 4. Merma MA -- [Blog](https://www.notion.so/ICM-Week-1-Homework-2630f38a654280209b03fbfcfbbb3d7d?source=copy_link) [Self Portrait](https://editor.p5js.org/Merma/sketches/FLgTZbW2J)
 5. Marcy Deng --[Blog](https://www.notion.so/WEEK1-268db8a3939180078b85cef9e7fd755f), [Self Portrait](https://editor.p5js.org/md6434/sketches/y3LnJ5dRE)
-6. Leo Zheng -- [Blog](https://leozhengblog.notion.site/Leo-Zheng-2675eb5fd59f80619fcccb734363af5f?source=copy_link) [Self Portrait](https://editor.p5js.org/leoz1019/sketches/2THG09wU2)
+6. Leo Zheng -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link) [Self Portrait](https://editor.p5js.org/leoz1019/sketches/2THG09wU2)
 7. Alua -- [Week 1](https://www.notion.so/Week-1-269f985ceec080bd81f3f8ae441defd6?source=copy_link), [Self Portrait](https://editor.p5js.org/aluadesigns/sketches/k42QxKIKi)
 8. Yutong [Blog](https://wistful-prepared-b4b.notion.site/Week-1-26969abe4bf08110bd20fbd71cbb0bab?source=copy_link) [Self Portrait](https://editor.p5js.org/dino2001/sketches/n4dlCxGSC)
 9. Tianchen [Week 1 - Self Portrait](https://comfortable-drink-522.notion.site/Week-1-Self-Portrait-26a9066e2c7880898d6aee9f7afb660a), [Self Portrait draft 2](https://editor.p5js.org/tianchengong/sketches/wN6ky3HoX)
