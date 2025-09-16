@@ -38,6 +38,7 @@
    * Jua -- blog (https://www.notion.so/Week-2-26c6da1aec6280439fbcc2de51b7c7f1), self portrait_2 (https://editor.p5js.org/Juakimmie/sketches/8sJd5VZ0R)
    * arjun -- [sketch](https://editor.p5js.org/arjuncodes/sketches/XlW-Oyl8z) | [blog-post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-2). 
    * Nnenna Udumah -- [Codes&Cliches](https://www.notion.so/Week-2-Codes-Cliches-270066ee34fe80b188aaf45b4cfa981b?source=copy_link), (https://editor.p5js.org/nnennaswork/sketches/WgHGRWKhe)
+   * Julia -- [sketch](https://editor.p5js.org/yq2595/sketches/TJuS9ECHR)
 
 ***
 
