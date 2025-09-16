@@ -44,8 +44,7 @@ insta: @ColonelPanix
    * Hexiang（Allen） [self2](https://editor.p5js.org/hq2216/sketches/vP3vbYiQz); [relationships](https://editor.p5js.org/hq2216/sketches/7kUbx--it); [blog](https://www.notion.so/Week2-270a1cbb2c33807b9b22deb900c1aa8e?source=copy_link)
    * Marcy Deng [blog post](https://www.notion.so/WEEK2-26ddb8a3939180cdb1bbd0643745119b?source=copy_link), [self-portrait](https://editor.p5js.org/md6434/sketches/1z1-cwdIh);
    * Bolong Xi [blog post](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [block](https://editor.p5js.org/bx2255/sketches/UCaDevF7h);
-
-
+   * Kylie Rah [blog post]
 
 ***
 
