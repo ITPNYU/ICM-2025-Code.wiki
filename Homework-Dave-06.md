@@ -1,7 +1,7 @@
 # Contact Info
 email: des8963@nyu.edu
 insta: @ColonelPanix
-[office hours:tues](https://calendar.app.google/wmkWKfQD7uWriTtS9)
+[office hours:tues](https://calendar.app.google/2nAff3QxJkH5og1D9)
 
 # Week 3 (due EOD Sept 23)
 
