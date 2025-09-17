@@ -10,7 +10,10 @@ insta: @ColonelPanix
    * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
    * [Bouncing Ball - Works](https://editor.p5js.org/icm4.0/sketches/NSAcBdhia)
 
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1ct8EGlOy_yAjHcF3t8S3BAVAWWeqnfsH/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+* TEST YOURSELF: 
+   - Complete [Worksheet 3](https://docs.google.com/document/d/1ct8EGlOy_yAjHcF3t8S3BAVAWWeqnfsH/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+   - Draw on paper a canvas and describe on your drawing what happens based on the mouse and the login in the followign worksheet: [Drawing Worksheet](https://docs.google.com/document/d/125H8MF5g89FD57Scs_tA2ANDDE9IjdCNtm1a8cfwKNI/edit?tab=t.0)
+
 
 * DO: [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences. 
    - Which choices are easier, harder? Which choices are false choices?
