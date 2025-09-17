@@ -38,6 +38,7 @@ insta: @ColonelPanix
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - David Stein -- This is an example of where I want you to post your question.
    - Baron Si --In real-world web or application development, what are some specific use cases for a frame counter like "frameCount"?
+   - Olivia -- Can we put an if statement inside another if statement? If so, how does the order or logic work when nesting if statements?
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin -- [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l);[Blog](https://www.notion.so/Week-2-2663b21882be8165b679efae53182440?source=copy_link)
