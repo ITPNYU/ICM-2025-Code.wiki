@@ -83,7 +83,6 @@ insta: @ColonelPanix
    * Yuqin -- [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l);[Blog](https://www.notion.so/Week-2-2663b21882be8165b679efae53182440?source=copy_link)
 Question: How do I keep several line() move with my mouse? I can't figure out the last challenge in the work sheet.
    * Zhiwei -- [self-portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq); [relationship](https://editor.p5js.org/zl6424-oss/sketches/Q8LaOULK2) [Blog](https://www.notion.so/week-2-269f8870eb5c80079358e8c7ce3828a5)
-   * YinYang -- [code](https://editor.p5js.org/zl6424-oss/sketches/Q8LaOULK2); [blog](https://www.notion.so/week-2-269f8870eb5c80079358e8c7ce3828a5?source=copy_link)
    * Hexiang（Allen）-- [self2](https://editor.p5js.org/hq2216/sketches/vP3vbYiQz); [relationships](https://editor.p5js.org/hq2216/sketches/7kUbx--it); [blog](https://www.notion.so/Week2-270a1cbb2c33807b9b22deb900c1aa8e?source=copy_link)
    * Marcy Deng -- [blog post](https://www.notion.so/WEEK2-26ddb8a3939180cdb1bbd0643745119b?source=copy_link), [self-portrait](https://editor.p5js.org/md6434/sketches/1z1-cwdIh);
    * Bolong Xi -- [blog post](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [block](https://editor.p5js.org/bx2255/sketches/UCaDevF7h);
