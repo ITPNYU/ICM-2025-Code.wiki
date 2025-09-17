@@ -40,6 +40,7 @@
    * arjun -- [sketch](https://editor.p5js.org/arjuncodes/sketches/XlW-Oyl8z) | [blog-post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-2). 
    * Nnenna Udumah -- [Codes&Cliches](https://www.notion.so/Week-2-Codes-Cliches-270066ee34fe80b188aaf45b4cfa981b?source=copy_link), (https://editor.p5js.org/nnennaswork/sketches/WgHGRWKhe)
    * Julia -- [sketch](https://editor.p5js.org/yq2595/sketches/TJuS9ECHR)
+   * Raven -- [sketch](https://editor.p5js.org/Raven2950/sketches/KqvEp-Dea)
 
 ***
 
