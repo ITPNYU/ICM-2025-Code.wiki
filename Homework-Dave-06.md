@@ -42,6 +42,7 @@ insta: @ColonelPanix
    - Marcy -- I tried to use vector to make mouse-related movement at first but it turns out too confusing, I'm wondering: is using vectors actually supposed to be simpler than defining a bunch of separate variables? I feel like they are both complicated when the code become long
    - Kylie -- 1. I'm a bit confused by the formula for oppositeX: width / 2 - (mouseX - width / 2). I thought we could just use width - mouseX to get the opposite position. What's the difference between these two formulas, and why is the first one used in this sketch? 2. (About the same circle twice in a row) It looks like the code first draws a circle with a diameter of 50, and then immediately draws another one that changes size. Doesn't the second circle() command just draw over the first one? Why do we need to have both lines?
    - Alua -- Could we please cover how the map() function works in class? I used it in my code to change color, and I would like to understand it better.
+   - Tianchen -- I wanted to hide a text and make it shows when mouse is pressed. I put text(content); in the if statements, but it didn't show up.
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin -- [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l);[Blog](https://www.notion.so/Week-2-2663b21882be8165b679efae53182440?source=copy_link)
@@ -59,6 +60,7 @@ Question: How do I keep several line() move with my mouse? I can't figure out th
    * Yutong -- [selfportrait](https://editor.p5js.org/dino2001/sketches/n4dlCxGSC), [Blog](https://www.notion.so/class-2-26969abe4bf0813c9a6af765447d882e?source=copy_link)
    * Olivia -- [blog post](https://sunset-timbale-4ea.notion.site/ICM-Week-1-265c4b454b26808590c2c7e76287cd99?source=copy_link), [Growing Grass](https://editor.p5js.org/olibiabi/sketches/1DZFGrDcU)
    * Alua --[blog post](https://www.notion.so/Week-2-26ff985ceec08045a49ff63e74b54b13?source=copy_link), [Orbiting Circles](https://editor.p5js.org/aluadesigns/sketches/iWtr5dbTX)
+   * Tianchen -- [Title of Blog Post](Link to Blog Post), [Self Portrait draft 4](https://editor.p5js.org/tianchengong/sketches/lUafXDfHZ)
 
 
 ***
