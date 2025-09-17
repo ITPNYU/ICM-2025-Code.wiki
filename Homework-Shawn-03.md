@@ -6,7 +6,7 @@
    * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
    * [Bouncing Ball - Works](https://editor.p5js.org/icm4.0/sketches/NSAcBdhia)
 
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1VogiFJgejtU-MXY9jia-JuE-hDvvC-p_/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1pnPxTdkWGDA6GnnFkgdzBp2TEi1_pi-Z/edit?usp=sharing&ouid=102782770170109987421&rtpof=true&sd=true)
 
 * DO: [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences. 
    - Which choices are easier, harder? Which choices are false choices?
