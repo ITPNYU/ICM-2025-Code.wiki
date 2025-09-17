@@ -40,7 +40,8 @@ insta: @ColonelPanix
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l)
-   * Zhiwei [self-portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq); [YinYang](https://editor.p5js.org/zl6424-oss/sketches/Q8LaOULK2); [blog](https://www.notion.so/week-2-269f8870eb5c80079358e8c7ce3828a5?source=copy_link)
+   * Zhiwei [self-portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq); 
+   * YinYang [code](https://editor.p5js.org/zl6424-oss/sketches/Q8LaOULK2); [blog](https://www.notion.so/week-2-269f8870eb5c80079358e8c7ce3828a5?source=copy_link)
    * Hexiang（Allen） [self2](https://editor.p5js.org/hq2216/sketches/vP3vbYiQz); [relationships](https://editor.p5js.org/hq2216/sketches/7kUbx--it); [blog](https://www.notion.so/Week2-270a1cbb2c33807b9b22deb900c1aa8e?source=copy_link)
    * Marcy Deng [blog post](https://www.notion.so/WEEK2-26ddb8a3939180cdb1bbd0643745119b?source=copy_link), [self-portrait](https://editor.p5js.org/md6434/sketches/1z1-cwdIh);
    * Bolong Xi [blog post](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [block](https://editor.p5js.org/bx2255/sketches/UCaDevF7h);
@@ -49,7 +50,7 @@ insta: @ColonelPanix
    * Haoyu -- [SP](https://editor.p5js.org/Wh1earn/sketches/IoxrTdYyn), [web](https://www.haoyu15.com/services-6)
    * Zixuan -- [self2](https://editor.p5js.org/zw4947/sketches/CZVgN4HMG), [blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link)
    * Leo -- [Self-Portrait](https://editor.p5js.org/leoz1019/sketches/UrRHfkEpz), [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link)
-    *Yutong [selfportrait]https://editor.p5js.org/dino2001/sketches/n4dlCxGSC, Blog https://www.notion.so/class-2-26969abe4bf0813c9a6af765447d882e?source=copy_link 
+    *Yutong [selfportrait]https://editor.p5js.org/dino2001/sketches/n4dlCxGSC, [Blog](https://www.notion.so/class-2-26969abe4bf0813c9a6af765447d882e?source=copy_link)
 ***
 
 # Week 1
