@@ -78,7 +78,7 @@
    - Jasmine -- What are some good ways to measure an image when we need to reproduce it as accurately as possible? For worksheet 3, I used a ruler to measure the width, height, and positions of the shapes, but I’m curious if anyone has smarter ways.  
    — Lingwu -- The fill() function in this editor confuses me. It seems that it can only fill the closed shape produced by a single line of code. I don’t know how to, for example, draw several lines first, combine them into a closed shape, and then apply fill to that shape.
    - Jisoo -- Is there a way to erase or delete a shape other than redrawing? I've used mouseIsPressed function with if, else to make the pen to look like it's moving. And when I did, both of the line(representing a pen) remained on the canvas while pressing and unpressing the mouse. I had to redraw what's under the pen layer to fake the movement. I'm curious if I could make the pen move without redrawing what's under. 
-
+  - Elisa -- In the worksheet, the one for need to let the line rect move towards the mouse, I don't know where is the issue which only can see two lines as the rect is really big? Try to change the canvas but still the same. But the rect is moving towards the mouse.
 
 
                                                                                                                      
@@ -99,3 +99,4 @@
   * Jasmine Chou -- [Week 1 Blog](https://www.notion.so/Week-1-269325e137c6809cb327d56b3916133a?source=copy_link) [Self Portrait](https://editor.p5js.org/sc8142/sketches/OKufgVvhI)
   * Lingwu Li -- [Blog](https://www.notion.so/Week-1-26793d2e6df680939ff4e4d55aef8b54?source=copy_link) [Self Portrait!](https://editor.p5js.org/Lingwuli05/sketches/YelwkSw9x)
   * Jisoo Kim -- [Blog](https://alpine-offer-4da.notion.site/Intro-to-Comp-Media-263ff2fa374080a291b4db1e828e3ac1?source=copy_link), [self Portrait - daydreaming](https://editor.p5js.org/jk9077itp/sketches/53NDvRhbH)
+  * Elisa Yan -- [Blog](https://eyicmblog.cargo.site/week-2), [Self portrait] (https://editor.p5js.org/TIEElisa/sketches/5LLwJ5x2B)
