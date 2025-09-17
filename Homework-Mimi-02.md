@@ -32,6 +32,7 @@
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Lingwu Li -- [Blog](https://www.notion.so/Week-2-26e93d2e6df680808254eb82666a76e5?source=copy_link) [Sketch](https://editor.p5js.org/Lingwuli05/sketches/g9UIY5fwz)
    * Aditya De [Blog](https://rococo-swan-aa71cf.netlify.app/), [Sketch](https://editor.p5js.org/ad7944/sketches/sCPQrJcjj)
+   * Brian B -- [https://www.notion.so/bjb2018/Conditionals-271cc69c745e8097851ee0160c063210?source=copy_link], [https://editor.p5js.org/bthedrop/full/ERrZc6ywS]
 
 ***
 
