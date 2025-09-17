@@ -46,7 +46,7 @@ insta: @ColonelPanix
    * Bolong Xi [blog post](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [block](https://editor.p5js.org/bx2255/sketches/UCaDevF7h);
    * Kylie Rah [blog post]
    * Merma [self2](https://editor.p5js.org/Merma/sketches/nR0z9qH_y) [blog post](https://www.notion.so/ICM-Week-2-Homework-2700f38a654280edbbdbdcabd1b3b47e?source=copy_link)
-
+   * Haoyu -- [SP](https://editor.p5js.org/Wh1earn/sketches/IoxrTdYyn), [web](https://www.haoyu15.com/services-6)
 ***
 
 # Week 1
