@@ -5,6 +5,7 @@ insta: @ColonelPanix
 # Week 3 (due EOD Sept 23)
 
 * RESOURCES FROM CLASS:
+   * [Class Notes](https://www.notion.so/colonelpanix/ICM-Fall-2025-Week-3-Expressions-Conditions-Loops-2631fa2e49d981fd9f92ccee845fc577)
    * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/lFDDYWtnI)
    * [3 columns](https://editor.p5js.org/icm4.0/sketches/dwXop30AH)
    * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
