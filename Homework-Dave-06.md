@@ -36,6 +36,7 @@ insta: @ColonelPanix
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   - David Stein -- This is an example of where I want you to post your question.
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
