@@ -46,6 +46,7 @@
    * Jasmine -- [sketch](https://editor.p5js.org/sc8142/sketches/zyxU-nl3-) [Week2 Blog](https://www.notion.so/Week-2-271325e137c6807ea7a8c2f3e8ed0b7a?source=copy_link)
    * Elisa -- [Blog](https://eyicmblog.cargo.site/week-2), [Self portrait](https://editor.p5js.org/TIEElisa/sketches/5LLwJ5x2B)
    * Jisoo -- [blog](https://alpine-offer-4da.notion.site/ICM-263ff2fa374080a291b4db1e828e3ac1?source=copy_link), [stage](https://editor.p5js.org/jk9077itp/sketches/TN4g80L75)
+   * Gerardo -- [Blog] (https://magnificent-thrush-e21.notion.site/Week-2-271af22aea5880c1be3acd7950b6eab3)
 
 # Week 1
 * RESOURCES FROM CLASS:
