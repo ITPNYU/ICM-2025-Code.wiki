@@ -41,6 +41,7 @@
    * Nnenna Udumah -- [Codes&Cliches](https://www.notion.so/Week-2-Codes-Cliches-270066ee34fe80b188aaf45b4cfa981b?source=copy_link), (https://editor.p5js.org/nnennaswork/sketches/WgHGRWKhe)
    * Julia -- [sketch](https://editor.p5js.org/yq2595/sketches/TJuS9ECHR)
    * Raven -- [sketch](https://editor.p5js.org/Raven2950/sketches/KqvEp-Dea)
+   * Jasmine -- [sketch](https://editor.p5js.org/sc8142/sketches/zyxU-nl3-) [Week2 Blog](https://www.notion.so/Week-2-271325e137c6807ea7a8c2f3e8ed0b7a?source=copy_link)
 
 ***
 
