@@ -57,6 +57,8 @@ Question: How do I keep several line() move with my mouse? I can't figure out th
    * Leo -- [Self-Portrait](https://editor.p5js.org/leoz1019/sketches/UrRHfkEpz), [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link)
    * Yutong -- [selfportrait](https://editor.p5js.org/dino2001/sketches/n4dlCxGSC), [Blog](https://www.notion.so/class-2-26969abe4bf0813c9a6af765447d882e?source=copy_link)
    * Olivia -- [blog post](https://sunset-timbale-4ea.notion.site/ICM-Week-1-265c4b454b26808590c2c7e76287cd99?source=copy_link), [Growing Grass](https://editor.p5js.org/olibiabi/sketches/1DZFGrDcU)
+   * Alua --[blog post](https://www.notion.so/Week-2-26ff985ceec08045a49ff63e74b54b13?source=copy_link), [Orbiting Circles](https://editor.p5js.org/aluadesigns/sketches/iWtr5dbTX)
+
 
 ***
 
