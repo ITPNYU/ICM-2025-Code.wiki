@@ -35,6 +35,7 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Shentong Yu -- I have problem with Worksheet Q6. I am not sure why the way I declare some variable depends on other variable didn't work as expected. Please refer to my sketch [here](https://editor.p5js.org/sy2794/sketches/PUtw7egRE)
    * Noora -- Is there an easy way to make my sketch run draw() only every x frames, instead of on every frame? 
    * Kassia Kang -- I'm also confused about question 6 on the worksheet. Could we go over the math behind the positioning?
+* Jacob -- what are the limitations of constraint? I could not get it to work.
  
 
 #### Homework Links
@@ -44,6 +45,7 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Shentong Yu -- [Week 2 Blog Post](https://www.notion.so/Week-2-Learning-Notes-Sketch-26aa9f1b920d8031829bc41f6d3d2327?source=copy_link), [Week 2 - DJ](https://editor.p5js.org/sy2794/sketches/cdV0Qkk3o)
    * Noora Zhang -- [ICM WEEK02](https://www.notion.so/WEEK02-26a400f5c186802da007f08ed07dc242?pvs=25)，[HeartTrail（https://editor.p5js.org/noora0816/sketches/CgWi_JCb0）
    * Kassia Kang -- [WEEK 2](https://kassiakang.org/2025/09/15/week-2-2/), [Relationship](https://editor.p5js.org/KassiaKang/sketches/rDkcR6BTO)
+* Jacob Watkins -- [Week 2](https://editor.p5js.org/Oremoose/sketches/mdxFYu2Z8)
 
 
 
