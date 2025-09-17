@@ -2,7 +2,37 @@
 email: des8963@nyu.edu
 insta: @ColonelPanix
 
-# Week 2
+# Week 3 (due EOD Sept 23)
+
+* RESOURCES FROM CLASS:
+   * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/lFDDYWtnI)
+   * [3 columns](https://editor.p5js.org/icm4.0/sketches/dwXop30AH)
+   * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
+   * [Bouncing Ball - Works](https://editor.p5js.org/icm4.0/sketches/NSAcBdhia)
+
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1ct8EGlOy_yAjHcF3t8S3BAVAWWeqnfsH/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+
+* DO: [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences. 
+   - Which choices are easier, harder? Which choices are false choices?
+   - What internal or external factors influence the choice? How do others’ choices affect your choices?
+   - What choices surprise you with unexpected outcomes?
+   - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||) 
+   - *Work in Pairs* Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.   
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+ 
+#### Homework Links: 1 Sketch Per Pair
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+
+***
+
+# Week 2 (due EOD Sep 16)
 
 * RESOURCES FROM CLASS:
    * [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-2-Data-Variables-2631fa2e49d981ba8228c4cf3f0ba1b7?source=copy_link)
