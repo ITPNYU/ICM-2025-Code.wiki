@@ -12,7 +12,7 @@ insta: @ColonelPanix
 
 * TEST YOURSELF: 
    - Complete [Worksheet 3](https://docs.google.com/document/d/1ct8EGlOy_yAjHcF3t8S3BAVAWWeqnfsH/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
-   - Draw on paper a canvas and label on your drawing what happens based on the mouse position and the logic in the followign worksheet: [Drawing Worksheet](https://docs.google.com/document/d/125H8MF5g89FD57Scs_tA2ANDDE9IjdCNtm1a8cfwKNI/edit?tab=t.0)
+   - Draw on paper a canvas and label on your drawing what happens based on the mouse position and the logic in the followign worksheet. (take a picture of your paper(s) and place on your blog): [Drawing Worksheet](https://docs.google.com/document/d/125H8MF5g89FD57Scs_tA2ANDDE9IjdCNtm1a8cfwKNI/edit?tab=t.0)
 
 
 * DO: [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences. 
