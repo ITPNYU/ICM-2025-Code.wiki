@@ -46,6 +46,9 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Noora Zhang -- [ICM WEEK02](https://www.notion.so/WEEK02-26a400f5c186802da007f08ed07dc242?pvs=25)，[HeartTrail（https://editor.p5js.org/noora0816/sketches/CgWi_JCb0）
    * Kassia Kang -- [WEEK 2](https://kassiakang.org/2025/09/15/week-2-2/), [Relationship](https://editor.p5js.org/KassiaKang/sketches/rDkcR6BTO)
 * Jacob Watkins -- [Week 2](https://editor.p5js.org/Oremoose/sketches/mdxFYu2Z8)
+* Jeremy Deutsch -- [Week 2](https://editor.p5js.org/xelsed/sketches/PCpw5u-VD)
+
+
 
 
 
