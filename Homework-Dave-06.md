@@ -43,6 +43,7 @@ insta: @ColonelPanix
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin -- [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l);[Blog](https://www.notion.so/Week-2-2663b21882be8165b679efae53182440?source=copy_link)
+Question: How do I keep several line() move with my mouse? I can't figure out the last challenge in the work sheet.
    * Zhiwei -- [self-portrait](https://editor.p5js.org/zl6424-oss/sketches/F9jWnXrRq); [Blog](https://www.notion.so/week-2-269f8870eb5c80079358e8c7ce3828a5)
    * YinYang -- [code](https://editor.p5js.org/zl6424-oss/sketches/Q8LaOULK2); [blog](https://www.notion.so/week-2-269f8870eb5c80079358e8c7ce3828a5?source=copy_link)
    * Hexiang（Allen）-- [self2](https://editor.p5js.org/hq2216/sketches/vP3vbYiQz); [relationships](https://editor.p5js.org/hq2216/sketches/7kUbx--it); [blog](https://www.notion.so/Week2-270a1cbb2c33807b9b22deb900c1aa8e?source=copy_link)
