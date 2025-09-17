@@ -39,7 +39,7 @@ insta: @ColonelPanix
    - David Stein -- This is an example of where I want you to post your question.
    - Baron Si --In real-world web or application development, what are some specific use cases for a frame counter like "frameCount"?
    - Olivia -- Can we put an if statement inside another if statement? If so, how does the order or logic work when nesting if statements?
-   - Marcy Deng -- I tried to use vector to make mouse-related movement at first but it turns out too confusing, I'm wondering: is using vectors actually supposed to be simpler than defining a bunch of separate variables? I feel like they are both complicated when the code become long
+   - Marcy -- I tried to use vector to make mouse-related movement at first but it turns out too confusing, I'm wondering: is using vectors actually supposed to be simpler than defining a bunch of separate variables? I feel like they are both complicated when the code become long
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin -- [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l);[Blog](https://www.notion.so/Week-2-2663b21882be8165b679efae53182440?source=copy_link)
