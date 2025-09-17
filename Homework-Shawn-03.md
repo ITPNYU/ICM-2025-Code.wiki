@@ -78,7 +78,7 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Kassia Kang -- [WEEK 2](https://kassiakang.org/2025/09/15/week-2-2/), [Relationship](https://editor.p5js.org/KassiaKang/sketches/rDkcR6BTO)
 * Jacob Watkins -- [Week 2](https://editor.p5js.org/Oremoose/sketches/mdxFYu2Z8)
 * Jeremy Deutsch -- [Week 2](https://editor.p5js.org/xelsed/sketches/PCpw5u-VD)
-* Minami Matsumoto -- [Week 2 Blog](Link to Blog Post), [Penguin and Fish](https://editor.p5js.org/mandm/sketches/NmPpB_tup)
+* Minami Matsumoto -- [Week 2 Blog](https://www.notion.so/3-ICM-271771e09b35807984bac18577ca8b27), [Penguin and Fish](https://editor.p5js.org/mandm/sketches/NmPpB_tup)
 * Minglu Zhong -- [Week 2](https://editor.p5js.org/mz4281/sketches/QTbsvSL5L),[Self2](https://editor.p5js.org/mz4281/sketches/EhFgGpyyF)
 
 
