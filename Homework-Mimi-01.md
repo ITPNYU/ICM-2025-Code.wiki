@@ -33,6 +33,7 @@
    - Nnenna -- no questions
    - Raven -- For the fourth problem about the movement of small balls in the worksheet, is there any way to make the balls moving toward the four corners and the balls moving in the vertical direction still reach the boundaries at the same time when the size and proportion of the slide change? Additionally, how can we simplify the previous process of defining and setting the x and y coordinates of each ball, without having to set each one individually?
    - Elisa -- In the worksheet, the one for need to let the line rect move towards the mouse, I don't know where is the issue which only can see two lines as the rect is really big? Try to change the canvas but still the same. But the rect is moving towards the mouse.
+   - Gerardo -- In Q6, how could I stop my rectangle for being resized and also how can I implement an easing formula with my current code?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
