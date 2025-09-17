@@ -1,10 +1,9 @@
 # Week 3
 
 * RESOURCES FROM CLASS:
-   * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/lFDDYWtnI)
-   * [3 columns](https://editor.p5js.org/icm4.0/sketches/dwXop30AH)
-   * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
-   * [Bouncing Ball - Works](https://editor.p5js.org/icm4.0/sketches/NSAcBdhia)
+   * [Rect Lines toward mouse](https://editor.p5js.org/shawn/sketches/GRU6CfHra)
+* [Button](https://editor.p5js.org/shawn/sketches/TrRQft9o2)
+   * [Bouncing Ball](https://editor.p5js.org/shawn/sketches/mYbbGj4Nu)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1pnPxTdkWGDA6GnnFkgdzBp2TEi1_pi-Z/edit?usp=sharing&ouid=102782770170109987421&rtpof=true&sd=true)
 
