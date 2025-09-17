@@ -86,7 +86,7 @@ Question: How do I keep several line() move with my mouse? I can't figure out th
    * Hexiang（Allen）-- [self2](https://editor.p5js.org/hq2216/sketches/vP3vbYiQz); [relationships](https://editor.p5js.org/hq2216/sketches/7kUbx--it); [blog](https://www.notion.so/Week2-270a1cbb2c33807b9b22deb900c1aa8e?source=copy_link)
    * Marcy Deng -- [blog post](https://www.notion.so/WEEK2-26ddb8a3939180cdb1bbd0643745119b?source=copy_link), [self-portrait](https://editor.p5js.org/md6434/sketches/1z1-cwdIh);
    * Bolong Xi -- [blog post](https://www.notion.so/ICM-2688bb414a4c8084a3fefc4b60d91d6b?source=copy_link), [block](https://editor.p5js.org/bx2255/sketches/UCaDevF7h);
-   * Kylie Rah -- [blog post] [Relationships](https://editor.p5js.org/kr3531/sketches/Sgapr-JRE)
+   * Kylie Rah -- [blog post](https://www.notion.so/Week-2-2715cc4dfdba80a3b56ef5992d884161?source=copy_link) [Relationships](https://editor.p5js.org/kr3531/sketches/Sgapr-JRE)
    * Merma -- [self2](https://editor.p5js.org/Merma/sketches/nR0z9qH_y) [blog post](https://www.notion.so/ICM-Week-2-Homework-2700f38a654280edbbdbdcabd1b3b47e?source=copy_link)
    * Haoyu -- [SP](https://editor.p5js.org/Wh1earn/sketches/IoxrTdYyn), [web](https://www.haoyu15.com/services-6)
    * Zixuan -- [self2](https://editor.p5js.org/zw4947/sketches/CZVgN4HMG), [blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link)
