@@ -66,6 +66,7 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Noora -- Is there an easy way to make my sketch run draw() only every x frames, instead of on every frame? 
    * Kassia Kang -- I'm also confused about question 6 on the worksheet. Could we go over the math behind the positioning?
 * Jacob -- what are the limitations of constraint? I could not get it to work.
+* Jeremy -- I need to ask another student where the worksheet is!
  
 
 #### Homework Links
