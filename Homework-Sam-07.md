@@ -93,7 +93,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 2
@@ -154,9 +154,17 @@ With this in mind:
 ### Slides and Demos
 * [Slides](https://docs.google.com/presentation/d/1WVOIrYBOnBCOQz6TlK3lIObOM7rPawz17kG3TLjHDo4/edit?usp=sharing)
 * Demos
-   * 
+   * [Conditionals Basic](https://editor.p5js.org/samheckle/sketches/DSdXZPPiz)
+      * `if`, `else if` and `else` syntax
+   * [Booleans](https://editor.p5js.org/samheckle/sketches/qIfTuTC7_)
+      *  boolean logic in `if` statements, using `!` 
+   * [Events, part 1](https://editor.p5js.org/samheckle/sketches/N8Qo-qR57)
+      *  using `&&` with `mouseIsPressed`
+   * [Events, part 2](https://editor.p5js.org/samheckle/sketches/nDeh2rB1d)
+      *  `mousePressed()`
 
 ## Misc Links
+* [All events in p5](https://p5js.org/reference/#Events)
 
 ## Assignment
 - [ ] [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a single sketch that asks people to make difficult choices that have surprising consequences.
