@@ -43,6 +43,7 @@ insta: @ColonelPanix
    - Kylie -- 1. I'm a bit confused by the formula for oppositeX: width / 2 - (mouseX - width / 2). I thought we could just use width - mouseX to get the opposite position. What's the difference between these two formulas, and why is the first one used in this sketch? 2. (About the same circle twice in a row) It looks like the code first draws a circle with a diameter of 50, and then immediately draws another one that changes size. Doesn't the second circle() command just draw over the first one? Why do we need to have both lines?
    - Alua -- Could we please cover how the map() function works in class? I used it in my code to change color, and I would like to understand it better.
    - Tianchen -- I wanted to hide a text and make it shows when mouse is pressed. I put text(content); in the if statements, but it didn't show up.
+   - Haoyu -- Same with Alua about the map() code
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin -- [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l);[Blog](https://www.notion.so/Week-2-2663b21882be8165b679efae53182440?source=copy_link)
