@@ -1,9 +1,9 @@
 # Week 3
 
 * RESOURCES FROM CLASS:
-   * [Rect Lines toward mouse](https://editor.p5js.org/shawn/sketches/GRU6CfHra)
+* [Rect Lines toward mouse](https://editor.p5js.org/shawn/sketches/GRU6CfHra)
 * [Button](https://editor.p5js.org/shawn/sketches/TrRQft9o2)
-   * [Bouncing Ball](https://editor.p5js.org/shawn/sketches/mYbbGj4Nu)
+* [Bouncing Ball](https://editor.p5js.org/shawn/sketches/mYbbGj4Nu)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1pnPxTdkWGDA6GnnFkgdzBp2TEi1_pi-Z/edit?usp=sharing&ouid=102782770170109987421&rtpof=true&sd=true)
 
