@@ -138,3 +138,4 @@ TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and var
    * Ceren Eskicirak -- Week One Home Work(https://www.notion.so/ceren-eskicirak/Intro-to-Comp-01-26a673d784e780549b01ef8ef557be66),
 [Self-Portrait](https://editor.p5js.org/iceski/sketches/okTldO0n1)
    * Jeremy Deutsch -- Week One Home Work (https://editor.p5js.org/xelsed/sketches/_KxT8e6Xo, [self-portrait], https://github.com/xelsed/ITP-ICMhw/blob/main/README.md, [BLOG]
+   * Minami Matsumoto -- [Week 2 Blog](Link to Blog Post), [Penguin and Fish](https://editor.p5js.org/mandm/sketches/NmPpB_tup)
