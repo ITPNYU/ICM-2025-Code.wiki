@@ -34,6 +34,7 @@
    * Aditya De [Blog](https://rococo-swan-aa71cf.netlify.app/), [Sketch](https://editor.p5js.org/ad7944/sketches/sCPQrJcjj)
    * Brian B -- [Blog](https://www.notion.so/bjb2018/Conditionals-271cc69c745e8097851ee0160c063210?source=copy_link), [Sketch](https://editor.p5js.org/bthedrop/full/ERrZc6ywS)
 * Kayla Shomar-Corbett -- [intro to comp media - week 3] (https://www.tumblr.com/kscitp/794991632050225152/intro-to-comp-media-week-3?source=share)
+*Alyssa Li--(https://editor.p5js.org/alyssalij/sketches/B1LBcQuRB)
 
 ***
 
