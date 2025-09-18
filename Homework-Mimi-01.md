@@ -1,6 +1,7 @@
 # Week 3
 
 * RESOURCES FROM CLASS:
+   * [Dynamic line() drawing](https://editor.p5js.org/icm4.0/sketches/96HuBpQgN)
    * [width-2-height corners](https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
    * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/lFDDYWtnI)
    * [3 columns](https://editor.p5js.org/icm4.0/sketches/dwXop30AH)
