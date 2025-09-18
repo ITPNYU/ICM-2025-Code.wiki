@@ -79,3 +79,4 @@
    * Alyssa Li --[ICM Blog](https://www.notion.so/ICM-Blog-26a137cd3718806bb840d27c45e87936?source=copy_link),[Sketch]
 (https://editor.p5js.org/alyssalij/sketches/tnUn0zpyE)
    * Michael Nadav -- https://editor.p5js.org/MichaelNadavNYU/sketches/mKM4fEf8F, https://docs.google.com/document/d/1Ll4lsn2E_boAZhpdUgxJ6YTVI0oRmLB0_a7ekfIxXZI/edit?tab=t.0
+* Kayla Shomar-Corbett -- [intro to comp media - week 3] (https://www.tumblr.com/kscitp/794991632050225152/intro-to-comp-media-week-3?source=share)
