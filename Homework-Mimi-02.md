@@ -27,6 +27,8 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   - I’m curious—besides drawing visuals, what other kinds of things can p5.js be used for? -Lingwu
+
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
