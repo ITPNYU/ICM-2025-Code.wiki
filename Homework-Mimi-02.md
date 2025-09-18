@@ -38,6 +38,7 @@
 * Kayla Shomar-Corbett -- [intro to comp media - week 3] (https://www.tumblr.com/kscitp/794991632050225152/intro-to-comp-media-week-3?source=share)
 * Alyssa Li--(https://editor.p5js.org/alyssalij/sketches/B1LBcQuRB)
 * Cathy Doss-- [Blog], [sketch](https://editor.p5js.org/cvd9683-gif/sketches/3Kx817msE)
+* Betty Zhang-- [Blog](https://volcano-hamburger-626.notion.site/Week-2-2025-9-11-272e739d23aa80a6936be42a604b3179?source=copy_link) [Sketch](https://editor.p5js.org/bettyz-mushroom/sketches/MhkxKHkTV)
 
 
 ***
