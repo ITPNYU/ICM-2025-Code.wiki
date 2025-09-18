@@ -39,7 +39,7 @@
 * Alyssa Li--[Blog](https://www.notion.so/week2-272137cd3718808cb57bdcbe80d1931c?source=copy_link)[Sketch](https://editor.p5js.org/alyssalij/sketches/B1LBcQuRB)
 * Cathy Doss-- [blog](https://www.notion.so/Week-2-272fa643e37b80f3b13fda3bbd524cca?source=copy_link), [sketch](https://editor.p5js.org/cvd9683-gif/sketches/3Kx817msE)
 * Betty Zhang-- [Blog](https://volcano-hamburger-626.notion.site/Week-2-2025-9-11-272e739d23aa80a6936be42a604b3179?source=copy_link) [Sketch](https://editor.p5js.org/bettyz-mushroom/sketches/MhkxKHkTV)
-* Michael Nadav-- https://editor.p5js.org/MichaelNadavNYU/sketches/qpN78-mtP
+* Michael Nadav-- (https://editor.p5js.org/MichaelNadavNYU/sketches/qpN78-mtP)[Sketch]
 
 
 ***
