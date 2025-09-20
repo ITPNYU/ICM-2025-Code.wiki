@@ -289,17 +289,19 @@ Grouping variables into object literals and passing to functions as parameter va
   - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
 
 </details>
+
+<details open>
 <summary>
 
 ## Week 3 • Sept 22 • Interaction with Conditionals
 
 </summary>
 
-### [Week 3 Slides]()
+### Resources
 
-### [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/03_interaction.md)
+- [Week 3 Slides](https://docs.google.com/presentation/d/10XioMFTb1ErHX94ZynxV3JKXkuc2LIWUAhft8krBXuk/edit?slide=id.p#slide=id.p)
 
-### Additional p5js Resources
+- [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/03_interaction.md)
 
 - [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
 - [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
