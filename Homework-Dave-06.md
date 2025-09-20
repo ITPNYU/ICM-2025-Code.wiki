@@ -30,6 +30,7 @@ insta: @ColonelPanix
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+- Tianchen: I don't understand why [this](https://editor.p5js.org/tianchengong/sketches/UAtqxrDcR)doesn't work.
 
  
 #### Homework Links: 1 Sketch Per Pair
