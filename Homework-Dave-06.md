@@ -35,7 +35,7 @@ insta: @ColonelPanix
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-   * Tianchen -- [Week 3 - Difficult Choice](https://comfortable-drink-522.notion.site/Blog-3-Difficult-Choice-2749066e2c78801eb5f0f3c9fa21cf4a), [Sketch: Red Rose, White Rose] (https://editor.p5js.org/tianchengong/sketches/1p9FFv-Z2)
+   * Tianchen -- [Week 3 - Difficult Choice](https://comfortable-drink-522.notion.site/Blog-3-Difficult-Choice-2749066e2c78801eb5f0f3c9fa21cf4a), [Sketch: Red Rose, White Rose](https://editor.p5js.org/tianchengong/sketches/1p9FFv-Z2)
 
 ***
 
