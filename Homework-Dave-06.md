@@ -37,7 +37,7 @@ insta: @ColonelPanix
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Tianchen -- [Week 3 - Difficult Choice](https://comfortable-drink-522.notion.site/Blog-3-Difficult-Choice-2749066e2c78801eb5f0f3c9fa21cf4a), [Sketch: Red Rose, White Rose](https://editor.p5js.org/tianchengong/sketches/1p9FFv-Z2)
    * Olivia -- [Week 3](https://sunset-timbale-4ea.notion.site/Week-3-275c4b454b2680c79a2de70662e59148?source=copy_link), [berries or flower](https://editor.p5js.org/olibiabi/sketches/MW1_eyB1F)
-   * Marcy -- [Blog Post](https://www.notion.so/WEEK3-272db8a3939180eda494e19c614f96e9?source=copy_link), [Cat or Dog](https://editor.p5js.org/md6434/sketches/cTblECOkh) 
+   * Marcy -- [Week 3](https://www.notion.so/WEEK3-272db8a3939180eda494e19c614f96e9?source=copy_link), [Cat or Dog](https://editor.p5js.org/md6434/sketches/cTblECOkh) 
 ***
 
 # Week 2 (due EOD Sep 16)
