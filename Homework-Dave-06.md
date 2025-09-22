@@ -31,6 +31,7 @@ insta: @ColonelPanix
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Tianchen: I don't understand why [this](https://editor.p5js.org/tianchengong/sketches/UAtqxrDcR)doesn't work.
+   -Yutong: 1.the usage of prev, and preload? 2.how index "i" works?
 
  
 #### Homework Links: 1 Sketch Per Pair
@@ -38,6 +39,7 @@ insta: @ColonelPanix
    * Tianchen -- [Week 3 - Difficult Choice](https://comfortable-drink-522.notion.site/Blog-3-Difficult-Choice-2749066e2c78801eb5f0f3c9fa21cf4a), [Sketch: Red Rose, White Rose](https://editor.p5js.org/tianchengong/sketches/1p9FFv-Z2)
    * Olivia -- [Week 3](https://sunset-timbale-4ea.notion.site/Week-3-275c4b454b2680c79a2de70662e59148?source=copy_link), [berries or flower](https://editor.p5js.org/olibiabi/sketches/MW1_eyB1F)
    * Marcy -- [Week 3](https://www.notion.so/WEEK3-272db8a3939180eda494e19c614f96e9?source=copy_link), [Cat or Dog](https://editor.p5js.org/md6434/sketches/cTblECOkh) 
+   *Yutong [blog]https://www.notion.so/class-3-26969abe4bf081f4920afbdd9fe5fdd5?source=copy_link, [dino and horse] https://editor.p5js.org/dino2001/full/nhn6qv_VL
 ***
 
 # Week 2 (due EOD Sep 16)
