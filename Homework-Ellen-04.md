@@ -261,8 +261,8 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
   - [Two roads diverged in a yellow wood, And sorry I could not travel
     both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken)
     Life is full of difficult choices, use conditional statements to control the
-    flow of your programs. Create a sketch that asks people to make difficult
-    choices that have surprising consequences.
+    flow of your programs. Create a sketch that asks people to make 
+    choices that have consequences.
   - Which choices are easier, harder? Which choices are false choices?
   - What internal or external factors influence the choice? How do others’ choices affect your choices?
   - What choices surprise you with unexpected outcomes?
