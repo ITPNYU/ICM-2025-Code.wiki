@@ -8,7 +8,7 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 - Week 6 • Oct 14 • More Repetition with Classes
 - Week 7 • Oct 20 • The DOM: HTML and CSS
 
-<details open>
+<details close>
 <summary>
 
 # Support
@@ -38,7 +38,7 @@ All assignments are **due the night before class**
 
 </details>
 
-<details open>
+<details close>
 <summary>
 
 # About
