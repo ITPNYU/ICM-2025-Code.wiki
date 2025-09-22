@@ -225,3 +225,55 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
     and [Conditionals (If, Else If,
     Else)](https://www.pattvira.com/intro-to-creative-coding/conditionals-if-else-if-else)
     ~20min
+
+## Week 3 • Sept 22 • Interaction with Conditionals
+
+### In class
+
+- Share our homework
+- Relational expressions and conditional statements
+- Boolean variables
+- Combining expressions
+
+### Resources
+
+- [Week 3 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/03_interaction.md)
+- p5 Reference tutorial:
+  [Interactivity](https://archive.p5js.org/learn/interactivity.html) with the
+  mouse and keyboard events (mousePressed vs mouseClicked, etc.)
+
+### Examples
+
+- [random number generator](https://editor.p5js.org/enickles/sketches/PH0VrDyj2)
+- [opposites: order vs chaos with
+  reset](https://editor.p5js.org/enickles/sketches/OFD41LcHX)
+- [checking multiple conditions, hover
+  columns](https://editor.p5js.org/enickles/sketches/2i9wtGvNv)
+- [Boolean variables with if
+  statements](https://editor.p5js.org/enickles/sketches/9XTE7dk2O)
+- [toggle switch](https://editor.p5js.org/enickles/sketches/LmB_1p2Ha)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/16cLeRFr4y_Q-3LwdEDS0yRIoGe1yqy7A1zysbEqofQs/edit?tab=t.0)
+- CREATE • CHOICES
+  - [Two roads diverged in a yellow wood, And sorry I could not travel
+    both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken)
+    Life is full of difficult choices, use conditional statements to control the
+    flow of your programs. Create a sketch that asks people to make difficult
+    choices that have surprising consequences.
+  - Which choices are easier, harder? Which choices are false choices?
+  - What internal or external factors influence the choice? How do others’ choices affect your choices?
+  - What choices surprise you with unexpected outcomes?
+  - Can you combine choices to create hard-to-predict results? (Hint: Use `&&`
+    and `||`)
+  - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+- WATCH
+  - [Coding Train Videos
+    4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about loops ~25min
+  - Optional: Patt Vira’s tutorials on [While Loop](https://www.pattvira.com/intro-to-creative-coding/while-loop), [For Loop](https://www.pattvira.com/intro-to-creative-coding/for-loop), [Nested
+    Loop](https://www.pattvira.com/intro-to-creative-coding/nested-loop), [2D
+    Grid with Nested
+    Loop](https://www.pattvira.com/coding-tutorials/v/2d-grid-nested-loop) ~28min
