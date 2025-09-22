@@ -40,6 +40,7 @@ insta: @ColonelPanix
    * Olivia -- [Week 3](https://sunset-timbale-4ea.notion.site/Week-3-275c4b454b2680c79a2de70662e59148?source=copy_link), [berries or flower](https://editor.p5js.org/olibiabi/sketches/MW1_eyB1F)
    * Marcy -- [Week 3](https://www.notion.so/WEEK3-272db8a3939180eda494e19c614f96e9?source=copy_link), [Cat or Dog](https://editor.p5js.org/md6434/sketches/cTblECOkh) 
    * Yutong [blog](https://www.notion.so/class-3-26969abe4bf081f4920afbdd9fe5fdd5?source=copy_link), [dino and horse](https://editor.p5js.org/dino2001/full/nhn6qv_VL)
+   * Haoyu -- [Blog](https://www.haoyu15.com/services-6), [Photos](https://editor.p5js.org/Wh1earn/sketches/68-2xV3Wy)
 ***
 
 # Week 2 (due EOD Sep 16)
