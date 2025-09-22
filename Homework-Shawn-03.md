@@ -24,6 +24,7 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+   * Group of 3 (Jeremy,Kurt && Jacob) -- [dogeball mini game](https://editor.p5js.org/Oremoose/sketches/0eWiEO91n) -- any other comments
 
 ***
 
