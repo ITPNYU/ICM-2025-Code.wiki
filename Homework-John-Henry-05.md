@@ -20,6 +20,8 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 - [The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)
 - [How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
+- [Weekly Questions](https://docs.google.com/document/d/1OhhucyvKpaS5eRqpO5FPzSTSAld6mvoOBBjZOhSq5OQ/edit?tab=t.ql9w5z1qf56w#heading=h.5rc5x9ibgvoe)
+
 ## Homework
 
 Submit all assignments using [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7)
