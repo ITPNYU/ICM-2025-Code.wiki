@@ -25,7 +25,7 @@
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Group of 3 (Jeremy,Kurt && Jacob) -- [dogeball mini game](https://editor.p5js.org/Oremoose/sketches/0eWiEO91n) -- any other comments
-   * Yuechen & Shentong -- [SpongeBob SquarePants Photo Wall](https://www.notion.so/SpongeBob-SquarePants-Photo-Wall-Shentong-Yuechen-275d824c4c32801cbd9be34eb31a863c?source=copy_link), [Yuechen's Input Sketch](https://editor.p5js.org/YuechenLiu/sketches/bfUhZRgPG),[Shentong's Output Sketch](https://editor.p5js.org/sy2794/sketches/ex15Mgv3bG) -- any other comments
+   * Yuechen & Shentong -- [SpongeBob SquarePants Photo Wall](https://www.notion.so/SpongeBob-SquarePants-Photo-Wall-Shentong-Yuechen-275d824c4c32801cbd9be34eb31a863c?source=copy_link), [Yuechen's Input Sketch](https://editor.p5js.org/YuechenLiu/sketches/bfUhZRgPG),[Shentong's Output Sketch](https://editor.p5js.org/sy2794/sketches/ex15Mgv3b) -- any other comments
 ***
 
 # WEEK 2
