@@ -41,6 +41,7 @@ insta: @ColonelPanix
    * Marcy -- [Week 3](https://www.notion.so/WEEK3-272db8a3939180eda494e19c614f96e9?source=copy_link), [Cat or Dog](https://editor.p5js.org/md6434/sketches/cTblECOkh) 
    * Yutong [blog](https://www.notion.so/class-3-26969abe4bf081f4920afbdd9fe5fdd5?source=copy_link), [dino and horse](https://editor.p5js.org/dino2001/full/nhn6qv_VL)
    * Haoyu -- [Blog](https://www.haoyu15.com/services-6), [Photos](https://editor.p5js.org/Wh1earn/sketches/68-2xV3Wy)
+   * Bolong -- [Blog](https://www.notion.so/09-17-2025-2718bb414a4c804c95d6e7a7e25152a4?source=copy_link), [Story](https://editor.p5js.org/bx2255/sketches/J06f9GZd_)
 ***
 
 # Week 2 (due EOD Sep 16)
