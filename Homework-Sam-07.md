@@ -131,7 +131,7 @@ With this in mind:
 </details>
 
 
-<details open>
+<details>
 <summary>
 
 # Week 3
@@ -172,6 +172,46 @@ With this in mind:
     * What internal or external factors influence the choice? How do others’ choices affect your choices?
     * What choices surprise you with unexpected outcomes?
     * Can you combine choices to create hard-to-predict results? (Hint: Use `&&` and `||`)
+- [ ] Write a blog post documenting your artistic process. 
+
+
+
+</details>
+
+<details open>
+<summary>
+
+# Week 4
+
+</summary>
+
+## Outline
+* Homework share
+* Introduction to Repetition 
+
+## Links and Resources to Review
+* Review [ICM Week 4 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/04_loops.md)
+   * The weekly ICM notes should be reviewed
+* Practice [Week 4 Worksheet](https://docs.google.com/document/d/1NHoUwBm79tLKldonFNaINmg0KA0mbhOp/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+    * Today's practice exercises will go through the week 4 worksheet.
+* Review Loop Videos:
+    * [4.1: `while` and `for`](https://www.youtube.com/watch?v=cnRD9o6odjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=14)
+    * [4.2: nested loops](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=15)
+
+### Slides and Demos
+* [Slides](https://docs.google.com/presentation/d/1QyHMKmRQmZcsQ95Y0-gdd_cLItsR1CC9MFtKVso48IQ/edit?usp=sharing)
+* Demos
+   * 
+
+## Misc Links
+* 
+
+## Assignment
+- [ ] Our ability to see patterns is what makes us human. However we also see patterns where none exist because our brains are biased towards detecting certain kinds of patterns over others (e.g. faces). Create a pattern by making something with a lot of repetition. 
+    * Is the resulting pattern easy to see or hard to see? 
+    * What would it mean to create the illusion of pattern? 
+    * Can you predict what the pattern will be when you run your code or does it surprise you? 
+    * Try creating an algorithmic design with simple parameters. (One example is 10PRINT, [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)).
 - [ ] Write a blog post documenting your artistic process. 
 
 
