@@ -192,7 +192,7 @@ With this in mind:
 ## Links and Resources to Review
 * Review [ICM Week 4 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/04_loops.md)
    * The weekly ICM notes should be reviewed
-* Practice [Week 4 Worksheet](https://docs.google.com/document/d/1NHoUwBm79tLKldonFNaINmg0KA0mbhOp/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+* Practice [Week 4 Worksheet](https://docs.google.com/document/d/1XjGZT3jaWFpI7m5Cs4GfuqAL2Wx_uZfQ/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
     * Today's practice exercises will go through the week 4 worksheet.
 * Review Loop Videos:
     * [4.1: `while` and `for`](https://www.youtube.com/watch?v=cnRD9o6odjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=14)
