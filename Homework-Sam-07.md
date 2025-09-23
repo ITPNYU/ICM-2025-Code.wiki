@@ -207,6 +207,7 @@ With this in mind:
 * 
 
 ## Assignment
+- [ ] Mandatory ICM loops assessment test. There will be two timeslots: Friday 10/3 from 3-6pm and Monday 10/6 from 3-6pm. This is a pen and paper test to assess all the students taking ICM ability. This is a *required* test that will be proctored by the residents. 
 - [ ] Our ability to see patterns is what makes us human. However we also see patterns where none exist because our brains are biased towards detecting certain kinds of patterns over others (e.g. faces). Create a pattern by making something with a lot of repetition. 
     * Is the resulting pattern easy to see or hard to see? 
     * What would it mean to create the illusion of pattern? 
