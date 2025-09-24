@@ -50,7 +50,7 @@ insta: @ColonelPanix
    * Steve -- [Week 3](https://www.notion.so/week3-271f8870eb5c80c89137c7010b31d109?source=copy_link), [catfishing](https://editor.p5js.org/Bitterbutter05/sketches/IbXQn2xqH)
    * Yuqin -- [Blog](https://www.notion.so/Week-3-2663b21882be8112948bd3265d1349f0?source=copy_link) , [monsters](https://editor.p5js.org/yg3785/sketches/Dyjp0O3BO)
    * Zixuan(Lydia) -- [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Angel vs Devil](https://editor.p5js.org/zw4947/sketches/-QWCRpi1K)
-   * Alua --[Blog](https://www.notion.so/Week-3-278f985ceec080f9aa76fc434dff2542?source=copy_link) , [fortune teller] (https://editor.p5js.org/aluadesigns/sketches/NQf5nhqYz)
+   * Alua --[Blog](https://www.notion.so/Week-3-278f985ceec080f9aa76fc434dff2542?source=copy_link) , [fortune teller](https://editor.p5js.org/aluadesigns/sketches/NQf5nhqYz)
 ***
 
 
