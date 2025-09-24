@@ -1,9 +1,10 @@
 # Week 4
 
 * RESOURCES FROM CLASS:
-* 
-* 
-* 
+* [Lines from Center](https://editor.p5js.org/shawn/sketches/g4fq3ll8n)
+* [Nested Loop](https://editor.p5js.org/shawn/sketches/VAdFqTe16)
+* [Textured Hypnosis](https://editor.p5js.org/shawn/sketches/cLOiZt4ZG)
+* [Hypnosis](https://editor.p5js.org/shawn/sketches/2Y_9YOFOB)
 
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1lw4iN2X1GxiFV03QZSyZzojp_8XZvWeC/edit?usp=sharing&ouid=102782770170109987421&rtpof=true&sd=true)
 
