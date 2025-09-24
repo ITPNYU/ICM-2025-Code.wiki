@@ -32,6 +32,7 @@ insta: @ColonelPanix
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Tianchen: I don't understand why [this](https://editor.p5js.org/tianchengong/sketches/UAtqxrDcR)doesn't work.
    -Yutong: 1.the usage of prev, and preload? 2.how index "i" works?
+   -Leo: Right now I use setTimeout(() => showYLMStayPage = false, 3000); so the page disappears instantly after 3 seconds. How can I make this fade out gradually instead of disappearing immediately?
 
  
 #### Homework Links: 1 Sketch Per Pair
