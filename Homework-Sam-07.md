@@ -201,10 +201,13 @@ With this in mind:
 ### Slides and Demos
 * [Slides](https://docs.google.com/presentation/d/1QyHMKmRQmZcsQ95Y0-gdd_cLItsR1CC9MFtKVso48IQ/edit?usp=sharing)
 * Demos
-   * 
+   * [loop comparison](https://editor.p5js.org/samheckle/sketches/szNZNLRLmp)
+      * comparing differences of hard-coding `ellipse()` vs. `while()` vs. `for()`
+   * [while loop breakdown](https://editor.p5js.org/samheckle/sketches/ayy5JfuBo)
+      * `while()` loops combined with `if()`
 
 ## Misc Links
-* 
+* [nested for loop visualization](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
 
 ## Assignment
 - [ ] Mandatory ICM loops assessment test. There will be two timeslots: Friday 10/3 from 3-6pm and Monday 10/6 from 3-6pm. This is a pen and paper test to assess all the students taking ICM ability. This is a *required* test that will be proctored by the residents. 
