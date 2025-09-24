@@ -54,7 +54,7 @@
    * Group of 3 (Jeremy,Kurt && Jacob) -- [dogeball mini game](https://editor.p5js.org/Oremoose/sketches/0eWiEO91n) -- any other comments
    * Yuechen & Shentong -- [SpongeBob SquarePants Photo Wall](https://www.notion.so/SpongeBob-SquarePants-Photo-Wall-Shentong-Yuechen-275d824c4c32801cbd9be34eb31a863c?source=copy_link), [Yuechen's Input Sketch](https://editor.p5js.org/YuechenLiu/sketches/bfUhZRgPG),[Shentong's Output Sketch](https://editor.p5js.org/sy2794/sketches/ex15Mgv3b) -- any other comments
    * Ceren & Kassia -- [Blog](https://www.notion.so/ceren-eskicirak/Intro-to-Comp-Media-03-Kassia-272673d784e780c2a9cde2a079669493), [No Sleep, Work Hard!](https://editor.p5js.org/KassiaKang/sketches/IPyqFFEFv)
-   * Minglu & Minami -- [Blog](), [kitty love you](https://editor.p5js.org/mz4281/sketches/7XKomPvu_)
+   * Minglu & Minami -- [Blog](), [Blog] (https://www.notion.so/4-ICM-278771e09b3580d8af95fd9f0e8880fe)[kitty love you](https://editor.p5js.org/mz4281/sketches/7XKomPvu_)
    * Noora & Richard -- [Blog](https://www.notion.so/WEEK03-273400f5c18680888220c054bd9a3dfd?pvs=25), [Temple of Logic](https://editor.p5js.org/noora0816/sketches/p4joO-dOl)
 
 # WEEK 2
