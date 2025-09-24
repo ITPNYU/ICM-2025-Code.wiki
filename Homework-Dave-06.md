@@ -43,6 +43,7 @@ insta: @ColonelPanix
    * Haoyu -- [Blog](https://www.haoyu15.com/services-6), [Photos](https://editor.p5js.org/Wh1earn/sketches/68-2xV3Wy)
    * Bolong -- [Blog](https://www.notion.so/09-17-2025-2718bb414a4c804c95d6e7a7e25152a4?source=copy_link), [Story](https://editor.p5js.org/bx2255/sketches/J06f9GZd_)
    * Hexiang -- [Blog](https://www.notion.so/Week3-277a1cbb2c33802bb972c60f02f51d32?source=copy_link), [pup](https://editor.p5js.org/hq2216/sketches/AukQpATeD)
+   * Leo -- [Week 3](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Stay or Leave](https://editor.p5js.org/leoz1019/sketches/D_5eKZ7wN) 
 ***
 
 # Week 2 (due EOD Sep 16)
