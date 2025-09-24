@@ -31,6 +31,7 @@
    * May & arjun -- [arjun's blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-3),[May's blog post](https://www.notion.so/Week-Three-277a4e4e80a680bba958cd900899e441) | [tough choice](https://editor.p5js.org/mpaquete/sketches/b92jzsV81)
    * Raven & Valerie & Jasmine -- [Lucky Key](https://editor.p5js.org/Raven2950/sketches/7w2zRBChN), ["The Lucky Key"Blog](https://www.notion.so/The-Lucky-Key-27899ad6b53c80f18610c25daa95ad94?source=copy_link)
    * Jua & Ivan -- [Ivan's blog](https://magnificent-thrush-e21.notion.site/Week-3-278af22aea588031be32d6a7b7040601?source=copy_link) [Choice sketch](https://editor.p5js.org/giav2030/sketches/IxRcxoVqJ)
+   * Jisoo & Nnenna -- [Bite blog](Link to Blog Post), [Take a Bite!](https://editor.p5js.org/jk9077itp/sketches/fPG1px7jq)
 
 
 
