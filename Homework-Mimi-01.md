@@ -4,7 +4,7 @@
    * [Hand-coded map()](https://editor.p5js.org/icm4.0/sketches/zl_Ibcc-I)
    * [Hand-coded Slider](https://editor.p5js.org/icm4.0/sketches/LKWpmfdnz)
    * [Basic Loop](https://editor.p5js.org/icm4.0/sketches/HgPOfua41)
-   * [10-column Loop](https://editor.p5js.org/icm4.0/sketches/_UivP8nE5)
+   * [10-column Loop: Counting Pixels](https://editor.p5js.org/icm4.0/sketches/5Y8pb6KE1)
      
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1gpCbHKzHl5yCzBc5HWm5COjnt78sSt-A/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
