@@ -23,7 +23,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - arjun: may we (learn and) shift to github commits perhaps? it would've been easier to work in teams if we had github-commits (to be able to work on the same file, and not make duplicate versions of sketches and then manually merge them). 
+   - arjun: ~~may we (learn and) shift to github commits perhaps? it would've been easier to work in teams if we had github-commits (to be able to work on the same file, and not make duplicate versions of sketches and then manually merge them).~~ i couldn't solve q2 on the assignment for all. can you please discuss this in class? 
 
  
 #### Homework Links: 1 Sketch Per Pair
