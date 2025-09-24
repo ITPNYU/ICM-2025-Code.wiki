@@ -6,6 +6,7 @@ insta: @ColonelPanix
 ## Week 4 (due EOD Sept 30)
 
 * RESOURCES FROM CLASS:
+   * [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-4-Loops-Perlin-Noise-2631fa2e49d981f7bc92cc24944a1856?source=copy_link)
    * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
    * [Hand-coded map()](https://editor.p5js.org/icm4.0/sketches/zl_Ibcc-I)
    * [Hand-coded Slider](https://editor.p5js.org/icm4.0/sketches/LKWpmfdnz)
