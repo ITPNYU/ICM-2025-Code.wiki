@@ -42,6 +42,7 @@ insta: @ColonelPanix
    * Yutong [blog](https://www.notion.so/class-3-26969abe4bf081f4920afbdd9fe5fdd5?source=copy_link), [dino and horse](https://editor.p5js.org/dino2001/full/nhn6qv_VL)
    * Haoyu -- [Blog](https://www.haoyu15.com/services-6), [Photos](https://editor.p5js.org/Wh1earn/sketches/68-2xV3Wy)
    * Bolong -- [Blog](https://www.notion.so/09-17-2025-2718bb414a4c804c95d6e7a7e25152a4?source=copy_link), [Story](https://editor.p5js.org/bx2255/sketches/J06f9GZd_)
+   * Hexiang -- [Blog](https://www.notion.so/Week3-277a1cbb2c33802bb972c60f02f51d32?source=copy_link), [pup](https://editor.p5js.org/hq2216/sketches/AukQpATeD)
 ***
 
 # Week 2 (due EOD Sep 16)
