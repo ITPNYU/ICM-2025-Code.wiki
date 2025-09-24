@@ -47,6 +47,7 @@ insta: @ColonelPanix
    * Hexiang -- [Blog](https://www.notion.so/Week3-277a1cbb2c33802bb972c60f02f51d32?source=copy_link), [pup](https://editor.p5js.org/hq2216/sketches/AukQpATeD)
    * Leo -- [Week 3](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Stay or Leave](https://editor.p5js.org/leoz1019/sketches/D_5eKZ7wN) 
    * Steve -- [Week 3](https://www.notion.so/week3-271f8870eb5c80c89137c7010b31d109?source=copy_link), [catfishing](https://editor.p5js.org/Bitterbutter05/sketches/IbXQn2xqH)
+   * Zixuan(Lydia) -- [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Angel vs Devil](https://editor.p5js.org/zw4947/sketches/-QWCRpi1K)
 ***
 
 # Week 2 (due EOD Sep 16)
