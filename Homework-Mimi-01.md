@@ -29,6 +29,8 @@
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * May & arjun -- [arjun's blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-3), [tough choice](https://editor.p5js.org/arjuncodes/sketches/8auF1LoCD)
+   * Raven & Valerie & Jasmine -- [Lucky Key](https://editor.p5js.org/Raven2950/sketches/7w2zRBChN)
+
 
 
 ***
