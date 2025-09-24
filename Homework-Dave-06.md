@@ -87,6 +87,8 @@ insta: @ColonelPanix
    - Alua -- Could we please cover how the map() function works in class? I used it in my code to change color, and I would like to understand it better.
    - Tianchen -- I wanted to hide a text and make it shows when mouse is pressed. I put text(content); in the if statements, but it didn't show up.
    - Haoyu -- Same with Alua about the map() code
+   - Zixuan -- When using map ( mouseX, 0, width, 100, 255 ), what’s the best way to decide the output range (like 100–255 instead of 0–255)? Is this mainly for keeping the colors visible, or are there other design considerations?
+
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Yuqin -- [self-portrait](https://editor.p5js.org/yg3785/sketches/wXbETj4Dt); [relationships](https://editor.p5js.org/yg3785/sketches/Kcr4LBJ2l);[Blog](https://www.notion.so/Week-2-2663b21882be8165b679efae53182440?source=copy_link)
