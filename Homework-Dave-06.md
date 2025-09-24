@@ -35,6 +35,7 @@ insta: @ColonelPanix
    - Leo: Right now I use setTimeout(() => showYLMStayPage = false, 3000); so the page disappears instantly after 3 seconds. How can I make this fade out gradually instead of disappearing immediately?
    - Lydia(Zixuan)：Is there a simpler way to make the effect fade in and out?
    - Alua: Is there an easier way to detect clicks for complex shapes like triangles, stars, or polygons? I used the pointInDiamond() function, but I was wondering if there are any other ways. Also, are there any alternative ways to track state changes besides using a state variable?
+   - Olivia: Is there any way to make a group in p5?
 
  
 #### Homework Links: 1 Sketch Per Pair
