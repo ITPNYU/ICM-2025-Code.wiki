@@ -34,7 +34,7 @@
 * Kayla Shomar-Corbett & Betty Zhang -- [cats](https://editor.p5js.org/bettyz-mushroom/sketches/OpG3Xh9lf) 
 * Brian Bishop & Antonia Zamorano -- [shapes](https://editor.p5js.org/ahz2032/sketches/FLUGrMWlx)
 * Aditya De & Lingwu Li -- [Chromatic Roads](https://editor.p5js.org/Lingwuli05/sketches/RKR4iDnvs)
-* Alyssa Li & Michael Nadav -- [Blog] (https://docs.google.com/document/d/1EAZ339Rds1Af_claGN2rUuU2zxH6hHVw9CVuTKEgfCc/edit?tab=t.0) [Sketch] (https://editor.p5js.org/alyssalij/sketches/PzU0XjbNU)
+* Alyssa Li & Michael Nadav -- [Blog](https://docs.google.com/document/d/1EAZ339Rds1Af_claGN2rUuU2zxH6hHVw9CVuTKEgfCc/edit?tab=t.0) [Sketch](https://editor.p5js.org/alyssalij/sketches/PzU0XjbNU)
 
 ***
 
