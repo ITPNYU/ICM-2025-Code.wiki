@@ -26,6 +26,11 @@
    - Lingwu: I have an idea to share—it’s not exactly a question—but I feel that working with p5.js is quite different from the other programming languages I’ve learned. In most other languages I use, I usually declare variables inside functions so they remain local and are recreated each time the function runs. I also write my own main loop—often inside a main() function—to control when the program updates. In p5.js, things work differently. The draw() function is built-in and loops automatically about 60 times per second. Because of this continuous loop, any variable declared inside draw() would reset on every frame. So when I need to preserve state across frames, I have to place those variables outside draw() as global variables.
    - Betty: "if (millis() - time >= 500){rect(200,100,50,70)" I don't quite understand why == won't work. (I used > because I was testing) && can't figure out the 2nd challenge, 3rd challenge, and 5th challenge without map(). (Answer from Aditya) - use frameCount() instead of millis()
    - Antonia: I couldn't make mouseOver and map work on Brian and I's sketch. Also, how can you adjust speed of ++ variables when applied to called statements such as let x= y?
+   - Brian: could you explain why this change works for W4 Q5     fillColor = ballX;
+fillColor = map(fillColor, 0, 400, 0, 255); 
+-> 
+fillColor = map(ballX, 0, width, 0, 255); 
+
 
 
  
