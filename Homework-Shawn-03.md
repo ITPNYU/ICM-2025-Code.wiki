@@ -1,3 +1,31 @@
+# Week 4
+
+* RESOURCES FROM CLASS:
+* 
+* 
+* 
+
+* TEST YOURSELF: Complete [Worksheet 4]()
+
+* DO: 
+   - 
+   - 
+   - 
+   - 
+   -    
+
+* READ / WATCH
+   * 
+   * 
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+ 
+#### Homework Links: 
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+   
+
 # Week 3
 
 * RESOURCES FROM CLASS:
