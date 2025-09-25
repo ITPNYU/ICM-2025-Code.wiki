@@ -36,7 +36,7 @@ fillColor = map(ballX, 0, width, 0, 255);
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-* Kayla Shomar-Corbett & Betty Zhang -- [cats](https://editor.p5js.org/bettyz-mushroom/sketches/OpG3Xh9lf) 
+* Kayla Shomar-Corbett & Betty Zhang -- [cats](https://editor.p5js.org/bettyz-mushroom/sketches/OpG3Xh9lf) [Betty Blog](https://volcano-hamburger-626.notion.site/Week-3-2025-9-18-279e739d23aa80cf8873fd7f42a7755c?source=copy_link)
 * Brian Bishop & Antonia Zamorano -- [keep trying...](https://editor.p5js.org/bthedrop/sketches/M4pxIy9CA)
 * Aditya De & Lingwu Li -- [Chromatic Roads](https://editor.p5js.org/Lingwuli05/sketches/RKR4iDnvs)
 * Alyssa Li & Michael Nadav -- [Blog](https://docs.google.com/document/d/1EAZ339Rds1Af_claGN2rUuU2zxH6hHVw9CVuTKEgfCc/edit?tab=t.0) [Sketch](https://editor.p5js.org/alyssalij/sketches/PzU0XjbNU)
