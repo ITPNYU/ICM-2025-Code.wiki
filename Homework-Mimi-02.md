@@ -25,6 +25,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Lingwu --[Creative Task Blog](https://www.notion.so/Week-4-27993d2e6df680f78495dc3915c4c614?source=copy_link), [Portrait Spiral](https://editor.p5js.org/Lingwuli05/sketches/qrwRBlUyQ)
 
 ***
 
