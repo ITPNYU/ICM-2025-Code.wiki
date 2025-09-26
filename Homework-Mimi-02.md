@@ -26,7 +26,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Lingwu --[Creative Task Blog](https://www.notion.so/Week-4-27993d2e6df680f78495dc3915c4c614?source=copy_link), [Portrait Spiral](https://editor.p5js.org/Lingwuli05/sketches/qrwRBlUyQ)
-   * Antonia -- [Blog] (https://www.notion.so/Assignment-4-27aa09d3b6a980fc9ff1e3a31706accf?source=copy_link) [Sketch] (https://editor.p5js.org/ahz2032/sketches/g-1FUjEn_)
+   * Antonia -- [Blog](https://www.notion.so/Assignment-4-27aa09d3b6a980fc9ff1e3a31706accf?source=copy_link) || [Sketch](https://editor.p5js.org/ahz2032/sketches/g-1FUjEn_)
 
 ***
 
@@ -69,7 +69,7 @@ fillColor = map(ballX, 0, width, 0, 255);
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
 * Kayla Shomar-Corbett & Betty Zhang -- [cats](https://editor.p5js.org/bettyz-mushroom/sketches/OpG3Xh9lf) [Betty Blog](https://volcano-hamburger-626.notion.site/Week-3-2025-9-18-279e739d23aa80cf8873fd7f42a7755c?source=copy_link)
-* Brian Bishop & Antonia Zamorano -- [keep trying...](https://editor.p5js.org/bthedrop/sketches/M4pxIy9CA) [Antonia's Blog] (https://www.notion.so/Assignment-3-27aa09d3b6a980d1aa15e9c85e45d5b0?source=copy_link)
+* Brian Bishop & Antonia Zamorano -- [keep trying...](https://editor.p5js.org/bthedrop/sketches/M4pxIy9CA) [Antonia's Blog](https://www.notion.so/Assignment-3-27aa09d3b6a980d1aa15e9c85e45d5b0?source=copy_link)
 * Aditya De & Lingwu Li -- [Aditya Blog]()https://rococo-swan-aa71cf.netlify.app/), [Chromatic Roads](https://editor.p5js.org/Lingwuli05/sketches/RKR4iDnvs)
 * Alyssa Li & Michael Nadav -- [Blog](https://docs.google.com/document/d/1EAZ339Rds1Af_claGN2rUuU2zxH6hHVw9CVuTKEgfCc/edit?tab=t.0) [Sketch](https://editor.p5js.org/alyssalij/sketches/PzU0XjbNU)
 * Cathy Doss & Liesel Ge-- [Blog](https://www.notion.so/Week-3-279fa643e37b805d88b4d544f264d890?source=copy_link) [Sketch](https://editor.p5js.org/cvd9683-gif/sketches/HXQEyXu3U)
@@ -119,7 +119,7 @@ fillColor = map(ballX, 0, width, 0, 255);
 * Cathy Doss-- [blog](https://www.notion.so/Week-2-272fa643e37b80f3b13fda3bbd524cca?source=copy_link), [sketch](https://editor.p5js.org/cvd9683-gif/sketches/3Kx817msE)
 * Betty Zhang-- [Blog](https://volcano-hamburger-626.notion.site/Week-2-2025-9-11-272e739d23aa80a6936be42a604b3179?source=copy_link) [Sketch](https://editor.p5js.org/bettyz-mushroom/sketches/MhkxKHkTV)
 * Michael Nadav-- [Sketch](https://editor.p5js.org/MichaelNadavNYU/sketches/qpN78-mtP)
-* Antonia Zamorano -- [Sketch] (https://editor.p5js.org/ahz2032/sketches/aPxG16JEl) [Blog] ( https://www.notion.so/Assignment-2-27aa09d3b6a980ba8533cb0618b964ef?source=copy_link)
+* Antonia Zamorano -- [Sketch](https://editor.p5js.org/ahz2032/sketches/aPxG16JEl) || [Blog](https://www.notion.so/Assignment-2-27aa09d3b6a980ba8533cb0618b964ef?source=copy_link)
 
 
 ***
