@@ -69,7 +69,7 @@ fillColor = map(ballX, 0, width, 0, 255);
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
 * Kayla Shomar-Corbett & Betty Zhang -- [cats](https://editor.p5js.org/bettyz-mushroom/sketches/OpG3Xh9lf) [Betty Blog](https://volcano-hamburger-626.notion.site/Week-3-2025-9-18-279e739d23aa80cf8873fd7f42a7755c?source=copy_link)
-* Brian Bishop & Antonia Zamorano -- [keep trying...](https://editor.p5js.org/bthedrop/sketches/M4pxIy9CA) [Antonia's Blog](https://www.notion.so/Assignment-3-27aa09d3b6a980d1aa15e9c85e45d5b0?source=copy_link)
+* Brian Bishop & Antonia Zamorano -- [keep trying...](https://editor.p5js.org/bthedrop/sketches/M4pxIy9CA) || [Antonia's Blog](https://www.notion.so/Assignment-3-27aa09d3b6a980d1aa15e9c85e45d5b0?source=copy_link)
 * Aditya De & Lingwu Li -- [Aditya Blog]()https://rococo-swan-aa71cf.netlify.app/), [Chromatic Roads](https://editor.p5js.org/Lingwuli05/sketches/RKR4iDnvs)
 * Alyssa Li & Michael Nadav -- [Blog](https://docs.google.com/document/d/1EAZ339Rds1Af_claGN2rUuU2zxH6hHVw9CVuTKEgfCc/edit?tab=t.0) [Sketch](https://editor.p5js.org/alyssalij/sketches/PzU0XjbNU)
 * Cathy Doss & Liesel Ge-- [Blog](https://www.notion.so/Week-3-279fa643e37b805d88b4d544f264d890?source=copy_link) [Sketch](https://editor.p5js.org/cvd9683-gif/sketches/HXQEyXu3U)
@@ -159,7 +159,7 @@ fillColor = map(ballX, 0, width, 0, 255);
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Betty Zhang -- [Week 1 - 2025.9.4] https://www.notion.so/Intro-to-Comp-Media-Blog-263e739d23aa81f59e7ac602df826481?source=copy_link
                     [Betty-selfportrait] https://editor.p5js.org/bettyz-mushroom/sketches/ovtsyurDb
-   * Antonia Zamorano -- Blog= https://www.notion.so/Anto-s-ICM-blog-264a09d3b6a9808d95c4f1066d5e6627?source=copy_link // GitLink= https://github.com/ahz2032/icm
+   * Antonia Zamorano -- [Blog](https://www.notion.so/Anto-s-ICM-blog-264a09d3b6a9808d95c4f1066d5e6627?source=copy_link) || [GitLink](https://github.com/ahz2032/icm)
    * Aditya De -- Why ICM? https://rococo-swan-aa71cf.netlify.app/ , Aditya Self Portrait https://editor.p5js.org/ad7944/sketches/_Aq95weqL
    * Cathy Doss -- Computation as connection https://www.notion.so/Week-1-267fa643e37b8035bb8cc6c62bc5ba03?source=copy_link , Cathy Doss-Week 1: Self Portrait : https://editor.p5js.org/cvd9683-gif/sketches/Zy1gAjNMT
    * Liesl Ge -- https://editor.p5js.org/Lieslge/sketches/RgWBU9T59
