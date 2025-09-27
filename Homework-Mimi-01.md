@@ -6,7 +6,7 @@
    * [Basic Loop](https://editor.p5js.org/icm4.0/sketches/HgPOfua41)
    * [10-column Loop: Counting Pixels](https://editor.p5js.org/icm4.0/sketches/5Y8pb6KE1)
      
-* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1gpCbHKzHl5yCzBc5HWm5COjnt78sSt-A/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1bCcBxD46PlZbALdP3tEcNHYBzP0PQO43/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
 * DO: Our ability to see patterns is what makes us human. However we also see patterns where none exist because our brains are biased towards detecting certain kinds of patterns over others (e.g. faces). Create a pattern by making something with a lot of repetition. Is the resulting pattern easy to see or hard to see? What would it mean to create the illusion of pattern? Can you predict what the pattern will be when you run your code or does it surprise you? You could take something you've already done where there was a lot of repetition in the code (e.g. your self-portrait) and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
 
