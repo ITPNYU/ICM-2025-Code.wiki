@@ -22,10 +22,13 @@
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
-      * arjun: if i have a sketch that has a conditional statement (if frameCount % 300 == 0), and the code inside the conditional statement is super long (i.e, it cannot be processed at in that moment when frameCount % 300 == 0, does the computer exist the loop? or if the computer enters a loop, it stays there until all the code there is finished? (i'm guessing it's the second one, as i write this, but i'd like to know for sure). 
+      * arjun -- if i have a sketch that has a conditional statement (if frameCount % 300 == 0), and the code inside the conditional statement is super long (i.e, it cannot be processed at in that moment when frameCount % 300 == 0, does the computer exist the loop? or if the computer enters a loop, it stays there until all the code there is finished? (i'm guessing it's the second one, as i write this, but i'd like to know for sure). 
+      * arjun -- i also stumbled upon something in my blog, and can't quite understand why it happened. if we have the time in class, i'd love to discuss it (because it's relevant for for() loops). 
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * arjun -- [blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-4), [sketch: for the love of bezier-curves](https://arjunmakesthings.github.io/icm-2025/week-4_repetition/index.html), [code](https://github.com/arjunmakesthings/icm-2025/blob/main/week-4_repetition/sketch.js). 
+
 
 ***
 
