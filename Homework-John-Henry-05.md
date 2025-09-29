@@ -389,7 +389,7 @@ Grouping variables into object literals and passing to functions as parameter va
   - [aperiodic-monotile-animation video](https://jht1493.net/MoGallery/mov/aperiodic-monotile-animation.mp4)
   - [A Hobbyist Just Solved a 50-Year-Old Math Problem (Einstein Tile)](https://www.youtube.com/watch?v=A1BhOVW8qZU)
 
-- [truchet tiles pause](https://editor.p5js.org/jht9629-gmail/sketches/LnPplI2CR)
+- [truchet tiles pause](https://editor.p5js.org/jht9629-nyu/sketches/ZU4qwXI2E)
 
 - [maze spin in p5VideoKit](https://jht1493.net/p5VideoKit/demo/index.html)
 
@@ -423,6 +423,10 @@ What could the code look like?
   - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge.
   - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find.
   - Think about how you can tell the unique story of the pattern using code.
+
+  <!-- - Try creating an algorithmic design with simple parameters.
+    (One example is 10PRINT [10PRINT code example](https://editor.p5js.org/icm/sketches/rkHKL962) -->
+    <!-- [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). -->
 
   - Be sure to cite the source of any material / code you use.
   - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
