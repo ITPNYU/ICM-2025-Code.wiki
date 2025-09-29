@@ -1,4 +1,4 @@
-## Week 5
+## Week 5 (This is for this coming week, last class was week 4 - ignore this section until Wednesday Oct 1)
 * RESOURCES FROM CLASS:
    * 
 
