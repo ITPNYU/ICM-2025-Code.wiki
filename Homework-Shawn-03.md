@@ -24,6 +24,7 @@
 
 #### Homework Links: 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+   * Shentong Yu -- [Week 4 Blog](https://www.notion.so/Week-4-Repetitive-Pattern-27aa9f1b920d80f395c9df068be453cd?source=copy_link),[Week 4 Water Dripple](https://editor.p5js.org/sy2794/sketches/eKrwMF9tQ)
    
 
 # Week 3
