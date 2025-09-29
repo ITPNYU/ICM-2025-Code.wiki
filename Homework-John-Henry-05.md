@@ -384,10 +384,12 @@ Grouping variables into object literals and passing to functions as parameter va
 
 - [Future Sketches - Exploring the essence of code as a creative medium](https://www.media.mit.edu/groups/future-sketches/overview/)
 
-- [03-jht-hatviz](https://editor.p5js.org/jht9629-nyu/sketches/7hzeHDSIl)
+- [aperiodic monotile hatviz h7h8 - sketch](https://editor.p5js.org/jht9629-nyu/sketches/U03P1q0bJ)
 
   - [aperiodic-monotile-animation video](https://jht1493.net/MoGallery/mov/aperiodic-monotile-animation.mp4)
-  - [A Hobbyist Just Solved a 50-Year-Old Math Problem (Einstein Tile)](https://www.youtube.com/watch?v=A1BhOVW8qZU)
+  - [An aperiodic monotile - article](https://cs.uwaterloo.ca/~csk/hat/)
+  - [03-jht-hatviz - sketch](https://editor.p5js.org/jht9629-nyu/sketches/7hzeHDSIl)
+  <!-- - [A Hobbyist Just Solved a 50-Year-Old Math Problem (Einstein Tile)](https://www.youtube.com/watch?v=A1BhOVW8qZU) -->
 
 - [truchet tiles pause](https://editor.p5js.org/jht9629-nyu/sketches/ZU4qwXI2E)
 
