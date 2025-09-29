@@ -393,12 +393,12 @@ Grouping variables into object literals and passing to functions as parameter va
 
 - [maze spin in p5VideoKit](https://jht1493.net/p5VideoKit/demo/index.html)
 
-- [from Recommended by Ellen](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#examples-3)
+- [Recommended by Ellen](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#examples-3)
   - [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/) ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE))
   - [Generative Digital by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1)
   - [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/)
-  - [Shimmer by Dave Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl)
-  - [Quarantena generativa {2020} by Anna Carreras](https://www.annacarreras.com/quarantena-generativa/)
+    <!-- - [Shimmer by Dave Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) -->
+    <!-- - [Quarantena generativa {2020} by Anna Carreras](https://www.annacarreras.com/quarantena-generativa/) -->
 
 What could the code look like?
 
