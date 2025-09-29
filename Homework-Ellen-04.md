@@ -14,7 +14,7 @@
 - [Week 1 • Sept 8 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-1--sept-8--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 15 • Animation with Variables](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-2--sept-15--animation-with-variables)
 - [Week 3 • Sept 22 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-3--sept-22--interaction-with-conditionals)
-- Week 4 • Sept 29 • Repetition with Loops
+- [Week 4 • Sept 29 • Repetition with Loops](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-4--sept-29--repetition-with-loops)
 - Week 5 • Oct 6 • Organization with Functions
 - Week 6 • Oct 14 • More Repetition with Classes
 - Week 7 • Oct 20 • Share Assignments / GenAI Tools
@@ -277,3 +277,69 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
     Loop](https://www.pattvira.com/intro-to-creative-coding/nested-loop), [2D
     Grid with Nested
     Loop](https://www.pattvira.com/coding-tutorials/v/2d-grid-nested-loop) ~28min
+
+## Week 4 • Sept 29 • Repetition with Loops
+
+### In class
+
+- Share our homework
+- More with conditional statements
+- Introduction to loops
+- Creative coding examples
+
+### Resources
+
+- [Week 4 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/04_loops.md)
+- [Nested For Loop Visualization Designed and Coded by Roy
+  Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+
+### Examples
+
+- [bouncing ball](https://editor.p5js.org/enickles/sketches/e7E40L7SP)
+- [anatomy of a for loop](https://editor.p5js.org/enickles/sketches/HDoKLOFfq)
+- [drawing columns with a for loop - counting by
+  columns](https://editor.p5js.org/enickles/sketches/2dpPsKx_l)
+- [drawing columns with a for loop - counting by
+  pixels](https://editor.p5js.org/enickles/sketches/GMUYJiPf5)
+- [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/)
+  ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE)) | [Generative Digital
+  by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) |
+  [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by
+  Dave
+  Whyte](https://feralfile.com/explore/series/shimmer-2nu?viewMode=Grid)
+  | [Quarantena generativa {2020} by Anna
+  Carreras](https://www.annacarreras.com/quarantena-generativa/) | [流れのパター
+  ン / Patterns of Flow group exhibition on Feral File
+  (2024)](https://feralfile.com/exhibitions/liu-renopatan-patterns-of-flow-nhk)
+  (look for the works made with p5!)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 4
+  Worksheet](https://docs.google.com/document/d/1zDTDFoMoTuKtEuAeiO1F6lAGP2XuQ-tLO0Kl7vYmfRw/edit?tab=t.0)
+- CREATE • PATTERNS
+  - We humans have a tendency to look for patterns everywhere. We see patterns
+    in nature and on the urban streets of New York. We rely on patterns we’ve
+    detected in life to make predictions and acquire knowledge. Computation is
+    all about patterns.
+  - Observe, both outside (your surroundings) and inside (your history of
+    thoughts and feelings), make a sketch about a specific pattern you find.
+  - Get creative. Think about how you can tell the unique story of the pattern
+    using code.
+  - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+- WATCH
+  - [Coding Train Videos
+    5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about functions and [Videos
+    7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about arrays ~55min
+  - Optional: Patt Vira’s tutorials on
+      [Function](https://www.pattvira.com/intro-to-creative-coding/function),
+      [Array](https://www.pattvira.com/intro-to-creative-coding/array), and
+      [Changing Size of Array](https://www.pattvira.com/intro-to-creative-coding/changing-size-of-array) ~28min
+  - [A Brief Introduction to Debugging Parts
+    1-4](https://vimeo.com/channels/debugging) (p5 is not mentioned, but these
+    tips are universal for all programming languages!) ~15min
+- READ • p5 Tutorial: [A Field Guide to
+  Debugging](https://archive.p5js.org/learn/debugging.html)
