@@ -1,3 +1,41 @@
+## Week 5
+* RESOURCES FROM CLASS:
+   * 
+
+* REQUIRED ASSESSMENT ON LOOPS (1 of 2):
+   * Location: Common Area outside of Room 426
+   * There is no time-limit, however give yourself at least 30 minutes.
+   * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.    
+   * Available windows of time:
+      * Friday Oct 3 1-4PM
+      * Monday Oct 6 3 - 6PM
+
+* TEST YOURSELF
+   - Complete the [Worksheet](https://docs.google.com/document/d/1063iyW7Qs7vBpjxZUtZubg_b6SUKQlqOJWt4-sZI9tc/edit?usp=sharing)
+
+* DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
+   * Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define. 
+   * Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
+   * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
+
+* READ / WATCH
+   - [Video 2.3 on JavaScript Object Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY&t=148s) (~10m)
+   - [Videos 6.1-6.3, 7.1-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro)(~2h)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+
 # Week 4
 
 * RESOURCES FROM CLASS:
