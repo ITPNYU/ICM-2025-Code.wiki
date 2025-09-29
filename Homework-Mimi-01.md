@@ -29,6 +29,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * arjun -- [blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-4), [sketch: for the love of bezier-curves](https://arjunmakesthings.github.io/icm-2025/week-4_repetition/index.html), [code](https://github.com/arjunmakesthings/icm-2025/blob/main/week-4_repetition/sketch.js). 
    * Valerie -- [Function drawCat();Blog](https://www.notion.so/Function-drawCat-27c99ad6b53c80b597e2c2569ae8f11c?source=copy_link), [Function drawCat();](https://editor.p5js.org/Valerie-Lin/sketches/4nQ2UffkF)
+   * Raven -- [Blog](https://www.notion.so/Week4-Use-repetition-to-create-ILLUSION-via-radiating-grid-27d42ee31e9d80c5962fc02253488efd?source=copy_link), [sketch](https://editor.p5js.org/Raven2950/sketches/_-APHBtHk)
 
 
 ***
