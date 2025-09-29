@@ -293,6 +293,8 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
   Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/04_loops.md)
 - [Nested For Loop Visualization Designed and Coded by Roy
   Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+- Organize your code into multiple files: [JavaScript Files in the p5.js Web Editor](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/4-editor-js-files) (~6min video)
+- Nature of Code [Chapter 0: Randomness](https://natureofcode.com/random/) (we'll get to classes and objects in Week 6)
 
 ### Examples
 
