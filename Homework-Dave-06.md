@@ -29,6 +29,8 @@ insta: @ColonelPanix
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
       * Name (optional): Question
+      - Lydia: If I don’t use translate() , how can I still make the circles appear in a pipeline-like way (row by row, evenly spaced)? 
+
  
 #### Homework Links
    * Bolong -- [Week4](https://www.notion.so/09-24-2025-2788bb414a4c80579515d1bdbd538b4f?source=copy_link), [Week4](https://editor.p5js.org/bx2255/sketches/QPBCkC42D) -- any other comments
