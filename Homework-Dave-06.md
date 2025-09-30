@@ -41,6 +41,7 @@ insta: @ColonelPanix
    * Tianchen -- [Blog 4 - Lawn](https://comfortable-drink-522.notion.site/Blog-4-Lawn-27e9066e2c7880bba715fc581878d7a5?pvs=74) [Sketch - Lawn](https://editor.p5js.org/tianchengong/sketches/3vO4RY9hO)
    * Steve -- [Blog](https://www.notion.so/week-4-278f8870eb5c80b39c5ccc2bcf730eb9?source=copy_link), [Week 4](https://editor.p5js.org/Bitterbutter05/sketches/SnftrCAej)
    * Lydia(Zixuan) -- [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Circle Patterns](https://editor.p5js.org/zw4947/sketches/jz0UKkEE0)
+   * Merma Ma -- [Random Shape](https://editor.p5js.org/Merma/sketches/Q42TswC8Lu)
 
 
 ***
