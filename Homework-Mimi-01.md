@@ -31,6 +31,7 @@
    * Valerie -- [Function drawCat();Blog](https://www.notion.so/Function-drawCat-27c99ad6b53c80b597e2c2569ae8f11c?source=copy_link), [Function drawCat();](https://editor.p5js.org/Valerie-Lin/sketches/4nQ2UffkF)
    * Raven -- [Blog](https://www.notion.so/Week4-Use-repetition-to-create-ILLUSION-via-radiating-grid-27d42ee31e9d80c5962fc02253488efd?source=copy_link), [sketch](https://editor.p5js.org/Raven2950/sketches/_-APHBtHk)
    * Nnenna -- [Blog](https://www.notion.so/W4-Patterns-27e066ee34fe80069aebe38ecce40672?source=copy_link), [sketch](https://editor.p5js.org/nnennaswork/sketches/suaDreA0I)
+   * Jua -- https://www.notion.so/Week-4-27c6da1aec6280c28f73cd7a2fa9e352 / https://editor.p5js.org/Juakimmie/sketches/nXWvA6swK
 
 ***
 
