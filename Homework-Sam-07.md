@@ -210,13 +210,57 @@ With this in mind:
 * [nested for loop visualization](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
 
 ## Assignment
-- [ ] Mandatory ICM loops assessment test. There will be two timeslots: Friday 10/3 from 3-6pm and Monday 10/6 from 3-6pm. This is a pen and paper test to assess all the students taking ICM ability. This is a *required* test that will be proctored by the residents. 
+- [ ] Mandatory ICM loops assessment test. There will be two timeslots: Friday 10/3 from 1-4pm and Monday 10/6 from 3-6pm. This is a pen and paper test to assess all the students taking ICM ability. This is a *required* test that will be proctored by the residents. 
 - [ ] Our ability to see patterns is what makes us human. However we also see patterns where none exist because our brains are biased towards detecting certain kinds of patterns over others (e.g. faces). Create a pattern by making something with a lot of repetition. 
     * Is the resulting pattern easy to see or hard to see? 
     * What would it mean to create the illusion of pattern? 
     * Can you predict what the pattern will be when you run your code or does it surprise you? 
     * Try creating an algorithmic design with simple parameters. (One example is 10PRINT, [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)).
 - [ ] Write a blog post documenting your artistic process. 
+
+
+
+</details>
+
+<details open>
+<summary>
+
+# Week 5
+
+</summary>
+
+## Outline
+* Homework share
+* Review Loops
+* More Code Organization + Modularity 
+
+## Links and Resources to Review
+* Review [ICM Week 5 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/05_functions.md)
+   * The weekly ICM notes should be reviewed
+* Practice [Week 5 Worksheet](https://docs.google.com/document/d/1xZa35ln6jQJ7ePHW-JKqo4aWvw_S0AFN/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+* Review Loop Videos:
+    * [5.1: `function`](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=20)
+    * [5.2: `function` with parameters](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=21)
+    * [5.3: `function` with return](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=19)
+
+### Slides and Demos
+
+* [Slides](https://docs.google.com/presentation/d/1875emqFYH0H3-vAwHHSVopAQrlBi_FMFzBINSdPo4i8/edit?usp=sharing)
+* Demos
+
+## Misc Links
+* 
+
+## Assignment
+- [ ] Mandatory ICM loops assessment test. There will be two timeslots: Friday 10/3 from 1-4pm and Monday 10/6 from 3-6pm. This is a pen and paper test to assess all the students taking ICM ability. This is a *required* test that will be proctored by the residents. 
+   * There is no time-limit, however give yourself at least 30 minutes.
+   * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.
+- [ ] Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run?
+    * Aim to keep setup() and draw() as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define.
+    * Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
+    * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
+- [ ] Write a blog post documenting your artistic process. It is helpful to document as you go! Take screenshots to show your process as your code and sketch evolve.
+    * Include [questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions) that can help me give you feedback on where and what you are confused on.
 
 
 
