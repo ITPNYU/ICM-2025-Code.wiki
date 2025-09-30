@@ -35,6 +35,7 @@ insta: @ColonelPanix
    * Marcy -- [Blog](https://www.notion.so/268db8a3939180f5a507eb22ef20c6ab?v=268db8a39391817d9466000c9664645c&p=27cdb8a39391800b8df9d15ec40a641e&pm=s), [Sketch](https://editor.p5js.org/md6434/sketches/Zs4Gu4rD_) 
    * Haoyu -- [Blog](), [Homework](https://editor.p5js.org/Wh1earn/sketches/ZzLpQkGBF) 
    * Selina -- [Blog](https://www.notion.so/Week-4-2663b21882be812fb829e56c90acdc0f?source=copy_link), [Week 4](https://editor.p5js.org/yg3785/sketches/IEZaqxIfm)
+   * Tianchen 00 [Blog 4 - Lawn](https://comfortable-drink-522.notion.site/Blog-4-Lawn-27e9066e2c7880bba715fc581878d7a5?pvs=74) [Sketch - Lawn](https://editor.p5js.org/tianchengong/sketches/3vO4RY9hO)
 
 ***
 
