@@ -42,6 +42,7 @@ insta: @ColonelPanix
    * Steve -- [Blog](https://www.notion.so/week-4-278f8870eb5c80b39c5ccc2bcf730eb9?source=copy_link), [Week 4](https://editor.p5js.org/Bitterbutter05/sketches/SnftrCAej)
    * Lydia(Zixuan) -- [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Circle Patterns](https://editor.p5js.org/zw4947/sketches/jz0UKkEE0)
    * Merma Ma -- [Random Shape](https://editor.p5js.org/Merma/sketches/Q42TswC8Lu)
+   * Hexiang Qiu -- [Week4](https://editor.p5js.org), [Blog](https://www.notion.so/Week4-278a1cbb2c338000a3d4eefe0132b2df?source=copy_link)
 
 
 ***
