@@ -32,6 +32,7 @@ insta: @ColonelPanix
       
 - Lydia: If I don’t use translate() , how can I still make the circles appear in a pipeline-like way (row by row, evenly spaced)? 
 - Leo: Which structure—if/else or for/while—gives me more flexibility to scale up the grid size without rewriting large parts of the code?
+- Tianchen: When I use if statement to play with a range, like (x<100 && x>=50 y<100 && y>=50), I can only define a rectangle. Is there a way to make a circle?
 
  
 #### Homework Links
