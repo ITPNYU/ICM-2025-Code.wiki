@@ -34,7 +34,7 @@
    * Jua -- [blog](https://www.notion.so/Week-4-27c6da1aec6280c28f73cd7a2fa9e352) / [sketch](https://editor.p5js.org/Juakimmie/sketches/nXWvA6swK)
    * Maythana Paquete -- [Sketch](https://editor.p5js.org/mpaquete/sketches/JGZa6U8gS)
    * Julia -- [Sketch](https://editor.p5js.org/yq2595/sketches/fp9IFOyba)
-   *Jasmine -- [Sketch](https://editor.p5js.org/sc8142/sketches/HA8SanLFG) [Blog](https://www.notion.so/Week-4-27f325e137c680c0b513ca66bec89c0e?source=copy_link)
+   * Jasmine -- [Sketch](https://editor.p5js.org/sc8142/sketches/HA8SanLFG) [Blog](https://www.notion.so/Week-4-27f325e137c680c0b513ca66bec89c0e?source=copy_link)
 
 ***
 
