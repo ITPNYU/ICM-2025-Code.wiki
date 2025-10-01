@@ -11,6 +11,9 @@ insta: @ColonelPanix
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
    * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
 
+* Class Notes:
+   * [My Notes](https://colonelpanix.notion.site/ICM-Fall-2025-Week-5-Functions-Transformations-Review-2631fa2e49d9818a888bcf74b1b9d6c7?source=copy_link)
+
 * REQUIRED ASSESSMENT ON LOOPS (1 of 2):
    * Location: Common Area outside of Room 426
    * There is no time-limit, however give yourself at least 30 minutes.
