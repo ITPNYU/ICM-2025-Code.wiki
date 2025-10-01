@@ -3,12 +3,14 @@
    * 
 
 * REQUIRED ASSESSMENT ON LOOPS (1 of 2):
-   * Location: Common Area outside of Room 426
-   * There is no time-limit, however give yourself at least 30 minutes.
-   * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.    
-   * Available windows of time:
-      * Friday Oct 3 1-4PM
-      * Monday Oct 6 3 - 6PM
+For anyone who is currently taking ICM – we are holding the ICM assessment this Friday (10/3) and next Monday (10/6).
+All first-year students enrolled in ICM are required to take this assessment.
+* * What: a loops-based assessment designed to understand where we are collectively as a class. This is not an individual assessment, so please do not consider it a test in any way.
+* * Where: outside of 426, near Red Square
+* * When: Choose ~30 minutes on either Friday, October 3, 1-4pm or Monday, October 6, 3-6pm.
+* * Who:  All first-year students enrolled in ICM
+* * What to bring: yourself and a pencil + eraser.
+
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1063iyW7Qs7vBpjxZUtZubg_b6SUKQlqOJWt4-sZI9tc/edit?usp=sharing)
