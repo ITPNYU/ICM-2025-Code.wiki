@@ -33,6 +33,7 @@
    * Nnenna -- [Blog](https://www.notion.so/W4-Patterns-27e066ee34fe80069aebe38ecce40672?source=copy_link), [sketch](https://editor.p5js.org/nnennaswork/sketches/suaDreA0I)
    * Jua -- [blog](https://www.notion.so/Week-4-27c6da1aec6280c28f73cd7a2fa9e352) / [sketch](https://editor.p5js.org/Juakimmie/sketches/nXWvA6swK)
    * Maythana Paquete -- [Sketch](https://editor.p5js.org/mpaquete/sketches/JGZa6U8gS)
+   * Julia -- [Sketch](https://editor.p5js.org/yq2595/sketches/fp9IFOyba)
 
 ***
 
