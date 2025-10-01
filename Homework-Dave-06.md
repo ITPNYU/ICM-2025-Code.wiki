@@ -48,6 +48,7 @@ insta: @ColonelPanix
    * Hexiang Qiu -- [Week4](https://editor.p5js.org/hq2216/sketches/-GSXhvw0P), [Blog](https://www.notion.so/Week4-278a1cbb2c338000a3d4eefe0132b2df?source=copy_link)
    * Leo -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Repetition Pattern](https://editor.p5js.org/leoz1019/sketches/zcw6TxOw6)
    * Olivia -- [Week4](https://sunset-timbale-4ea.notion.site/Week-4-27fc4b454b2680cc869dc3b80c84331f?source=copy_link), [flowers](https://editor.p5js.org/olibiabi/sketches/z7UDjR_72)
+  *Yutong [waves]https://editor.p5js.org/dino2001/sketches/SnG_oblo4
 
 
 ***
