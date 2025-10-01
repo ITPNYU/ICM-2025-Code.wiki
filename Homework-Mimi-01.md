@@ -4,7 +4,6 @@
    * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/9imymto9F)
    * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
-   * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
 
 * REQUIRED ASSESSMENT ON LOOPS (1 of 2):
    * Location: Common Area outside of Room 426
