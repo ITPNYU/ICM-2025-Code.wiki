@@ -66,7 +66,7 @@
    * Shentong Yu -- [Week 4 Blog](https://www.notion.so/Week-4-Repetitive-Pattern-27aa9f1b920d80f395c9df068be453cd?source=copy_link),[Week 4 Water Dripple](https://editor.p5js.org/sy2794/sketches/eKrwMF9tQ)
    * Yuechen Liu -- [Week 4 Blog](https://www.notion.so/Forest-Loop-27dd824c4c328002956fc9f687e96819?source=copy_link), [Forest Loop](https://editor.p5js.org/YuechenLiu/sketches/Mw137i7YE)
    * Kassia Kang -- [Blog](https://kassiakang.org/2025/09/29/week-4-2/), [Half-Moon Flip](https://editor.p5js.org/KassiaKang/sketches/57HY9Erpu)
-> * Jacob Watkins -- [UnNamed](https://editor.p5js.org/Oremoose/sketches/BA4u_9o6s)
+ * Jacob Watkins -- [UnNamed](https://editor.p5js.org/Oremoose/sketches/BA4u_9o6s)
 
 # Week 3
 
