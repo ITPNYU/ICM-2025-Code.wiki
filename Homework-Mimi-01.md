@@ -32,6 +32,7 @@
    * Raven -- [Blog](https://www.notion.so/Week4-Use-repetition-to-create-ILLUSION-via-radiating-grid-27d42ee31e9d80c5962fc02253488efd?source=copy_link), [sketch](https://editor.p5js.org/Raven2950/sketches/_-APHBtHk)
    * Nnenna -- [Blog](https://www.notion.so/W4-Patterns-27e066ee34fe80069aebe38ecce40672?source=copy_link), [sketch](https://editor.p5js.org/nnennaswork/sketches/suaDreA0I)
    * Jua -- [blog](https://www.notion.so/Week-4-27c6da1aec6280c28f73cd7a2fa9e352) / [sketch](https://editor.p5js.org/Juakimmie/sketches/nXWvA6swK)
+   * Maythana Paquete -- [Sketch](https://editor.p5js.org/mpaquete/sketches/JGZa6U8gS)
 
 ***
 
