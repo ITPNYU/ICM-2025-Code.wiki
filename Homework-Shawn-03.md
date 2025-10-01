@@ -69,7 +69,7 @@
  * Jacob Watkins -- [UnNamed](https://editor.p5js.org/Oremoose/sketches/BA4u_9o6s)
  * Kurt -- [Kurt] (https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Shawn-03/_edit)
  * Noora --[Week04](https://www.notion.so/WEEK04-273400f5c186801186a6eb8261a36251?source=copy_link#27c400f5c1868098821bff9257099752),[Week04_chaoticBreathing](https://editor.p5js.org/noora0816/sketches/arQlILFLv)  
- * Jeremy -- [Jeremy] (https://github.com/xelsed/ITP-ICMhw/blob/main/README.md), TBD
+ * Jeremy -- [JeremyBLOG](https://github.com/xelsed/ITP-ICMhw/blob/main/README.md), TBD
 
 # Week 3
 
