@@ -33,6 +33,7 @@ insta: @ColonelPanix
 - Lydia: If I don’t use translate() , how can I still make the circles appear in a pipeline-like way (row by row, evenly spaced)? 
 - Leo: Which structure—if/else or for/while—gives me more flexibility to scale up the grid size without rewriting large parts of the code?
 - Tianchen: When I use if statement to play with a range, like (x<100 && x>=50 y<100 && y>=50), I can only define a rectangle. Is there a way to make a circle?
+- Olivia: Can we let all the shapes that "for" creates to move around with the mouse?
 
  
 #### Homework Links
@@ -46,6 +47,7 @@ insta: @ColonelPanix
    * Merma Ma -- [Random Shape](https://editor.p5js.org/Merma/sketches/Q42TswC8Lu) [Blog](https://www.notion.so/Exploring-Pattern-Generation-with-Random-Shapes-and-10PRINT-27e0f38a654280849200ee04981ec21d?source=copy_link)
    * Hexiang Qiu -- [Week4](https://editor.p5js.org/hq2216/sketches/-GSXhvw0P), [Blog](https://www.notion.so/Week4-278a1cbb2c338000a3d4eefe0132b2df?source=copy_link)
    * Leo -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Repetition Pattern](https://editor.p5js.org/leoz1019/sketches/zcw6TxOw6)
+   * Olivia -- [Week4](https://sunset-timbale-4ea.notion.site/Week-4-27fc4b454b2680cc869dc3b80c84331f?source=copy_link), [flowers](https://editor.p5js.org/olibiabi/sketches/z7UDjR_72)
 
 
 ***
