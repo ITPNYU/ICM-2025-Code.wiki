@@ -24,6 +24,7 @@
 
       * arjun -- if i have a sketch that has a conditional statement (if frameCount % 300 == 0), and the code inside the conditional statement is super long (i.e, it cannot be processed at in that moment when frameCount % 300 == 0, does the computer exist the loop? or if the computer enters a loop, it stays there until all the code there is finished? (i'm guessing it's the second one, as i write this, but i'd like to know for sure). 
       * arjun -- i also stumbled upon something in my blog, and can't quite understand why it happened. if we have the time in class, i'd love to discuss it (because it's relevant for for() loops). 
+      * Gerardo -- I wondered what is the difference between an object and a class? How would be take the best decision about which to use? How different are from functions as well? Can’t you achieve similar things?
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -35,7 +36,7 @@
    * Maythana Paquete -- [Sketch](https://editor.p5js.org/mpaquete/sketches/JGZa6U8gS)
    * Julia -- [Sketch](https://editor.p5js.org/yq2595/sketches/fp9IFOyba)
    * Jasmine -- [Sketch](https://editor.p5js.org/sc8142/sketches/HA8SanLFG) [Blog](https://www.notion.so/Week-4-27f325e137c680c0b513ca66bec89c0e?source=copy_link)
-   * Gerardo -- [Sketch](https://editor.p5js.org/giav2030/sketches/dnc2eOA_h)
+   * Gerardo -- [Sketch](https://editor.p5js.org/giav2030/sketches/dnc2eOA_h) [Blog](/Week-4-27daf22aea58801790f1c0b2e51060f8?source=copy_link)
 
 ***
 
