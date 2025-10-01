@@ -35,6 +35,7 @@
    * Maythana Paquete -- [Sketch](https://editor.p5js.org/mpaquete/sketches/JGZa6U8gS)
    * Julia -- [Sketch](https://editor.p5js.org/yq2595/sketches/fp9IFOyba)
    * Jasmine -- [Sketch](https://editor.p5js.org/sc8142/sketches/HA8SanLFG) [Blog](https://www.notion.so/Week-4-27f325e137c680c0b513ca66bec89c0e?source=copy_link)
+   * Gerardo -- [Sketch](https://editor.p5js.org/giav2030/sketches/dnc2eOA_h)
 
 ***
 
