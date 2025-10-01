@@ -43,7 +43,7 @@ insta: @ColonelPanix
    * Lydia(Zixuan) -- [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Circle Patterns](https://editor.p5js.org/zw4947/sketches/jz0UKkEE0)
    * Merma Ma -- [Random Shape](https://editor.p5js.org/Merma/sketches/Q42TswC8Lu) [Blog](https://www.notion.so/Exploring-Pattern-Generation-with-Random-Shapes-and-10PRINT-27e0f38a654280849200ee04981ec21d?source=copy_link)
    * Hexiang Qiu -- [Week4](https://editor.p5js.org/hq2216/sketches/-GSXhvw0P), [Blog](https://www.notion.so/Week4-278a1cbb2c338000a3d4eefe0132b2df?source=copy_link)
-   * Leo -- [Blog], [Repetition Pattern](https://editor.p5js.org/leoz1019/sketches/zcw6TxOw6)
+   * Leo -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Repetition Pattern](https://editor.p5js.org/leoz1019/sketches/zcw6TxOw6)
 
 
 ***
