@@ -38,7 +38,7 @@ insta: @ColonelPanix
 #### Homework Links
    * Bolong -- [Week4](https://www.notion.so/09-24-2025-2788bb414a4c80579515d1bdbd538b4f?source=copy_link), [Week4](https://editor.p5js.org/bx2255/sketches/QPBCkC42D) -- any other comments
    * Marcy -- [Blog](https://www.notion.so/268db8a3939180f5a507eb22ef20c6ab?v=268db8a39391817d9466000c9664645c&p=27cdb8a39391800b8df9d15ec40a641e&pm=s), [Sketch](https://editor.p5js.org/md6434/sketches/Zs4Gu4rD_) 
-   * Haoyu -- [Blog](), [Homework](https://editor.p5js.org/Wh1earn/sketches/ZzLpQkGBF) 
+   * Haoyu -- [Blog](https://www.haoyu15.com/services-6), [Homework](https://editor.p5js.org/Wh1earn/sketches/ZzLpQkGBF) 
    * Selina -- [Blog](https://www.notion.so/Week-4-2663b21882be812fb829e56c90acdc0f?source=copy_link), [Week 4](https://editor.p5js.org/yg3785/sketches/IEZaqxIfm)
    * Tianchen -- [Blog 4 - Lawn](https://comfortable-drink-522.notion.site/Blog-4-Lawn-27e9066e2c7880bba715fc581878d7a5?pvs=74) [Sketch - Lawn](https://editor.p5js.org/tianchengong/sketches/3vO4RY9hO)
    * Steve -- [Blog](https://www.notion.so/week-4-278f8870eb5c80b39c5ccc2bcf730eb9?source=copy_link), [Week 4](https://editor.p5js.org/Bitterbutter05/sketches/SnftrCAej)
