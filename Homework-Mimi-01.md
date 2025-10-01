@@ -37,7 +37,7 @@
    * Julia -- [Sketch](https://editor.p5js.org/yq2595/sketches/fp9IFOyba),[Blog](https://www.notion.so/Week4-27f3423a5af38020bb97cc0739f1c447?source=copy_link)
    * Jasmine -- [Sketch](https://editor.p5js.org/sc8142/sketches/HA8SanLFG) [Blog](https://www.notion.so/Week-4-27f325e137c680c0b513ca66bec89c0e?source=copy_link)
    * Gerardo -- [Sketch](https://editor.p5js.org/giav2030/sketches/dnc2eOA_h) [Blog](/Week-4-27daf22aea58801790f1c0b2e51060f8?source=copy_link)
-
+   * Elisa -- [Sketch](https://editor.p5js.org/TIEElisa/sketches/v8rs3Wucf)
 ***
 
 # Week 3
@@ -185,4 +185,5 @@
   * Jasmine Chou -- [Week 1 Blog](https://www.notion.so/Week-1-269325e137c6809cb327d56b3916133a?source=copy_link) [Self Portrait](https://editor.p5js.org/sc8142/sketches/OKufgVvhI)
   * Lingwu Li -- [Blog](https://www.notion.so/Week-1-26793d2e6df680939ff4e4d55aef8b54?source=copy_link) [Self Portrait!](https://editor.p5js.org/Lingwuli05/sketches/YelwkSw9x)
   * Jisoo Kim -- [Blog](https://alpine-offer-4da.notion.site/Intro-to-Comp-Media-263ff2fa374080a291b4db1e828e3ac1?source=copy_link), [self Portrait - daydreaming](https://editor.p5js.org/jk9077itp/sketches/53NDvRhbH)
+  
  
