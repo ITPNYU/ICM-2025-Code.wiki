@@ -29,6 +29,7 @@
    * Antonia -- [Blog](https://www.notion.so/Assignment-4-27aa09d3b6a980fc9ff1e3a31706accf?source=copy_link) || [Sketch](https://editor.p5js.org/ahz2032/sketches/g-1FUjEn_)
    * Aditya De - [New Grid, who this?](https://rococo-swan-aa71cf.netlify.app/), [Repetition and Movement](https://editor.p5js.org/ad7944/sketches/zXeEWMm3W)
    * Betty - [Title of Blog Post](Link to Blog Post), [what r u looking at](https://editor.p5js.org/bettyz-mushroom/sketches/G43ftojuo)
+   * Cathy - [Title of Blog Post](Link to Blog Post), [colorful scales](https://editor.p5js.org/cvd9683-gif/sketches/9jJEFqt-T)
 
 
 ***
