@@ -67,6 +67,7 @@
    * Yuechen Liu -- [Week 4 Blog](https://www.notion.so/Forest-Loop-27dd824c4c328002956fc9f687e96819?source=copy_link), [Forest Loop](https://editor.p5js.org/YuechenLiu/sketches/Mw137i7YE)
    * Kassia Kang -- [Blog](https://kassiakang.org/2025/09/29/week-4-2/), [Half-Moon Flip](https://editor.p5js.org/KassiaKang/sketches/57HY9Erpu)
  * Jacob Watkins -- [UnNamed](https://editor.p5js.org/Oremoose/sketches/BA4u_9o6s)
+ * Kurt -- [Kurt] (https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Shawn-03/_edit)
 
 # Week 3
 
