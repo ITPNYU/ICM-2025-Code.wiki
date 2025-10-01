@@ -31,6 +31,7 @@ insta: @ColonelPanix
       * Name (optional): Question
       
 - Lydia: If I don’t use translate() , how can I still make the circles appear in a pipeline-like way (row by row, evenly spaced)? 
+- Leo: Which structure—if/else or for/while—gives me more flexibility to scale up the grid size without rewriting large parts of the code?
 
  
 #### Homework Links
