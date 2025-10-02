@@ -32,6 +32,7 @@
    * Aditya De - [New Grid, who this?](https://rococo-swan-aa71cf.netlify.app/), [Repetition and Movement](https://editor.p5js.org/ad7944/sketches/zXeEWMm3W)
    * Betty - [Title of Blog Post](Link to Blog Post), [what r u looking at](https://editor.p5js.org/bettyz-mushroom/sketches/G43ftojuo)
    * Cathy - [Title of Blog Post](Link to Blog Post), [colorful scales](https://editor.p5js.org/cvd9683-gif/sketches/9jJEFqt-T)
+   * Brian - [Blog] (xyz), [pinwheel],(https://editor.p5js.org/bthedrop/sketches/zNmzHRC-X)
 
 
 ***
