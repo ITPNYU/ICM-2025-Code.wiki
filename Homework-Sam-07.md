@@ -178,7 +178,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 4
@@ -247,9 +247,14 @@ With this in mind:
 
 * [Slides](https://docs.google.com/presentation/d/1875emqFYH0H3-vAwHHSVopAQrlBi_FMFzBINSdPo4i8/edit?usp=sharing)
 * Demos
-
-## Misc Links
-* 
+    * [global variable review](https://editor.p5js.org/samheckle/sketches/t8Thng7Gx)
+       * differences between using global `let` and local contained inside of `{}`
+    * [loop review](https://editor.p5js.org/samheckle/sketches/nQyooRSp-)
+        * going through the process of making a loop: starts with hard coded, moves to variables, goes to formulas, uses `while()`, and ends with `for()`
+    * [nested loop review](https://editor.p5js.org/samheckle/sketches/Kx0yB7qtg)
+        * refactoring the sketch from above to use nested `for()` loops
+   * [loops + functions](https://editor.p5js.org/samheckle/sketches/JBH90H5BO)
+        * using loops with custom `function` declarations
 
 ## Assignment
 - [ ] Mandatory ICM loops assessment test. There will be two timeslots: Friday 10/3 from 1-4pm and Monday 10/6 from 3-6pm. This is a pen and paper test to assess all the students taking ICM ability. This is a *required* test that will be proctored by the residents. 
