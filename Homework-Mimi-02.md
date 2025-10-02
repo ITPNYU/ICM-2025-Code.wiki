@@ -24,6 +24,7 @@
       * Name (optional): Question
       * How do i make it so that each column i hover over has a different color?
       * Why is my computer getting so slow?
+      * Did we go over objects already?
 
 Betty: For the pattern I made, I want to make the pupils in the eyes bounce just like the bouncing ball && I want to make the rotate works correctly
 
