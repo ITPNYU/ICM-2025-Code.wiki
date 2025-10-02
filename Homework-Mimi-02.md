@@ -33,7 +33,7 @@
    * Betty - [Title of Blog Post](Link to Blog Post), [what r u looking at](https://editor.p5js.org/bettyz-mushroom/sketches/G43ftojuo)
    * Cathy - [Title of Blog Post](Link to Blog Post), [colorful scales](https://editor.p5js.org/cvd9683-gif/sketches/9jJEFqt-T)
    * Brian - [Blog](xyz), [pinwheel](https://editor.p5js.org/bthedrop/sketches/zNmzHRC-X)
-   * Michael -[Blog] (https://michaelnadav.wixstudio.com/michaelnadavitpblog/post/icm-week-04), [Sketch](https://editor.p5js.org/MichaelNadavNYU/sketches/kYTBlMDCC)
+   * Michael -[Blog](https://michaelnadav.wixstudio.com/michaelnadavitpblog/post/icm-week-04), [Sketch](https://editor.p5js.org/MichaelNadavNYU/sketches/kYTBlMDCC)
 
 
 
