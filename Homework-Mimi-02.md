@@ -30,7 +30,7 @@
    * Lingwu --[Creative Task Blog](https://www.notion.so/Week-4-27993d2e6df680f78495dc3915c4c614?source=copy_link), [Portrait Spiral](https://editor.p5js.org/Lingwuli05/sketches/qrwRBlUyQ)
    * Antonia -- [Sketch](https://editor.p5js.org/ahz2032/sketches/x1EbXOGkP)
    * Aditya De - [New Grid, who this?](https://rococo-swan-aa71cf.netlify.app/), [Repetition and Movement](https://editor.p5js.org/ad7944/sketches/zXeEWMm3W)
-   * Betty - [Title of Blog Post](Link to Blog Post), [what r u looking at](https://editor.p5js.org/bettyz-mushroom/sketches/G43ftojuo)
+   * Betty - [Blog](https://volcano-hamburger-626.notion.site/Week-4-2025-9-25-280e739d23aa8047b5acf31e9d4fc325?source=copy_link), [what r u looking at](https://editor.p5js.org/bettyz-mushroom/sketches/G43ftojuo)
    * Cathy - [Title of Blog Post](Link to Blog Post), [colorful scales](https://editor.p5js.org/cvd9683-gif/sketches/9jJEFqt-T)
    * Brian - [Blog](xyz), [pinwheel](https://editor.p5js.org/bthedrop/sketches/zNmzHRC-X)
    * Michael -[Blog](https://michaelnadav.wixstudio.com/michaelnadavitpblog/post/icm-week-04), [Sketch](https://editor.p5js.org/MichaelNadavNYU/sketches/kYTBlMDCC)
