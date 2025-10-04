@@ -38,7 +38,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-     Jua --  [Blog](https://www.notion.so/Week-5-2816da1aec62808eaeb2d933ca6bce67), [self-portrait_revised](https://editor.p5js.org/Juakimmie/sketches/8sJd5VZ0R)
+   *  Jua --  [Blog](https://www.notion.so/Week-5-2816da1aec62808eaeb2d933ca6bce67), [self-portrait_revised](https://editor.p5js.org/Juakimmie/sketches/8sJd5VZ0R)
 
 ***
 
