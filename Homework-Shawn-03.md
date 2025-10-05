@@ -38,6 +38,7 @@ All first-year students enrolled in ICM are required to take this assessment.
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Yuechen -- [Week 5 Blog](https://www.notion.so/Forest-Loop-in-Functions-27dd824c4c328002956fc9f687e96819?source=copy_link), [Forest Loop - Improvement Version(functions)](https://editor.p5js.org/YuechenLiu/sketches/uqQGj-FRW) 
 
 # Week 4
 
