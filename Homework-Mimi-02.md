@@ -46,6 +46,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Lingwu --[Blog](https://www.notion.so/Week-5-28293d2e6df680e382b7e11ffde54253?source=copy_link), [Haibara Ai, Altered Portrait](https://editor.p5js.org/Lingwuli05/sketches/z28rdZIHA)
 
 ***
 
