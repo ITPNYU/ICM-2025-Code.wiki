@@ -36,10 +36,11 @@
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    * Lingwu: In this week’s worksheet, I ran into a problem in the last question. My original bounce() function looked like this:
-```js
-function bounce(currentValue, speed, minValue, maxValue) {
-   if (currentValue > maxValue || currentValue < minValue) speed *= -1;
-}
+   ```js
+   function bounce(currentValue, speed, minValue, maxValue) {
+      if (currentValue > maxValue || currentValue < minValue) speed *= -1;
+   }
+   ```
      I thought passing in different speeds (like xSpeed, ySpeed, or colorSpeed) would update them inside the function, but I found out this doesn’t work. I realized that the variables inside the function are local, and the values passed in are just copies, not references. So modifying them doesn’t affect the outside variables. I fixed this by adding a return value and reassigning it outside the function. I'm not sure whether this is the best approach.
 
 
