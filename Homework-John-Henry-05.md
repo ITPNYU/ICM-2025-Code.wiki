@@ -4,11 +4,11 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 - [Week 2 • Sept 15 • Animation with Variables](#week-2--sept-15--animation-with-variables)
 - [Week 3 • Sept 22 • Interaction with Conditionals](#week-3--sept-22--interaction-with-conditionals)
 - [Week 4 • Sept 29 • Repetition with Loops](#week-4--sept-29--repetition-with-loops)
-- Week 5 • Oct 6 • Organization with Functions
+- [Week 5 • Oct 6 • Organization with Functions](#week-5--oct-6--organization-with-functions)
 - Week 6 • Oct 14 • More Repetition with Classes
 - Week 7 • Oct 20 • The DOM: HTML and CSS
 
-<details close>
+<details clos>
 <summary>
 
 # Support
@@ -40,7 +40,7 @@ All assignments are **due the night before class**
 
 </details>
 
-<details close>
+<details clos>
 <summary>
 
 # About
@@ -101,7 +101,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details close>
 <summary>
 
 ## Week 1 • Sept 8 • Introduction and Drawing in p5.js
@@ -195,7 +195,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details close>
 <summary>
 
 ## Week 2 • Sept 15 • Animation with Variables
@@ -292,7 +292,7 @@ Grouping variables into object literals and passing to functions as parameter va
 
 </details>
 
-<details open>
+<details close>
 <summary>
 
 ## Week 3 • Sept 22 • Interaction with Conditionals
@@ -441,5 +441,58 @@ What could the code look like?
   - [Coding Train Videos 7.1 - Arrays](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays)
   - [Coding Train Videos 7.2 - Arrays and Loops](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/2-arrays-loops)
     - ~55 min
+
+</details>
+
+<details open>
+<summary>
+
+## Week 5 • Oct 6 • Organization with Functions
+
+</summary>
+
+### [Week 5 Slides]()
+
+### Examples:
+
+- [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/05_functions.md)
+- [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+- [Physarum Letters -- jht remix](https://editor.p5js.org/jht9629-nyu/sketches/zVQJNjK8R)
+  - from [Physarum Letters by jasontothenextone on openprocessing.org](https://openprocessing.org/sketch/1188858)
+
+### In class:
+
+- For-loop review
+- Introduction to arrays
+- Defining and Using Functions
+
+- [functions remix](https://github.com/jht9629-nyu/ICM-Code-Remix/blob/master/weeks/05_functions.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 5 Worksheet]() - include any questions in your sketch and a note in the document
+
+- CREATE • Functions
+
+  - Part 1: Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? Add comments and use well named functions and variables to help explain your code.
+  - Part 2: Make your sketch canvas size independent. We should be able to adjust the canvas size with reasonable values.
+  - Part 3: Pair up with someone to review your code. The reviewer should try to describe how your code works.
+
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+
+- WATCH •
+
+  - [Coding Train Videos 6.2 classes](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/2-classes)
+  - [Coding Train Videos 6.3 constructor](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/3-constructor)
+  - [Coding Train Videos 7.3 arrays-objects](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/3-arrays-objects)
+
+  - [Coding Train Videos 7.4 mouse-interaction](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/4-mouse-interaction)
+  - [Coding Train Videos 7.5 removing-elements](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/5-removing-elements)
+  - [Coding Train Videos 7.6 object-communication-1](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/6-object-communication-1)
+  - [Coding Train Videos 7.7 object-communication-2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/7-object-communication-2)
+    - about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+
+- [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
 
 </details>
