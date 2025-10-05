@@ -40,6 +40,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    *  Jua --  [Blog](https://www.notion.so/Week-5-2816da1aec62808eaeb2d933ca6bce67), [self-portrait_revised](https://editor.p5js.org/Juakimmie/sketches/8sJd5VZ0R)
    * arjun -- [blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-5), [the computer revolts](https://arjunmakesthings.github.io/icm-2025/week-5_labour/index.html), [code](https://github.com/arjunmakesthings/icm-2025/tree/main/week-5_labour). 
+   *  Nnenna --  [Blog](https://www.notion.so/Week-5-Functions-283066ee34fe8024b351f648d430d220?source=copy_link), [Revised Portrait](https://editor.p5js.org/nnennaswork/sketches/WeQHwLZ2k)
 
 ***
 
