@@ -314,7 +314,7 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
   Carreras](https://www.annacarreras.com/quarantena-generativa/) | [流れのパター
   ン / Patterns of Flow group exhibition on Feral File
   (2024)](https://feralfile.com/exhibitions/liu-renopatan-patterns-of-flow-nhk)
-  (look for the works made with p5!)
+  (look for the works made with p5!) | [おかず / Okazz](https://x.com/okazz_)
 
 ### Assignment due the night before our next class
 

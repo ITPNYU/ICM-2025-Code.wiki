@@ -1,3 +1,55 @@
+## Week 5
+* RESOURCES FROM CLASS:
+   * [Grid rollover](https://editor.p5js.org/icm4.0/sketches/oTGUxTTD3)
+   * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/9imymto9F)
+   * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
+   * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
+
+* REQUIRED ASSESSMENT ON LOOPS (1 of 2):
+   * Location: Common Area outside of Room 426
+   * There is no time-limit, however give yourself at least 30 minutes.
+   * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.    
+   * Available windows of time:
+      * Friday Oct 3 1-4PM
+      * Monday Oct 6 3 - 6PM
+
+* TEST YOURSELF
+   - Complete the [Worksheet](https://docs.google.com/document/d/1RyNwS4MUZu2ll6Yx9QsCQrLzNNQcN8_n/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+
+* DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
+   * Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define. 
+   * Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
+   * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
+
+* READ / WATCH
+   - [Video 2.3 on JavaScript Object Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY&t=148s) (~10m)
+   - [Videos 6.1-6.3, 7.1-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro)(~2h)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   * Lingwu: In this week’s worksheet, I ran into a problem in the last question. My original bounce() function looked like this:
+   ```js
+   function bounce(currentValue, speed, minValue, maxValue) {
+      if (currentValue > maxValue || currentValue < minValue) speed *= -1;
+   }
+   ```
+     I thought passing in different speeds (like xSpeed, ySpeed, or colorSpeed) would update them inside the function, but I found out this doesn’t work. I realized that the variables inside the function are local, and the values passed in are just copies, not references. So modifying them doesn’t affect the outside variables. I fixed this by adding a return value and reassigning it outside the function. I'm not sure whether this is the best approach.
+
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Lingwu --[Blog](https://www.notion.so/Week-5-28293d2e6df680e382b7e11ffde54253?source=copy_link), [Haibara Ai, Altered Portrait](https://editor.p5js.org/Lingwuli05/sketches/z28rdZIHA)
+
+***
+
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
@@ -22,13 +74,23 @@
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
       * Name (optional): Question
+      * How do i make it so that each column i hover over has a different color?
+      * Why is my computer getting so slow?
+      * Did we go over objects already?
+
+Betty: For the pattern I made, I want to make the pupils in the eyes bounce just like the bouncing ball && I want to make the rotate works correctly
+
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Lingwu --[Creative Task Blog](https://www.notion.so/Week-4-27993d2e6df680f78495dc3915c4c614?source=copy_link), [Portrait Spiral](https://editor.p5js.org/Lingwuli05/sketches/qrwRBlUyQ)
-   * Antonia -- [Blog](https://www.notion.so/Assignment-4-27aa09d3b6a980fc9ff1e3a31706accf?source=copy_link) || [Sketch](https://editor.p5js.org/ahz2032/sketches/g-1FUjEn_)
+   * Antonia -- [Sketch](https://editor.p5js.org/ahz2032/sketches/x1EbXOGkP)
    * Aditya De - [New Grid, who this?](https://rococo-swan-aa71cf.netlify.app/), [Repetition and Movement](https://editor.p5js.org/ad7944/sketches/zXeEWMm3W)
-   * Betty - [Title of Blog Post](Link to Blog Post), [what r u looking at](https://editor.p5js.org/bettyz-mushroom/sketches/G43ftojuo)
+   * Betty - [Blog](https://volcano-hamburger-626.notion.site/Week-4-2025-9-25-280e739d23aa8047b5acf31e9d4fc325?source=copy_link), [what r u looking at](https://editor.p5js.org/bettyz-mushroom/sketches/G43ftojuo)
+   * Cathy - [Title of Blog Post](Link to Blog Post), [colorful scales](https://editor.p5js.org/cvd9683-gif/sketches/9jJEFqt-T)
+   * Brian - [Blog](xyz), [pinwheel](https://editor.p5js.org/bthedrop/sketches/zNmzHRC-X)
+   * Michael -[Blog](https://michaelnadav.wixstudio.com/michaelnadavitpblog/post/icm-week-04), [Sketch](https://editor.p5js.org/MichaelNadavNYU/sketches/kYTBlMDCC)
+   * Alyssa-[blog](https://www.notion.so/Week-4-280137cd3718801a8d04e41b65f7f6dc?source=copy_link) [Blush Mist](https://editor.p5js.org/alyssalij/sketches/F_Lad6g-U)
 
 
 ***

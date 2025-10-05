@@ -47,6 +47,8 @@ insta: @ColonelPanix
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Marcy -- [Blog Post](https://www.notion.so/WEEK5-282db8a3939180bc9fc3e67f8eeae5d8), [windmill Sketch](https://editor.p5js.org/md6434/sketches/z196iewne) 
+   * Haoyu -- [Blog](https://www.haoyu15.com/services-6), [week5_hw](https://editor.p5js.org/Wh1earn/sketches/3QSi8bWlo)
 
 ***
 
