@@ -451,7 +451,7 @@ What could the code look like?
 
 </summary>
 
-### [Week 5 Slides]()
+### [Week 5 Slides](https://docs.google.com/presentation/d/1IPyQGO36ujihX-QgqxTiecaozGj12WR-cG_iJi07qxk/edit?slide=id.p#slide=id.p)
 
 ### Examples:
 
@@ -470,7 +470,7 @@ What could the code look like?
 
 ### Assignment due the night before our next class:
 
-- PRACTICE • [Week 5 Worksheet]() - include any questions in your sketch and a note in the document
+- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/1-u3Q-3V4_bCzzjLjsehqLzRE76CYCO-EQ-c9adcxAho/edit?tab=t.0) - include any questions in your sketch and a note in the document
 
 - CREATE • Functions
 
