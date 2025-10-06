@@ -345,3 +345,60 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
     tips are universal for all programming languages!) ~15min
 - READ • p5 Tutorial: [A Field Guide to
   Debugging](https://archive.p5js.org/learn/debugging.html)
+
+## Week 5 • Oct 6 • Organization with Functions
+
+### In class
+
+- Introduction to arrays
+- Share our homework (1/2 class)
+- Define functions to perform tasks
+- Call functions with and without arguments
+- Functions that calculate values for us
+- Anonymous check-in survey
+
+### Resources
+
+- [Week 5 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/05_functions.md)
+
+### Examples
+
+- [random name generator (part
+  1)](https://editor.p5js.org/enickles/sketches/BCJ5d6gXm)
+- [face without functions](https://editor.p5js.org/enickles/sketches/o1qstx5I9)
+- [face with functions (part
+  1)](https://editor.p5js.org/enickles/sketches/GIb81wNrH)
+- [face with functions (part
+  2)](https://editor.p5js.org/enickles/sketches/QJqEPnS_Z)
+- [p5 functions that return
+  values](https://editor.p5js.org/enickles/sketches/HaSgF4fJk)
+
+### Assignment due the night before our next class 
+
+- PRACTICE • [Week 5
+  Worksheet](https://docs.google.com/document/d/1K__YwRGJ0Xb4MPEqK3kX-v2ZoDOaM4ybPRKSoNsEV94/edit?tab=t.0)
+- CREATE • TIME
+  - This week’s computational theme is organization. In what ways do we conceive
+    of and organize time? Create a sketch to represent “time”. Think about what
+    quality of time you would like to portray. A few ideas to consider:
+    - The passing of time through change, motion, or accumulation of elements
+    - The relativity of time
+    - Time twisted
+    - Capturing time
+    - The stillness of time
+    - …what else?
+    - Inspiration from Jeff Feddersen's course,
+      [Time](https://www.fddrsn.net/teaching/time/)?
+  - Submit your documentation on [our homework
+    form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+- WATCH
+  - [Coding Train Videos
+    6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    and
+    [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about writing classes to create many objects, mouse interacting with those
+    objects, and objects communicating with each other ~1hr 40min
+  - Patt Vira’s tutorials on [Object-oriented Programming](https://www.pattvira.com/intro-to-creative-coding/objectoriented-programming) and [Array of
+    Objects](https://www.pattvira.com/intro-to-creative-coding/array-of-objects)
+    ~20 min
