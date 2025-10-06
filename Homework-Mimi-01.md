@@ -42,6 +42,7 @@
    * arjun -- [blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-5), [the computer revolts](https://arjunmakesthings.github.io/icm-2025/week-5_labour/index.html), [code](https://github.com/arjunmakesthings/icm-2025/tree/main/week-5_labour). 
    *  Nnenna --  [Blog](https://www.notion.so/Week-5-Functions-283066ee34fe8024b351f648d430d220?source=copy_link), [Revised Portrait](https://editor.p5js.org/nnennaswork/sketches/WeQHwLZ2k)
    * Valerie -- [Blog](https://www.notion.so/Functions-and-Small-Differences-28499ad6b53c80749251e7c11354f644?source=copy_link), [Revised Portrait](https://editor.p5js.org/Valerie-Lin/sketches/tkCgK9GuI)
+   * Raven -- [Blog](https://www.notion.so/Week5-28242ee31e9d80c69263dd0f91dddb6a?source=copy_link), [Sketch](https://editor.p5js.org/Raven2950/sketches/E75EOBnVH)
 
 ***
 
