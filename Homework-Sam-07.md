@@ -285,7 +285,6 @@ With this in mind:
 ## Links and Resources to Review
 * Review [ICM Week 6 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/06_objects.md)
    * The weekly ICM notes should be reviewed
-* Practice [Week 6 Worksheet](https://docs.google.com/document/d/1j_wXtT8P-zVLGi2RH4TleoBseKO5RrBG/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
 * LOTS of Videos:
     * [7.1 What is an array?](https://www.youtube.com/watch?v=VIQoUghHSxU) 
     * [7.2 Arrays and loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
@@ -303,21 +302,7 @@ With this in mind:
 * Demos
 
 ## Assignment
-- [ ] DO: EXPLAIN 1 THING.
-    - Prepare a 5-minute technical presentation of one of your sketches.
-    - Focus on what's happening in your sketch computationally. Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List) you will use. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See Mimi demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
-    - Give yourself time to properly demo 1 aspect of your sketch.
-    - Explain 1 thing you learned in making your sketch. Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions)
-    - Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
-    - OPTIONS FOR WHAT TO DO:
-        - Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
-        - Add descriptive comments.
-        - Carefully name your variables and functions. Remove unnecessary repetition.
-        - Mash up a couple of your past assignments into a new sketch.
-        - Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
-        - IF you are already working with classes/objects and arrays:
-            - Re-organize / break-down your classes into the "smallest functional units" possible.
-            - Try different ways to have your objects "communicate" with each other in some way.
+- [ ] [Week 6 Worksheet](https://docs.google.com/document/d/1j_wXtT8P-zVLGi2RH4TleoBseKO5RrBG/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
 - [ ] Write a blog post documenting your artistic process. It is helpful to document as you go! Take screenshots to show your process as your code and sketch evolve.
     * Include [questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions) that can help me give you feedback on where and what you are confused on.
 
