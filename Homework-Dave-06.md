@@ -44,6 +44,7 @@ insta: @ColonelPanix
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   * Olivia -- How can I slow down the changes in the random values and make the shape change smoother?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
