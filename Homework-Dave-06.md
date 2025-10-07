@@ -51,6 +51,7 @@ insta: @ColonelPanix
    * Haoyu -- [Blog](https://www.haoyu15.com/services-6), [week5_hw](https://editor.p5js.org/Wh1earn/sketches/3QSi8bWlo)
    * Lydia(Zixuan) -- [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [week5](https://editor.p5js.org/zw4947/sketches/vSj8UR1OE)
    * Bolong(Baron) -- [Blog](https://www.notion.so/10-01-2025-27f8bb414a4c80dd9390e36518f52c63?source=copy_link), [week5](https://editor.p5js.org/bx2255/sketches/bjT-q-RNU)
+   * Olivia -- [Week 5](https://sunset-timbale-4ea.notion.site/Week-5-285c4b454b2680fa8e5ce39f1f52f068?source=copy_link), [monkey](https://editor.p5js.org/olibiabi/sketches/dWbKAb8ay) 
 ***
 
 
