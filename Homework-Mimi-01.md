@@ -35,6 +35,7 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   * Gerardo -- how can we make our functions fully reusable? how to take full advantage of functions and classes? when to choose one above the other?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
@@ -43,6 +44,7 @@
    *  Nnenna --  [Blog](https://www.notion.so/Week-5-Functions-283066ee34fe8024b351f648d430d220?source=copy_link), [Revised Portrait](https://editor.p5js.org/nnennaswork/sketches/WeQHwLZ2k)
    * Valerie -- [Blog](https://www.notion.so/Functions-and-Small-Differences-28499ad6b53c80749251e7c11354f644?source=copy_link), [Revised Portrait](https://editor.p5js.org/Valerie-Lin/sketches/tkCgK9GuI)
    * Raven -- [Blog](https://www.notion.so/Week5-28242ee31e9d80c69263dd0f91dddb6a?source=copy_link), [Sketch](https://editor.p5js.org/Raven2950/sketches/E75EOBnVH)
+   * Gerardo -- [Blog](https://magnificent-thrush-e21.notion.site/Week-5-285af22aea5880599e80f1f633085aaa?source=copy_link)[sketch_selfportrait_revised](https://editor.p5js.org/giav2030/sketches/rmP-qa-fM)
 
 ***
 
