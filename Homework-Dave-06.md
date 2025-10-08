@@ -107,7 +107,7 @@ insta: @ColonelPanix
    * Olivia -- [Week4](https://sunset-timbale-4ea.notion.site/Week-4-27fc4b454b2680cc869dc3b80c84331f?source=copy_link), [flowers](https://editor.p5js.org/olibiabi/sketches/z7UDjR_72)
   * Yutong -- [waves](https://editor.p5js.org/dino2001/sketches/SnG_oblo4)
   * Alua -- [optical illusion circles](https://editor.p5js.org/aluadesigns/sketches/590D5zPMk), [Blog](https://www.notion.so/Week-4-27df985ceec080a186a5eb63c2561462?source=copy_link)
-
+  * Tianchen -- [blog-calm lawn](https://comfortable-drink-522.notion.site/Blog5-Calm-Lawn-2869066e2c7880efa586cdfa05bce86d?source=copy_link), [sketch - calm lawn](https://editor.p5js.org/tianchengong/sketches/O4ZCBPbdT)
 
 ***
 
