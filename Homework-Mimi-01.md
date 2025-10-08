@@ -1,12 +1,13 @@
 # Week 6
 * RESOURCES FROM CLASS
-   * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
-   * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html) | [Mondrian Version](https://editor.p5js.org/icm4.0/sketches/_aXG98IR1)
-   * [add()](https://editor.p5js.org/icm4.0/sketches/z55B4PoA9)
-   * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
+   * [All the versions of add()](https://editor.p5js.org/icm4.0/sketches/z55B4PoA9)
+   * [Re-usable, encapsulated, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
    * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
    * [10 balls with arrays](https://editor.p5js.org/icm4.0/sketches/IAj50QiRc)
    * [Ball() class](https://editor.p5js.org/icm4.0/sketches/1YoFHsR7U)
+   * Bonus: Recursive functions to simulate nature.
+      * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
+      * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html) | [Mondrian Version](https://editor.p5js.org/icm4.0/sketches/_aXG98IR1)
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1SJ6HkbNlBhn0yGgLgWKEvZMH50iqbUnz/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
