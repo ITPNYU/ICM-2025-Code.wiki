@@ -57,6 +57,7 @@ insta: @ColonelPanix
    * Leo -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Week 5](https://editor.p5js.org/leoz1019/sketches/H6uFwONYv)
    * Steve -- [week 5 Blog](https://www.notion.so/week-5-27ff8870eb5c80afa4a5c2aeee15200d?source=copy_link), [YinYang](https://editor.p5js.org/Bitterbutter05/sketches/rwSWZis43)
    * Merma-- [week 5 Blog](https://www.notion.so/Generative-City-2860f38a654280f0b7cac3bbefd46a8c?source=copy_link) [City](https://editor.p5js.org/Merma/sketches/hkHzO9Aea)
+  * Tianchen -- [blog-calm lawn](https://comfortable-drink-522.notion.site/Blog5-Calm-Lawn-2869066e2c7880efa586cdfa05bce86d?source=copy_link), [sketch - calm lawn](https://editor.p5js.org/tianchengong/sketches/O4ZCBPbdT)
 ***
   
 
@@ -107,7 +108,7 @@ insta: @ColonelPanix
    * Olivia -- [Week4](https://sunset-timbale-4ea.notion.site/Week-4-27fc4b454b2680cc869dc3b80c84331f?source=copy_link), [flowers](https://editor.p5js.org/olibiabi/sketches/z7UDjR_72)
   * Yutong -- [waves](https://editor.p5js.org/dino2001/sketches/SnG_oblo4)
   * Alua -- [optical illusion circles](https://editor.p5js.org/aluadesigns/sketches/590D5zPMk), [Blog](https://www.notion.so/Week-4-27df985ceec080a186a5eb63c2561462?source=copy_link)
-  * Tianchen -- [blog-calm lawn](https://comfortable-drink-522.notion.site/Blog5-Calm-Lawn-2869066e2c7880efa586cdfa05bce86d?source=copy_link), [sketch - calm lawn](https://editor.p5js.org/tianchengong/sketches/O4ZCBPbdT)
+
 
 ***
 
