@@ -84,6 +84,7 @@ All first-year students enrolled in ICM are required to take this assessment.
    * Yuechen -- [Week 5 Blog](https://www.notion.so/Forest-Loop-in-Functions-27dd824c4c328002956fc9f687e96819?source=copy_link), [Forest Loop - Improvement Version(functions)](https://editor.p5js.org/YuechenLiu/sketches/uqQGj-FRW) 
    * Kassia -- [Blog](https://kassiakang.wordpress.com/wp-admin/post.php?post=381&action=edit), [SelfPortrait(re-organized)](https://editor.p5js.org/KassiaKang/sketches/1zs8l298z)
 * Jacob -- https://editor.p5js.org/Oremoose/sketches/Js3utP4F3
+* Minglu -- [Blog](https://www.notion.so/Comp-Media-ITPG-GT-2233-003-2662233dd55a804084b8fad63b1ed2e2?p=2842233dd55a805eaac5f35d49d9d7ca&pm=c), [Self-portait](https://editor.p5js.org/mz4281/sketches/0IbcXjR72) 
 
 # Week 4
 
