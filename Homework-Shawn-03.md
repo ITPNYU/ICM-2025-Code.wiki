@@ -86,7 +86,7 @@ All first-year students enrolled in ICM are required to take this assessment.
 * Jacob -- https://editor.p5js.org/Oremoose/sketches/Js3utP4F3
 * Minglu -- [Blog](https://www.notion.so/Comp-Media-ITPG-GT-2233-003-2662233dd55a804084b8fad63b1ed2e2?p=2842233dd55a805eaac5f35d49d9d7ca&pm=c), [Self-portait](https://editor.p5js.org/mz4281/sketches/0IbcXjR72) 
 * Noora -- [Blog](https://www.notion.so/WEEK05-27f400f5c18680df86d8df6b6bec856b?source=copy_link), [FunctionVersion](https://editor.p5js.org/noora0816/sketches/jRJSmp2NY)
-* Shentong -- [Blog](https://www.notion.so/Week-4-5-Repetitive-Pattern-27aa9f1b920d80f395c9df068be453cd?source=copy_link),[Dripped-Organized](https://editor.p5js.org/sy2794/sketches/2xPrxPeBF)
+* Shentong -- [Blog](https://www.notion.so/Week-4-5-Repetitive-Pattern-27aa9f1b920d80f395c9df068be453cd?source=copy_link),[Dripple-Organized](https://editor.p5js.org/sy2794/sketches/2xPrxPeBF)
 
 # Week 4
 
