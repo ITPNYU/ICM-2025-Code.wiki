@@ -1,6 +1,8 @@
 # Week 6
 * RESOURCES FROM CLASS
-
+   * [Basic Array](https://editor.p5js.org/shawn/sketches/PthlqDOTH)
+   * [Bouncing Ball Class](https://editor.p5js.org/shawn/sketches/BMAc4Zl3K)
+   * [Bouncing Ball Class with Array](https://editor.p5js.org/shawn/sketches/UmYF45Jwa)
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1OqH-AG7WGnVcmEQcD2VAqnArufYE6ztY/edit#heading=h.gjdgxs)
