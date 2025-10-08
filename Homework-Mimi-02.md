@@ -42,7 +42,7 @@
    }
    ```
      I thought passing in different speeds (like xSpeed, ySpeed, or colorSpeed) would update them inside the function, but I found out this doesn’t work. I realized that the variables inside the function are local, and the values passed in are just copies, not references. So modifying them doesn’t affect the outside variables. I fixed this by adding a return value and reassigning it outside the function. I'm not sure whether this is the best approach.
-   * why does my ball only gradually increase color after the second bounce ? [sketch](https://editor.p5js.org/bthedrop/sketches/k63ICyIzJ)
+   * Brian: why does my ball only gradually increase color after the second bounce ? [sketch](https://editor.p5js.org/bthedrop/sketches/k63ICyIzJ)
 
 
 
