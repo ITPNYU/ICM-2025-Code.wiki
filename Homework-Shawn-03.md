@@ -85,6 +85,7 @@ All first-year students enrolled in ICM are required to take this assessment.
    * Kassia -- [Blog](https://kassiakang.wordpress.com/wp-admin/post.php?post=381&action=edit), [SelfPortrait(re-organized)](https://editor.p5js.org/KassiaKang/sketches/1zs8l298z)
 * Jacob -- https://editor.p5js.org/Oremoose/sketches/Js3utP4F3
 * Minglu -- [Blog](https://www.notion.so/Comp-Media-ITPG-GT-2233-003-2662233dd55a804084b8fad63b1ed2e2?p=2842233dd55a805eaac5f35d49d9d7ca&pm=c), [Self-portait](https://editor.p5js.org/mz4281/sketches/0IbcXjR72) 
+* Noora -- [Blog](https://www.notion.so/WEEK05-27f400f5c18680df86d8df6b6bec856b?source=copy_link), [FunctionVersion](https://editor.p5js.org/noora0816/sketches/jRJSmp2NY)
 
 # Week 4
 
