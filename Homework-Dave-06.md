@@ -54,7 +54,7 @@ insta: @ColonelPanix
    * Bolong(Baron) -- [Blog](https://www.notion.so/10-01-2025-27f8bb414a4c80dd9390e36518f52c63?source=copy_link), [week5](https://editor.p5js.org/bx2255/sketches/bjT-q-RNU)
    * Olivia -- [Week 5](https://sunset-timbale-4ea.notion.site/Week-5-285c4b454b2680fa8e5ce39f1f52f068?source=copy_link), [monkey](https://editor.p5js.org/olibiabi/sketches/dWbKAb8ay) 
    * Allen -- [Week 5 Blog](https://www.notion.so/week-5-27fa1cbb2c3380908e4ff4ff548446cd?source=copy_link), [do](https://editor.p5js.org/hq2216/sketches/AukQpATeD) 
-   * Leo -- [Blog], [Week 5](https://editor.p5js.org/leoz1019/sketches/H6uFwONYv)
+   * Leo -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Week 5](https://editor.p5js.org/leoz1019/sketches/H6uFwONYv)
 ***
 
 
