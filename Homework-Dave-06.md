@@ -15,7 +15,7 @@ insta: @ColonelPanix
    * [Ball() class](https://editor.p5js.org/icm4.0/sketches/1YoFHsR7U)
 
 * TEST YOURSELF
-   * [Worksheet](https://docs.google.com/document/d/1DPkE_WPxguQRjcbu2n2NiKoI6lfPO9OU/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+   * [Worksheet](https://docs.google.com/document/d/1IgsSdqZne2Q_KH95Wsl_DH-kQ_gy8eBC/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
 
 * DO: EXPLAIN 1 THING. 
    * Prepare a 5-minute technical presentation of one of your sketches.
