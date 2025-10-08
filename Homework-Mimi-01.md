@@ -46,6 +46,7 @@
    * Raven -- [Blog](https://www.notion.so/Week5-28242ee31e9d80c69263dd0f91dddb6a?source=copy_link), [Sketch](https://editor.p5js.org/Raven2950/sketches/E75EOBnVH)
    * Gerardo -- [Blog](https://magnificent-thrush-e21.notion.site/Week-5-285af22aea5880599e80f1f633085aaa?source=copy_link)[sketch_selfportrait_revised](https://editor.p5js.org/giav2030/sketches/rmP-qa-fM)
    *  Julia --  [Blog](https://www.notion.so/Week5-2863423a5af38012bccfea29a0a0e334?source=copy_link),[Revised Portrait](https://editor.p5js.org/JuliaQi/sketches/9ACzG_81i)
+   * Jasmine -- [Blog](https://www.notion.so/Week-5-286325e137c6801e81cdccff89fc6c8c?source=copy_link), [Sketch](https://editor.p5js.org/sc8142/sketches/Jgtt3w2c4)
 ***
 
 ## Week 4
