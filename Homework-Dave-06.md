@@ -58,6 +58,7 @@ insta: @ColonelPanix
    * Steve -- [week 5 Blog](https://www.notion.so/week-5-27ff8870eb5c80afa4a5c2aeee15200d?source=copy_link), [YinYang](https://editor.p5js.org/Bitterbutter05/sketches/rwSWZis43)
    * Merma-- [week 5 Blog](https://www.notion.so/Generative-City-2860f38a654280f0b7cac3bbefd46a8c?source=copy_link) [City](https://editor.p5js.org/Merma/sketches/hkHzO9Aea)
   * Tianchen -- [blog-calm lawn](https://comfortable-drink-522.notion.site/Blog5-Calm-Lawn-2869066e2c7880efa586cdfa05bce86d?source=copy_link), [sketch - calm lawn](https://editor.p5js.org/tianchengong/sketches/O4ZCBPbdT)
+  * Yuqin -- [Blog](https://www.notion.so/Week-6-2863b21882be8014a5d4d9d747b41412?source=copy_link), [sketch](https://editor.p5js.org/yg3785/sketches/ps1hT6-nC)
 ***
   
 
