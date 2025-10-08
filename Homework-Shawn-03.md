@@ -76,7 +76,7 @@ All first-year students enrolled in ICM are required to take this assessment.
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
-* Jacob, when trying to use the command "print()", it continues to trigger the browser to print the canvas. How do I stop that? && Can a function be defined by more than one object?
+* Jacob, when trying to use the command "print()", it continues to trigger the browser to print the canvas. How do I stop that?
 
 
 #### Homework Links
