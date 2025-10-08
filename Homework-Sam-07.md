@@ -300,9 +300,28 @@ With this in mind:
 
 * [Slides](https://docs.google.com/presentation/d/178hQ2by9rFA462L6oRGMBvi9GxwpJDSCm4UYH6luDV0/edit?usp=sharing)  
 * Demos
+    * [arrays basic](https://editor.p5js.org/samheckle/sketches/_uluDs9hq)
+        * arrays usually hold only one singular type of data and in a series 
+        * creating arrays with `[]` and indexing into an array `[index]` to access each element
+        * using the `.length` property to access how many elements are in an array
+        * using `.push()` method to add new elements to the array
+        * looking at `for...of` loops in arrays
+        * using `%` and `frameCount` to do things over time
+    * [arrays of images](https://editor.p5js.org/samheckle/sketches/MJTzr26tZ)
+        * using arrays to store a series of images using `loadImage`
+        * having a scene variable that stores which scene is displayed
+    * [objects basic](https://editor.p5js.org/samheckle/sketches/g54TxVd8A)
+        * using object syntax of `{}` to create a new type of data structure that holds key and value pairs
+        * each key is a property, which we can access the value by using `.`
+    * [arrays of objects](https://editor.p5js.org/samheckle/sketches/lJf-qYe4P)
+        * using the array syntax `[]` to hold a series of objects
+    * [classes](https://editor.p5js.org/samheckle/sketches/USW07S2-b)
+        * using the `new` keyword to instantiate copies of a class template
+        * defining `constructor()` and the `this` keyword to create instances of a class, and use properties specific to each instance
 
 ## Assignment
 - [ ] [Week 6 Worksheet](https://docs.google.com/document/d/1j_wXtT8P-zVLGi2RH4TleoBseKO5RrBG/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+- [ ] Be sure to check your feedback / grades via individually shared docs at this time. 
 - [ ] Write a blog post documenting your artistic process. It is helpful to document as you go! Take screenshots to show your process as your code and sketch evolve.
     * Include [questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions) that can help me give you feedback on where and what you are confused on.
 
