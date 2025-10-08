@@ -1,7 +1,7 @@
 # Week 6
 * RESOURCES FROM CLASS
    * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
-   * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html)
+   * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html) | [Mondrian Version](https://editor.p5js.org/icm4.0/sketches/_aXG98IR1)
    * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
    * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
    * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
