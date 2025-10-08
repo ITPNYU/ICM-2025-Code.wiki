@@ -43,6 +43,7 @@
    ```
      I thought passing in different speeds (like xSpeed, ySpeed, or colorSpeed) would update them inside the function, but I found out this doesn’t work. I realized that the variables inside the function are local, and the values passed in are just copies, not references. So modifying them doesn’t affect the outside variables. I fixed this by adding a return value and reassigning it outside the function. I'm not sure whether this is the best approach.
    * Brian: why does my ball only gradually increase color after the second bounce ? [sketch](https://editor.p5js.org/bthedrop/sketches/k63ICyIzJ)
+   * I wanted the wipe function on my sketch to wipe away the face and reveal the design with a for loop while the mouse is Pressed.  I have it revealing the face, but not design... 
 
 
 
@@ -50,6 +51,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Lingwu --[Blog](https://www.notion.so/Week-5-28293d2e6df680e382b7e11ffde54253?source=copy_link), [Haibara Ai, Altered Portrait](https://editor.p5js.org/Lingwuli05/sketches/z28rdZIHA)
    * Antonia -- [Sketch](https://editor.p5js.org/ahz2032/sketches/jMlVPSFJn)
+   * Brian B -- [Sketch](https://editor.p5js.org/bthedrop/sketches/Yfj0lxrJ4)
 
 ***
 
