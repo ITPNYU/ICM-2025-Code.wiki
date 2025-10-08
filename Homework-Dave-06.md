@@ -9,7 +9,6 @@ insta: @ColonelPanix
    * [Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-6-Arrays-and-Objects-2631fa2e49d9815fa1dfde8f05c2d085)
 
 * RESOURCES FROM CLASS
-   * [not covered: recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html)
    * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
    * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
    * [Array of Colors - Class Exercise](https://editor.p5js.org/des8963/sketches/mVR3uwZfn)
@@ -17,6 +16,7 @@ insta: @ColonelPanix
    * [Dave's Bubbles](https://editor.p5js.org/des8963/sketches/uSIfa2AWX)
 
 * ADDITIONAL NOTES FOR REVIEW
+   * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html)
    * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
    * [10 balls with arrays](https://editor.p5js.org/icm4.0/sketches/IAj50QiRc)
    * [Ball() class](https://editor.p5js.org/icm4.0/sketches/1YoFHsR7U)
