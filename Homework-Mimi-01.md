@@ -1,3 +1,51 @@
+# Week 6
+* RESOURCES FROM CLASS
+   * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
+   * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html) | [Mondrian Version](https://editor.p5js.org/icm4.0/sketches/_aXG98IR1)
+   * [add()](https://editor.p5js.org/icm4.0/sketches/z55B4PoA9)
+   * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
+   * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
+   * [10 balls with arrays](https://editor.p5js.org/icm4.0/sketches/IAj50QiRc)
+   * [Ball() class](https://editor.p5js.org/icm4.0/sketches/1YoFHsR7U)
+
+* TEST YOURSELF
+   * [Worksheet](https://docs.google.com/document/d/1DPkE_WPxguQRjcbu2n2NiKoI6lfPO9OU/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+
+* DO: EXPLAIN 1 THING. 
+   * Prepare a 5-minute technical presentation of one of your sketches.
+   * Focus on what's happening in your sketch computationally. Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List) you will use. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
+      * Give yourself time to properly demo 1 aspect of your sketch. 
+      * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
+      * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
+   * OPTIONS FOR WHAT TO DO:
+      * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
+         * Add descriptive comments.
+         * Carefully name your variables and functions. 
+         * Remove unnecessary repetition.
+      * Mash up a couple of your past assignments into a new sketch.
+      * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
+      * IF you are already working with classes/objects and arrays:
+         1. Re-organize / break-down your classes into the "smallest functional units" possible.
+         1. Try different ways to have your objects "communicate" with each other in some way.
+
+* READ / WATCH
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * Focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+* Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+* ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
+ 
+* Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+
+***
+
 ## Week 5
 * RESOURCES FROM CLASS:
    * [Grid rollover](https://editor.p5js.org/icm4.0/sketches/oTGUxTTD3)
