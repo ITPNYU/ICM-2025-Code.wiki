@@ -148,7 +148,7 @@ fillColor = map(ballX, 0, width, 0, 255);
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
 * Kayla Shomar-Corbett & Betty Zhang -- [cats](https://editor.p5js.org/bettyz-mushroom/sketches/OpG3Xh9lf) [Betty Blog](https://volcano-hamburger-626.notion.site/Week-3-2025-9-18-279e739d23aa80cf8873fd7f42a7755c?source=copy_link)
 * Brian Bishop & Antonia Zamorano -- [keep trying...](https://editor.p5js.org/bthedrop/sketches/M4pxIy9CA) || [Antonia's Blog](https://www.notion.so/Assignment-3-27aa09d3b6a980d1aa15e9c85e45d5b0?source=copy_link)
-* Aditya De & Lingwu Li -- [Aditya Blog]()https://rococo-swan-aa71cf.netlify.app/), [Chromatic Roads](https://editor.p5js.org/Lingwuli05/sketches/RKR4iDnvs)
+* Aditya De & Lingwu Li -- [Aditya Blog](https://rococo-swan-aa71cf.netlify.app/), [Chromatic Roads](https://editor.p5js.org/Lingwuli05/sketches/RKR4iDnvs)
 * Alyssa Li & Michael Nadav -- [Blog](https://docs.google.com/document/d/1EAZ339Rds1Af_claGN2rUuU2zxH6hHVw9CVuTKEgfCc/edit?tab=t.0) [Sketch](https://editor.p5js.org/alyssalij/sketches/PzU0XjbNU)
 * Cathy Doss & Liesel Ge-- [Blog](https://www.notion.so/Week-3-279fa643e37b805d88b4d544f264d890?source=copy_link) [Sketch](https://editor.p5js.org/cvd9683-gif/sketches/HXQEyXu3U)
 
