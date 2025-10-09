@@ -54,7 +54,7 @@
    * Brian B -- [Sketch](https://editor.p5js.org/bthedrop/sketches/Yfj0lxrJ4)
    * Cathy D -- [Sketch](https://editor.p5js.org/cvd9683-gif/sketches/Zy1gAjNMT)
    * Alyssa--[Sketch](https://editor.p5js.org/alyssalij/sketches/-EDRHLB4p)
-   * Betty--[Sketch](https://editor.p5js.org/bettyz-mushroom/sketches/ngRFjjwKn)
+   * Betty--[apply lipstick](https://editor.p5js.org/bettyz-mushroom/sketches/ngRFjjwKn)
 
 
 
