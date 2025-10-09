@@ -55,6 +55,7 @@
    * Cathy D -- [Sketch](https://editor.p5js.org/cvd9683-gif/sketches/Zy1gAjNMT)
    * Alyssa--[Sketch](https://editor.p5js.org/alyssalij/sketches/-EDRHLB4p)
    * Betty--[apply lipstick](https://editor.p5js.org/bettyz-mushroom/sketches/ngRFjjwKn)
+   * Liesl -- https://www.notion.so/Intro-to-Comp-Media-27449e601a1081048cbac1bcba864bf0?source=copy_link
 
 
 
