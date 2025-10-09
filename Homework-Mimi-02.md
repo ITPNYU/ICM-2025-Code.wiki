@@ -56,6 +56,7 @@
    * Alyssa--[Sketch](https://editor.p5js.org/alyssalij/sketches/-EDRHLB4p)
    * Betty--[apply lipstick](https://editor.p5js.org/bettyz-mushroom/sketches/ngRFjjwKn)
    * Liesl -- https://www.notion.so/Intro-to-Comp-Media-27449e601a1081048cbac1bcba864bf0?source=copy_link
+   * Michael [Sketch](https://editor.p5js.org/MichaelNadavNYU/sketches/JaBvzlRIe)
 
 
 
