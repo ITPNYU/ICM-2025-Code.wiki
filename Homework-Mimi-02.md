@@ -52,6 +52,7 @@
    * Lingwu --[Blog](https://www.notion.so/Week-5-28293d2e6df680e382b7e11ffde54253?source=copy_link), [Haibara Ai, Altered Portrait](https://editor.p5js.org/Lingwuli05/sketches/z28rdZIHA)
    * Antonia -- [Sketch](https://editor.p5js.org/ahz2032/sketches/jMlVPSFJn)
    * Brian B -- [Sketch](https://editor.p5js.org/bthedrop/sketches/Yfj0lxrJ4)
+   * Cathy D -- [Sketch](https://editor.p5js.org/cvd9683-gif/sketches/Zy1gAjNMT)
 
 ***
 
