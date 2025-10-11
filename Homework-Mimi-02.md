@@ -41,6 +41,8 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
+   * Lingwu - The tricky part of Task 8 is that a ball’s color depends on its relationship with other balls, unlike Task 6 where each cell reacts only to the mouse. If I store overlap as a property of each ball, it causes flickering, because each ball continuously compares itself with others in a nested loop. The color should toggle only when two balls just start overlapping or just separate, but with ball-level states, overlapping states of other pairs can cause a false detection, making it seem like a pair has separated when it actually hasn’t. I realized that I needed to record the overlap state between pairs of balls, which is to capture the intersubjectivity of each pair. I used a Map where each key is a pair of balls’ indices in the array, and the value records the overlapping state of that pair. It’s like a 2D array. This successfully solves the flickering problem.
+
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
