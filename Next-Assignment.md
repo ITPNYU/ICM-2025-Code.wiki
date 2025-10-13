@@ -6,7 +6,7 @@
    - [input with callback function](https://editor.p5js.org/icm4.0/sketches/xIyXKHfbl)
 
 #### TEST YOURSELF
-   * [Complete worksheet](https://docs.google.com/document/d/1kCyAfJuCZvYxrOETQbUW2nLj0tpwk_mq/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) and also [continue to work on last week's worksheet](https://docs.google.com/document/d/1EMAfRTWDnDaesB3TM93HqXK1i7hIOZ3k/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
+   * [Complete worksheet](https://docs.google.com/document/d/13470GLtZ02H-aWEGZ0L-hdZs-tGBToqp/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) and also [continue to work on last week's worksheet](https://docs.google.com/document/d/1DPkE_WPxguQRjcbu2n2NiKoI6lfPO9OU/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
