@@ -508,9 +508,8 @@ What could the code look like?
 
 ### In class:
 
-- hover over algorithm
-
-- animation cycle using step and delta
+<!-- - hover over algorithm -->
+<!-- - animation cycle using step and delta -->
 
 - Object-Oriented Programming -- a revolution
 
