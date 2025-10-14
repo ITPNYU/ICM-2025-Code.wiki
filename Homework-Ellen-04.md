@@ -402,3 +402,77 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
   - Patt Vira’s tutorials on [Object-oriented Programming](https://www.pattvira.com/intro-to-creative-coding/objectoriented-programming) and [Array of
     Objects](https://www.pattvira.com/intro-to-creative-coding/array-of-objects)
     ~20 min
+
+## Week 6 • Oct 14 • More Repetition with Classes
+
+### In class
+
+- Share our homework (1/2 class)
+- Custom functions that return values
+- Introduction to classes to make objects
+- Objects with arrays and loops
+- Adding objects with mouse press
+
+### Resources
+
+- [Week 6 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/06_objects.md)
+
+### Examples
+
+- [random name generator (part
+  2)](https://editor.p5js.org/enickles/sketches/3SC8V2FPnS)
+- custom functions that return values
+  - [face - calculate
+    color](https://editor.p5js.org/enickles/sketches/Lf4rA5MQA)
+  - [ball - generic bounce
+    function](https://editor.p5js.org/enickles/sketches/GlQFUvW9YZ)
+- [many balls - what's the same and what's
+  different?](https://editor.p5js.org/enickles/sketches/dihyCCdy2D)
+- [make objects with a
+  class](https://editor.p5js.org/enickles/sketches/Rdi_bwbMO)
+- [make objects from a class with mouse
+  press](https://editor.p5js.org/enickles/sketches/Gwc9bHzpf)
+- [Arrels by Anna
+  Carreras](https://feralfile.com/explore/series/arrels-y0v?viewMode=Grid)
+  | [uneasy dream by Manolo Gamboa
+  Naon](https://feralfile.com/explore/series/uneasy-dream-asj?viewMode=Grid) |
+  [Infinite Entropy by Rafaël
+  Rozendaal](https://www.newrafael.com/infinite-entropy/) | [Delicate
+  Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/)
+- Ellen's [Ever-changing Columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 6
+  Worksheet](https://docs.google.com/document/d/1gY6VyTpMtzKR3umVIXysjJTBlGBnRR-6LKUNKg7EEZY/edit?tab=t.0)
+- CREATE • SIMULATION
+  - The idea this week is to explore the topic of simulation with computation.
+    Now that we can scale our programs with many more objects to behave
+    independently of one another, in what ways can we model the world around us?
+    To get started, consider how simulations might be used to:
+    - Practice a procedure
+    - Test a strategy
+    - Visualize a system (natural? biological? social?)
+    - Study a situation to predict or retell an event
+  - Submit your documentation on [our homework
+    form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+- PRESENT • Prepare a 3-minute presentation to share with the class next week.
+  - [Add 2-3 slides to this shared
+      deck.](https://docs.google.com/presentation/d/1NR_FDKaIvJTGrXAYGm8qU1jNcK5iVsFU12yqOfSDHtk/edit?slide=id.g368ea6e256d_0_10#slide=id.g368ea6e256d_0_10)
+  - Introduce your sketch (name, brief description, and your goal /
+      inspiration)
+  - Pick one feature or interaction to highlight in a short video:
+    - Which one is the most interesting to you?
+    - Explain the feature or deconstruct an interaction that produces the
+        interesting effect or behavior.
+    - Record a short video of you demo-ing it.
+    - Make sure the video is shared for public viewing!
+  - Explain what you did in your code to produce what you demo-ed.
+    - There won’t be time to show ALL of the code.
+    - Pick the most interesting lines of code that are relevant to the feature or interaction.
+    - This is another opportunity to practice any new [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List) you’ve
+        acquired for talking about technical work.
+    - As much as possible, write out what you plan to say. HINT: write a
+        script based on your documentation.
+    - Practice and time yourself to prepare.
