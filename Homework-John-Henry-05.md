@@ -525,6 +525,8 @@ What could the code look like?
 - CREATE • Arrays and objects allow you to do something new with your programs: keep track
   of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
 
+  - Consider this a mid-term showcase work. Incorporate all you learned so far about variables, functions, arrays, objects and classes. you can use the object literals or class instances.
+
   - You will have two weeks to work on this creative assignment. For next week prepare a plan for what you hope to accomplish and be prepared to show work in progress.
 
   - Be sure to cite the source of any material / code you use.
