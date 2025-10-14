@@ -514,11 +514,11 @@ What could the code look like?
 
 - Object-Oriented Programming -- a revolution
 
-- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/06_objects.md)
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/06_objects.md)
 
 ### Assignment due the night before our next class:
 
-- PRACTICE • [Week 6 Worksheet]()
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1idLRaYt11Y9hBIZvuVF6e2yyG5rG5Of0PPNshLJ0YZA/edit?tab=t.0)
 
 - CREATE • Arrays and objects allow you to do something new with your programs: keep track
   of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
