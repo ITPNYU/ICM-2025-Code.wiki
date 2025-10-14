@@ -511,7 +511,7 @@ What could the code look like?
 <!-- - hover over algorithm -->
 <!-- - animation cycle using step and delta -->
 
-- Object-Oriented Programming -- a revolution
+- Object-Oriented Programming -- revolution or evolution?
 
 - [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/06_objects.md)
 
