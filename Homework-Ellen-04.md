@@ -16,7 +16,7 @@
 - [Week 3 • Sept 22 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-3--sept-22--interaction-with-conditionals)
 - [Week 4 • Sept 29 • Repetition with Loops](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-4--sept-29--repetition-with-loops)
 - [Week 5 • Oct 6 • Organization with Functions](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-5--oct-6--organization-with-functions)
-- Week 6 • Oct 14 • More Repetition with Classes
+- [Week 6 • Oct 14 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Ellen-04#week-6--oct-14--more-repetition-with-classes)
 - Week 7 • Oct 20 • Share Assignments / GenAI Tools
 
 ## About Our Section
