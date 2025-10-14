@@ -515,6 +515,9 @@ What could the code look like?
 
 - [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/06_objects.md)
 
+- DOM by example (from Ellen)
+  - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+
 ### Assignment due the night before our next class:
 
 - PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1idLRaYt11Y9hBIZvuVF6e2yyG5rG5Of0PPNshLJ0YZA/edit?tab=t.0)
