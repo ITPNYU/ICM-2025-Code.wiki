@@ -504,7 +504,7 @@ What could the code look like?
 
 </summary>
 
-### [Week 6 Slides]()
+### [Week 6 Slides](https://docs.google.com/presentation/d/1wxaCFkDJIMNGZprmN98twwEHKYtkyfMyXHgh1-Hd0sk/edit?slide=id.p#slide=id.p)
 
 ### In class:
 
