@@ -5,10 +5,10 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 - [Week 3 • Sept 22 • Interaction with Conditionals](#week-3--sept-22--interaction-with-conditionals)
 - [Week 4 • Sept 29 • Repetition with Loops](#week-4--sept-29--repetition-with-loops)
 - [Week 5 • Oct 6 • Organization with Functions](#week-5--oct-6--organization-with-functions)
-- Week 6 • Oct 14 • More Repetition with Classes
+- [Week 6 • Oct 14 • More Repetition with Classes](#week-6--oct-14--more-repetition-with-classes)
 - Week 7 • Oct 20 • The DOM: HTML and CSS
 
-<details clos>
+<details>
 <summary>
 
 # Support
@@ -40,7 +40,7 @@ All assignments are **due the night before class**
 
 </details>
 
-<details clos>
+<details >
 <summary>
 
 # About
@@ -101,7 +101,7 @@ With this in mind:
 
 </details>
 
-<details close>
+<details >
 <summary>
 
 ## Week 1 • Sept 8 • Introduction and Drawing in p5.js
@@ -195,7 +195,7 @@ With this in mind:
 
 </details>
 
-<details close>
+<details >
 <summary>
 
 ## Week 2 • Sept 15 • Animation with Variables
@@ -292,7 +292,7 @@ Grouping variables into object literals and passing to functions as parameter va
 
 </details>
 
-<details close>
+<details >
 <summary>
 
 ## Week 3 • Sept 22 • Interaction with Conditionals
@@ -363,7 +363,7 @@ Grouping variables into object literals and passing to functions as parameter va
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Week 4 • Sept 29 • Repetition with Loops
@@ -494,5 +494,43 @@ What could the code look like?
     - about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
 
 - [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
+
+</details>
+
+<details open>
+<summary>
+
+## Week 6 • Oct 14 • More Repetition with Classes
+
+</summary>
+
+### [Week 6 Slides]()
+
+### In class:
+
+- hover over algorithm
+
+- animation cycle using step and delta
+
+- Object-Oriented Programming -- a revolution
+
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/06_objects.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 6 Worksheet]()
+
+- CREATE • Arrays and objects allow you to do something new with your programs: keep track
+  of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
+
+  - You will have two weeks to work on this creative assignment. For next week prepare a plan for what you hope to accomplish and be prepared to show work in progress.
+
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+
+- WATCH •
+
+  - [Coding Train Videos 8.1-8.10 - Enter the DOM!](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+  - Focus on DOM basics, videos 8.1 - 8.4 (~40 minute)
 
 </details>
