@@ -57,6 +57,7 @@ insta: @ColonelPanix
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Haoyu -- [Sketch_re-checking](https://editor.p5js.org/Wh1earn/sketches/Kefis0SGT), [blog](https://www.haoyu15.com/services-6)
 
 ***
 
