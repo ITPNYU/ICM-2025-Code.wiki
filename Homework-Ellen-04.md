@@ -422,11 +422,6 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
 
 - [random name generator (part
   2)](https://editor.p5js.org/enickles/sketches/3SC8V2FPnS)
-- custom functions that return values
-  - [face - calculate
-    color](https://editor.p5js.org/enickles/sketches/Lf4rA5MQA)
-  - [ball - generic bounce
-    function](https://editor.p5js.org/enickles/sketches/GlQFUvW9YZ)
 - [many balls - what's the same and what's
   different?](https://editor.p5js.org/enickles/sketches/dihyCCdy2D)
 - [make objects with a
