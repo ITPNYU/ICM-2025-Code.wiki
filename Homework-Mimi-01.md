@@ -52,7 +52,7 @@
    * May -- [sketch](https://editor.p5js.org/mpaquete/sketches/TXYzDvACE)
    * Gerardo -- [sketch](https://editor.p5js.org/giav2030/sketches/jPBHp7ifR)
    * Jasmine -- [sketch](https://editor.p5js.org/sc8142/sketches/tq3FEjoOh)[Blog](https://www.notion.so/Week-6-28d325e137c680888de9da1adadcb46e?source=copy_link)
-
+   * Valerie -- [Blog](https://www.notion.so/Jellyfish-28c99ad6b53c8058ae08f9282c499e55?source=copy_link), [Jellyfish](https://editor.p5js.org/Valerie-Lin/sketches/irakO82oH)
 
 ***
 
