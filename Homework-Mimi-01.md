@@ -50,7 +50,7 @@
    * Raven -- [sketch](https://editor.p5js.org/Raven2950/sketches/OIuJYJzZ0),[Blog](https://www.notion.so/mid-term-28b42ee31e9d801db5b3c393695a3c0e?source=copy_link)
    * Jisoo  -- [sketch](https://editor.p5js.org/jk9077itp/sketches/nSDUk72mI)
    * May -- [sketch](https://editor.p5js.org/mpaquete/sketches/TXYzDvACE)
-   * Gerardo -- [sketch](https://editor.p5js.org/giav2030/sketches/jPBHp7ifR)
+   * Gerardo -- [sketch](https://editor.p5js.org/giav2030/sketches/jPBHp7ifR) [blog](https://magnificent-thrush-e21.notion.site/Midterm-Presentation-28daf22aea5880819f45d29000a69750?source=copy_link)
    * Jasmine -- [sketch](https://editor.p5js.org/sc8142/sketches/tq3FEjoOh), [Blog](https://www.notion.so/Week-6-28d325e137c680888de9da1adadcb46e?source=copy_link)
    * Valerie -- [Blog](https://www.notion.so/Jellyfish-28c99ad6b53c8058ae08f9282c499e55?source=copy_link), [Jellyfish](https://editor.p5js.org/Valerie-Lin/sketches/irakO82oH)
 
