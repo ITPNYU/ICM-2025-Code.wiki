@@ -408,7 +408,6 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
 ### In class
 
 - Share our homework (1/2 class)
-- Custom functions that return values
 - Introduction to classes to make objects
 - Objects with arrays and loops
 - Adding objects with mouse press
