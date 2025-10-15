@@ -68,6 +68,7 @@
 * Noora -- [Chaotic Breathing](https://editor.p5js.org/noora0816/sketches/jRJSmp2NY)
 * Kassia -- [Bubble Bath](https://editor.p5js.org/KassiaKang/sketches/JfiIOZOi-)
 * Richard -- [Worst Dream Ever](https://editor.p5js.org/ludwig.peking/sketches/_h9U-w-bL)
+* Minglu -- [Midterm -kitty pong ver.2](https://editor.p5js.org/mz4281/sketches/RPMIAnTfU)
 
 
 ## Week 5
