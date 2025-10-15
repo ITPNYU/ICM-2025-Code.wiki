@@ -65,6 +65,7 @@
 * Yuechen Liu-- [Midterm- Colorful Bloom Improvement](https://editor.p5js.org/YuechenLiu/sketches/xGL0lfwgk)
 * Minami Matsumoto -- [Screensaver](https://editor.p5js.org/mandm/sketches/k1mqqDXQJ) 
 * Shentong -- [Midterm - Popcorn](https://editor.p5js.org/sy2794/sketches/DnNYKr7gb)
+* Noora -- [Chaotic Breathing](https://editor.p5js.org/noora0816/sketches/jRJSmp2NY)
 
 ## Week 5
 * RESOURCES FROM CLASS:
