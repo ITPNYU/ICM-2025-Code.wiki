@@ -54,6 +54,8 @@ insta: @ColonelPanix
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
+   * Tianchen -- [blog](https://comfortable-drink-522.notion.site/Blog-6-Presentation-2899066e2c788010928fcc0ae3fe4f73), [Red Rose, White Rose+](https://editor.p5js.org/tianchengong/sketches/3fWHUSBgN)
+***
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
