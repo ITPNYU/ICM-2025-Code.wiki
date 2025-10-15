@@ -36,6 +36,7 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
+*Shentong - I am very confused about return a Boolean from a class function and check it in draw; and also the way Shiffman call all the objects in side the array in [this sketch](https://editor.p5js.org/codingtrain/sketches/7SjPmXN2)
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
