@@ -69,7 +69,7 @@
 * Kassia -- [Bubble Bath](https://editor.p5js.org/KassiaKang/sketches/JfiIOZOi-)
 * Richard -- [Worst Dream Ever](https://editor.p5js.org/ludwig.peking/sketches/_h9U-w-bL)
 * Minglu -- [Midterm -kitty pong ver.2](https://editor.p5js.org/mz4281/sketches/RPMIAnTfU)
-* Kurt -- [Fighting Alien] (https://editor.p5js.org/kurtqian2002/sketches/oPnUmawvz)
+* Kurt -- [Fighting Alien](https://editor.p5js.org/kurtqian2002/sketches/oPnUmawvz)
 
 
 ## Week 5
