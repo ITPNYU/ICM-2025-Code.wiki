@@ -51,6 +51,7 @@
    * Jisoo  -- [sketch](https://editor.p5js.org/jk9077itp/sketches/nSDUk72mI)
    * May -- [sketch](https://editor.p5js.org/mpaquete/sketches/TXYzDvACE)
    * Gerardo -- [sketch](https://editor.p5js.org/giav2030/sketches/jPBHp7ifR)
+   * Jasmine -- [sketch](https://editor.p5js.org/sc8142/sketches/tq3FEjoOh)[Blog](https://www.notion.so/Week-6-28d325e137c680888de9da1adadcb46e?source=copy_link)
 
 
 ***
