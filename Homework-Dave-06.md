@@ -56,7 +56,7 @@ insta: @ColonelPanix
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
    * Tianchen -- I explained more in this [blog](https://comfortable-drink-522.notion.site/Blog-6-Presentation-2899066e2c788010928fcc0ae3fe4f73),that I reversed the two function names when I was coding them. I wanted to switch them back at the end, but the program doesn't run as same... I want to know why.
  
-* Homework Links: Feedback (Page)[https://docs.google.com/document/d/1kXClasI30gILPN8cZFEl0vt4tXGtzjtp--VmRzh7S2o/edit?usp=sharing]
+* Homework Links: Feedback [Page](https://docs.google.com/document/d/1kXClasI30gILPN8cZFEl0vt4tXGtzjtp--VmRzh7S2o/edit?usp=sharing)
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Haoyu -- [Sketch_re-checking](https://editor.p5js.org/Wh1earn/sketches/Kefis0SGT), [blog](https://www.haoyu15.com/services-6)
    * Marcy -- [Blog Post](https://www.notion.so/WEEK6-28bdb8a3939180269fb8cd253c0a5712), [Eyeballs-Sketch](https://editor.p5js.org/md6434/sketches/UKKYbKf1C) 
