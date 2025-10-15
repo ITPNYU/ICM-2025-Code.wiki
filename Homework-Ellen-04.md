@@ -430,11 +430,9 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
 - [Arrels by Anna
   Carreras](https://feralfile.com/explore/series/arrels-y0v?viewMode=Grid)
   | [uneasy dream by Manolo Gamboa
-  Naon](https://feralfile.com/explore/series/uneasy-dream-asj?viewMode=Grid) |
-  [Infinite Entropy by Rafaël
-  Rozendaal](https://www.newrafael.com/infinite-entropy/) | [Delicate
+  Naon](https://feralfile.com/explore/series/uneasy-dream-asj?viewMode=Grid) | [Delicate
   Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/)
-- Ellen's [Ever-changing Columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+- Ellen's [Limits of Perception (Ever-changing Columns)](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
 
 ### Assignment due the night before our next class
 
