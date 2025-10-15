@@ -58,6 +58,7 @@ insta: @ColonelPanix
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Haoyu -- [Sketch_re-checking](https://editor.p5js.org/Wh1earn/sketches/Kefis0SGT), [blog](https://www.haoyu15.com/services-6)
+   * Marcy -- [Blog Post](https://www.notion.so/WEEK6-28bdb8a3939180269fb8cd253c0a5712), [Eyeballs-Sketch](https://editor.p5js.org/md6434/sketches/UKKYbKf1C) -- any other
 
 ***
 
