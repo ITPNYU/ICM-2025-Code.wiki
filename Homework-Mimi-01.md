@@ -44,6 +44,7 @@
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Jua -- [Blog](https://www.notion.so/Week-6-28a6da1aec62809d9809dc59a8019b26), [Genie](https://editor.p5js.org/Juakimmie/sketches/y_o8A2swO)
 
 ***
 
