@@ -63,6 +63,7 @@ insta: @ColonelPanix
    *  Merma -- [Maze Game](https://editor.p5js.org/Merma/sketches/QDlCfA2kk)
    *  Steve -- [blog](https://www.notion.so/week-6-286f8870eb5c8080b1ddd0d73da66e6a?source=copy_link)，[rain](https://editor.p5js.org/zl6424-oss/sketches/J0IHmmYl7)
    * Baron -- [blog](https://www.notion.so/10-08-2025-2868bb414a4c80408531d2395ff3146e?source=copy_link)，[pattern](https://editor.p5js.org/bx2255/sketches/YUHvFXcRU)
+   * Allen -- [blog](https://www.notion.so/Week6-286a1cbb2c3380249d59c6d872de1130?source=copy_link)，[HalloweenBox!!!](https://editor.p5js.org/hq2216/sketches/2c5lhouPM)
 ***
 
 
