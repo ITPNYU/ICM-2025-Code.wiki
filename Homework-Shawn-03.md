@@ -65,7 +65,7 @@
 * Yuechen Liu-- [Midterm- Colorful Bloom Improvement](https://editor.p5js.org/YuechenLiu/sketches/xGL0lfwgk)
 * Minami Matsumoto -- [Screensaver](https://editor.p5js.org/mandm/sketches/k1mqqDXQJ) 
 * Shentong -- [Midterm - Popcorn](https://editor.p5js.org/sy2794/sketches/DnNYKr7gb)
-* Noora -- [Chaotic Breathing](https://editor.p5js.org/noora0816/sketches/jRJSmp2NY)
+* Noora -- [Chaotic Breathing](https://editor.p5js.org/noora0816/sketches/jRJSmp2NY), [blog](https://www.notion.so/WEEK06-287400f5c18680579797d7f89ef387a9?source=copy_link#28d400f5c1868026971fc8b283bcd482)
 * Kassia -- [Bubble Bath](https://editor.p5js.org/KassiaKang/sketches/JfiIOZOi-)
 * Richard -- [Worst Dream Ever](https://editor.p5js.org/ludwig.peking/sketches/_h9U-w-bL)
 * Minglu -- [Midterm -kitty pong ver.2](https://editor.p5js.org/mz4281/sketches/RPMIAnTfU)
