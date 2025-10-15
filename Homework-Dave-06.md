@@ -61,7 +61,7 @@ insta: @ColonelPanix
    * Haoyu -- [Sketch_re-checking](https://editor.p5js.org/Wh1earn/sketches/Kefis0SGT), [blog](https://www.haoyu15.com/services-6)
    * Marcy -- [Blog Post](https://www.notion.so/WEEK6-28bdb8a3939180269fb8cd253c0a5712), [Eyeballs-Sketch](https://editor.p5js.org/md6434/sketches/UKKYbKf1C) 
    * Leo -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Sketch Pre](https://editor.p5js.org/leoz1019/sketches/LOgTYAZUI)
-   *  Merma -- [Maze Game](https://editor.p5js.org/Merma/sketches/QDlCfA2kk)[Blog](https://www.notion.so/Maze-game-28d0f38a6542806096e2d9d5000e4ea0?source=copy_link)
+   *  Merma -- [Maze Game](https://editor.p5js.org/Merma/sketches/QDlCfA2kk) [Blog](https://www.notion.so/Maze-game-28d0f38a6542806096e2d9d5000e4ea0?source=copy_link)
    *  Steve -- [blog](https://www.notion.so/week-6-286f8870eb5c8080b1ddd0d73da66e6a?source=copy_link)，[rain](https://editor.p5js.org/zl6424-oss/sketches/J0IHmmYl7)
    * Baron -- [blog](https://www.notion.so/10-08-2025-2868bb414a4c80408531d2395ff3146e?source=copy_link)，[pattern](https://editor.p5js.org/bx2255/sketches/YUHvFXcRU)
    * Allen -- [blog](https://www.notion.so/Week6-286a1cbb2c3380249d59c6d872de1130?source=copy_link)，[HalloweenBox!!!](https://editor.p5js.org/hq2216/sketches/2c5lhouPM)
