@@ -62,7 +62,9 @@
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
 * Jacob [Midterm - Rock Paper Scissors](https://editor.p5js.org/Oremoose/sketches/_nxIMP99d)
- * Yuechen Liu-- [Midterm- Colorful Bloom Improvement](https://editor.p5js.org/YuechenLiu/sketches/xGL0lfwgk)
+* Yuechen Liu-- [Midterm- Colorful Bloom Improvement](https://editor.p5js.org/YuechenLiu/sketches/xGL0lfwgk)
+* Minami Matsumoto -- [Screensaver] (https://editor.p5js.org/mandm/sketches/k1mqqDXQJ)
+
 ## Week 5
 * RESOURCES FROM CLASS:
    * State with Functions
