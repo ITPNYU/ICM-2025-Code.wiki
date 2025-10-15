@@ -65,7 +65,7 @@ insta: @ColonelPanix
    * Baron -- [blog](https://www.notion.so/10-08-2025-2868bb414a4c80408531d2395ff3146e?source=copy_link)，[pattern](https://editor.p5js.org/bx2255/sketches/YUHvFXcRU)
    * Allen -- [blog](https://www.notion.so/Week6-286a1cbb2c3380249d59c6d872de1130?source=copy_link)，[HalloweenBox!!!](https://editor.p5js.org/hq2216/sketches/2c5lhouPM)
    * Tianchen -- [blog](https://comfortable-drink-522.notion.site/Blog-6-Presentation-2899066e2c788010928fcc0ae3fe4f73), [Red Rose, White Rose+](https://editor.p5js.org/tianchengong/sketches/3fWHUSBgN)
-   * Yuqin -- [Blog](https://www.notion.so/Week-6-28d3b21882be802f926acc34896cae13?source=copy_link), [sketch](https://editor.p5js.org/yg3785/sketches/GjPHxIYnE)
+   * Yuqin -- [Blog](https://www.notion.so/Week-6-28d3b21882be802f926acc34896cae13?source=copy_link), [pink octopus](https://editor.p5js.org/yg3785/sketches/GjPHxIYnE)
 ***
 
 
