@@ -46,6 +46,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Jua -- [Blog](https://www.notion.so/Week-6-28a6da1aec62809d9809dc59a8019b26), [Genie](https://editor.p5js.org/Juakimmie/sketches/285UlyNAv)
    * Elisa -- [blog](https://eyicmblog.cargo.site/week-6), [Pre Sketch](https://editor.p5js.org/TIEElisa/sketches/0OB0Vbwdb)
+   * Julia -- [sketch](https://editor.p5js.org/JuliaQi/sketches/faYcia87J)
 
 
 ***
