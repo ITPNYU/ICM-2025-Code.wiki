@@ -48,6 +48,7 @@
    * Elisa -- [blog](https://eyicmblog.cargo.site/week-6), [Pre Sketch](https://editor.p5js.org/TIEElisa/sketches/0OB0Vbwdb)
    * Julia -- [sketch](https://editor.p5js.org/JuliaQi/sketches/faYcia87J),[Blog](https://www.notion.so/Presentation-28d3423a5af380cd95ebe2e5a8534ae6?source=copy_link)
    * Raven -- [sketch](https://editor.p5js.org/Raven2950/sketches/OIuJYJzZ0),[Blog](https://www.notion.so/mid-term-28b42ee31e9d801db5b3c393695a3c0e?source=copy_link)
+   * Jisoo  -- [sketch](https://editor.p5js.org/jk9077itp/sketches/nSDUk72mI)
 
 
 ***
