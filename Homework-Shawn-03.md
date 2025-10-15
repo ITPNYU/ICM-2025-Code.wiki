@@ -39,6 +39,7 @@
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+* Jacob [Midterm - Rock Paper Scissors](https://editor.p5js.org/Oremoose/sketches/_nxIMP99d)
 
 
 ## Week 5
