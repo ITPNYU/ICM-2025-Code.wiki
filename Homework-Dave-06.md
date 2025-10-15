@@ -70,6 +70,7 @@ insta: @ColonelPanix
    * Lydia(Zixuan) -- [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Interactive Picture Playground](https://editor.p5js.org/zw4947/sketches/3F93aHltn)
    * yutong [sheep](https://editor.p5js.org/dino2001/sketches/qMHLLjysF) [blog](https://www.notion.so/class-6-26969abe4bf08183bfa8f42dde394da5?source=copy_link)
    * Olivia -- [week 6 blog](https://sunset-timbale-4ea.notion.site/Week-6-28dc4b454b26801aaf9ad03ea64759e4?source=copy_link), [rabbit crush](https://editor.p5js.org/olibiabi/sketches/zeXlBAKmh)
+   * Alua -- [week 6 blog](https://www.notion.so/Week-6-289f985ceec080df859ef561c377f902?source=copy_link), [fun circles](https://editor.p5js.org/aluadesigns/sketches/ML6XuL-rA)
 
 
 ## Week 5 - Due Oct 7
