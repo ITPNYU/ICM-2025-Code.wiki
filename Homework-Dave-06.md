@@ -61,6 +61,7 @@ insta: @ColonelPanix
    * Marcy -- [Blog Post](https://www.notion.so/WEEK6-28bdb8a3939180269fb8cd253c0a5712), [Eyeballs-Sketch](https://editor.p5js.org/md6434/sketches/UKKYbKf1C) 
    * Leo -- [Blog](https://leozhengblog.notion.site/Intro-to-Comp-Media-26d5eb5fd59f81629d66f57fab7a5ac8?source=copy_link), [Sketch Pre](https://editor.p5js.org/leoz1019/sketches/LOgTYAZUI)
    *  Merma -- [Maze Game](https://editor.p5js.org/Merma/sketches/QDlCfA2kk)
+   *  Steve -- [blog](https://www.notion.so/week-6-286f8870eb5c8080b1ddd0d73da66e6a?source=copy_link)，[rain](https://editor.p5js.org/zl6424-oss/sketches/J0IHmmYl7)
 
 ***
 
