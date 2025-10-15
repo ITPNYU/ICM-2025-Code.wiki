@@ -3,6 +3,34 @@ email: des8963@nyu.edu
 insta: @ColonelPanix
 [office hours:tues](https://calendar.app.google/2nAff3QxJkH5og1D9)
 
+
+## Week 7 - Due Oct 21
+### RESOURCES FROM CLASS
+- [Notes from class](https://colonelpanix.notion.site/ICM-Fall-2025-Week-7-HTML-CSS-Bootstrap-28d1fa2e49d980c09056dfbca059437e?source=copy_link)
+   - [The DOM](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/07_dom.md)
+   - [MDN Documentation](https://developer.mozilla.org/en-US/)
+   - [p5 Element reference](https://p5js.org/reference/#/p5.Element)
+   - [input with callback function](https://editor.p5js.org/icm4.0/sketches/xIyXKHfbl)
+
+#### TEST YOURSELF
+   * 
+
+#### ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+
+### READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [p5VideoKit for Video Mixing Effects](https://github.com/jht1493/p5VideoKit)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md)
+
+***
+
+
+
+
+
 # Week 6 - Due Oct 14
 
 * Dave's Class Notes:
