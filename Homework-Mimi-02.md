@@ -50,7 +50,7 @@
    * Michael -- [Presentation](https://editor.p5js.org/MichaelNadavNYU/sketches/WpNjg8aww)
    * Antonia -- [%%%](https://editor.p5js.org/ahz2032/sketches/7Kzzjfh_y)
    * Lingwu -- [presentation](https://www.notion.so/Midterm-Presentation-28d93d2e6df68032a194e0ca8e623274?source=copy_link)
-
+   * Cathy -- [presentation](https://editor.p5js.org/cvd9683-gif/sketches/laNjPxOvW)
 
 
 
