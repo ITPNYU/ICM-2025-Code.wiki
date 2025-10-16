@@ -55,6 +55,7 @@
    * Alyssa--[presentation blog](https://www.notion.so/midterm-28e137cd3718800484d8f513353a65f2?source=copy_link)
    * Kayla -- [presentation](https://editor.p5js.org/roxwav/sketches/xgmLrkkp5). 
    * Aditya De -- [presentation](https://docs.google.com/presentation/d/1H3CZiuv09X0zetz3BKfNA_p4CalC0h1gGjidjpT7O6g/edit?usp=sharing)
+   * Liesl Ge -- https://www.notion.so/Midterm-28a49e601a1080468fe5c0ecb1fd80b1?source=copy_link
 
 
 
