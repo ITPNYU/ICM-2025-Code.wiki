@@ -53,6 +53,7 @@
    * Cathy -- [presentation](https://editor.p5js.org/cvd9683-gif/sketches/laNjPxOvW)
    * Brian B -- [presentation](https://www.notion.so/bjb2018/Recursive-Triangle-28ecc69c745e80aaa9b8eaad91ee01e8?source=copy_link)
    * Alyssa--[presentation blog](https://www.notion.so/midterm-28e137cd3718800484d8f513353a65f2?source=copy_link)
+* Kayla -- [presentation](https://editor.p5js.org/roxwav/sketches/xgmLrkkp5)
 
 
 
