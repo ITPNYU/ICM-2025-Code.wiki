@@ -13,7 +13,7 @@ insta: @ColonelPanix
    - [input with callback function](https://editor.p5js.org/icm4.0/sketches/xIyXKHfbl)
 
 #### TEST YOURSELF
-   * 
+ * [Complete worksheet](https://docs.google.com/document/d/1bCLFwhdHi8vnkdAHdnGkSmzgFaCJWhbk/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true) and also [continue to work on last week's worksheet](https://docs.google.com/document/d/1IgsSdqZne2Q_KH95Wsl_DH-kQ_gy8eBC/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true).
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
