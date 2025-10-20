@@ -52,7 +52,7 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 </details>
 
-<details >
+<details open>
 <summary>
 
 ## Week 6 • Oct 14 • More Repetition with Classes
