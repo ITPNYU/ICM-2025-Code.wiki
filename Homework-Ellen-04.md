@@ -468,3 +468,89 @@ suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini, etc.,
     - As much as possible, write out what you plan to say. HINT: write a
         script based on your documentation.
     - Practice and time yourself to prepare.
+
+## Week 7 • Oct 20 • Share Assignments / GenAI Tools
+
+### In class
+
+- Share our homework
+- GenAI tools for coding
+
+### Resources
+
+- [Week 7 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/07_dom.md)
+- Research
+  - [How large language models work, a visual intro to
+    transformers](https://www.youtube.com/watch?v=wjZofJX0v4M) by 3Blue1Brown
+  - [A Survey of Large Language Models](https://arxiv.org/abs/2303.18223) (last
+  revised 11 Mar 2025)
+  - [Large Language Models: A Survey](https://arxiv.org/abs/2402.06196) (last
+    revised 23 Mar 2025)
+- NYU Guides
+  - [Generative AI and Large Language Models
+    (LLM) Guide](https://guides.nyu.edu/chatgpt)
+  - [Machines and Society Guide](https://guides.nyu.edu/data) (Large Language
+    Models and Gen AI for Research and Creative Use)
+  - From the Office of Sustainability
+    - [3 Ways to Reduce Your Environmental Impact While Using
+      AI](https://www.nyu.edu/life/sustainability/resources/ai---sustainability.html)
+    - [AI LLM
+      FAQ](https://www.nyu.edu/life/sustainability/resources/ai---sustainability/ai--specifically-large-language-models--and-sustainability-faq.html)
+      on the energy impact of AI
+- Prompt engineering
+  - OpenAI’s [Prompt Engineering
+    Guide](https://platform.openai.com/docs/guides/prompt-engineering/prompt-engineering)
+  - Google’s [Prompt Engineering for Generative
+    AI](https://developers.google.com/machine-learning/resources/prompt-eng)
+  - Anthropic’s [Claude 4 prompt engineering best practices](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/claude-4-best-practices)
+- [Hard Fork](https://www.nytimes.com/column/hard-fork) (NYTimes podcast): “a
+  show about the future that’s already here. Each week, journalists Kevin Roose
+  and Casey Newton explore and make sense of the latest in the rapidly changing
+  world of tech.”
+
+### Assignment due the night before class
+
+- PRACTICE • Review with the [Week 7
+  Worksheet](https://docs.google.com/document/d/13CWmP0rQkTBO6tzw85isVTWqYcrFaiAZuUv6eNmG9RQ/edit?tab=t.0)
+- CREATE • ITERATION
+  - Think back to a previous open-ended, creative assignment. Is there
+    something you left unfinished? A feature you wanted to include but ran out
+    of time? Or maybe there's a glitch that’s been hard to solve? This week,
+    revisit that assignment and continue to develop it with or without generative AI.
+  - OPTION 1: ITERATION WITH AI
+    - Consider how AI can support the creative process. You might:
+      - Generate new visual ideas or otherwise expand on the concept.
+      - Improve or refine the code, perhaps addressing unresolved issues.
+      - Find ways to enhance user interaction or explore alternative outcomes.
+    - Reflect on how AI helps you iterate (or not). Are the results what you
+      expected, or do they surprise you? How does it shape your creative
+      decisions?
+    - Use the tool(s) of your choice, and document the process. Share both the
+      changes and the insights you gained from collaborating with AI.
+  - OPTION 2: ORGANIC ITERATION
+    - This option focuses on deepening your own creative process and technical
+      skills. You might:
+      - Develop your concept further through methods like sketching,
+        storyboarding, or mind mapping.
+      - Manually debug, refactor, or optimize your code. Focus on understanding
+        and solving a specific technical challenge you previously faced.
+      - Seek out and incorporate feedback from peers or conduct user testing to
+        refine the user experience.
+    - Reflect on your iteration process. What challenges did you
+      encounter and how did you overcome them? How did you push past creative or
+      technical blocks? What specific skills did you have to develop or rely on?
+    - Document your process. Share the specific changes you made, the methods
+      you used, and the insights you gained from this work.
+  - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+- READ / INTERACT
+  - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
+  - Rune Madsen's [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (don't worry about the Rune.js code examples), [accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+- WATCH
+  - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
+  - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects ~17min
+  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40min
+
+***
+Starting Week 8 (Oct 27) we'll use the [ICM-2025-Media Homework Ellen
+Wiki](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04)
