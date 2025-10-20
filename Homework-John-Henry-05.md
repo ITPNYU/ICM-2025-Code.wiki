@@ -52,6 +52,48 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 </details>
 
+<details >
+<summary>
+
+## Week 6 • Oct 14 • More Repetition with Classes
+
+</summary>
+
+### [Week 6 Slides](https://docs.google.com/presentation/d/1wxaCFkDJIMNGZprmN98twwEHKYtkyfMyXHgh1-Hd0sk/edit?slide=id.p#slide=id.p)
+
+### In class:
+
+<!-- - hover over algorithm -->
+<!-- - animation cycle using step and delta -->
+
+- Object-Oriented Programming -- revolution or evolution?
+
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/06_objects.md)
+
+- DOM by example (from Ellen)
+  - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1idLRaYt11Y9hBIZvuVF6e2yyG5rG5Of0PPNshLJ0YZA/edit?tab=t.0)
+
+- CREATE • Arrays and objects allow you to do something new with your programs: keep track
+  of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
+
+  - Consider this a mid-term showcase work. Incorporate all you learned so far about variables, functions, arrays, objects and classes. you can use the object literals or class instances.
+
+  - You will have two weeks to work on this creative assignment. For next week prepare a plan for what you hope to accomplish and be prepared to show work in progress.
+
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+
+- WATCH •
+
+  - [Coding Train Videos 8.1-8.10 - Enter the DOM!](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+  - Focus on DOM basics, videos 8.1 - 8.4 (~40 minute)
+
+</details>
+
 <details>
 <summary>
 
@@ -538,47 +580,5 @@ What could the code look like?
     - about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
 
 - [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
-
-</details>
-
-<details >
-<summary>
-
-## Week 6 • Oct 14 • More Repetition with Classes
-
-</summary>
-
-### [Week 6 Slides](https://docs.google.com/presentation/d/1wxaCFkDJIMNGZprmN98twwEHKYtkyfMyXHgh1-Hd0sk/edit?slide=id.p#slide=id.p)
-
-### In class:
-
-<!-- - hover over algorithm -->
-<!-- - animation cycle using step and delta -->
-
-- Object-Oriented Programming -- revolution or evolution?
-
-- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/06_objects.md)
-
-- DOM by example (from Ellen)
-  - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
-
-### Assignment due the night before our next class:
-
-- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1idLRaYt11Y9hBIZvuVF6e2yyG5rG5Of0PPNshLJ0YZA/edit?tab=t.0)
-
-- CREATE • Arrays and objects allow you to do something new with your programs: keep track
-  of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
-
-  - Consider this a mid-term showcase work. Incorporate all you learned so far about variables, functions, arrays, objects and classes. you can use the object literals or class instances.
-
-  - You will have two weeks to work on this creative assignment. For next week prepare a plan for what you hope to accomplish and be prepared to show work in progress.
-
-  - Be sure to cite the source of any material / code you use.
-  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
-
-- WATCH •
-
-  - [Coding Train Videos 8.1-8.10 - Enter the DOM!](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
-  - Focus on DOM basics, videos 8.1 - 8.4 (~40 minute)
 
 </details>
