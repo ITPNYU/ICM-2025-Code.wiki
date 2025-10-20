@@ -222,7 +222,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 5
@@ -271,7 +271,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 6
@@ -328,3 +328,34 @@ With this in mind:
 
 
 </details>
+
+<details>
+<summary>
+
+# Week 7
+
+</summary>
+
+## Outline
+* Arrays, Objects, and Classes Review
+* Generative AI
+* The DOM
+
+## Links and Resources to Review
+* Review [ICM Week 7 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/07_dom.md)
+   * The weekly ICM notes should be reviewed
+* Videos:
+
+### Slides and Demos
+
+* [Slides](https://docs.google.com/presentation/d/178hQ2by9rFA462L6oRGMBvi9GxwpJDSCm4UYH6luDV0/edit?usp=sharing)  
+* Demos:
+
+## Assignment
+- [ ] Be sure to check your feedback / grades via individually shared docs at this time. 
+- [ ] Write a blog post documenting your artistic process. It is helpful to document as you go! Take screenshots to show your process as your code and sketch evolve.
+    * Include [questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions) that can help me give you feedback on where and what you are confused on.
+
+</details>
+
+Starting Oct 28, we will be using the [ICM-Media](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Sam-07) wiki.
