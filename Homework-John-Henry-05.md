@@ -6,7 +6,7 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 - [Week 4 • Sept 29 • Repetition with Loops](#week-4--sept-29--repetition-with-loops)
 - [Week 5 • Oct 6 • Organization with Functions](#week-5--oct-6--organization-with-functions)
 - [Week 6 • Oct 14 • More Repetition with Classes](#week-6--oct-14--more-repetition-with-classes)
-- Week 7 • Oct 20 • The DOM: HTML and CSS
+- [Week 7 • Oct 20 • The DOM: HTML and CSS](#week-7--oct-20--the-dom)
 
 <details>
 <summary>
@@ -536,5 +536,49 @@ What could the code look like?
 
   - [Coding Train Videos 8.1-8.10 - Enter the DOM!](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
   - Focus on DOM basics, videos 8.1 - 8.4 (~40 minute)
+
+</details>
+
+<details open>
+<summary>
+
+## Week 7 • Oct 20 • The DOM: HTML and CSS
+
+</summary>
+
+### [Week 7 Slides]()
+
+### In class:
+
+- The DOM
+
+### Examples
+
+- [Week 7 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/07_dom.md)
+- [sketches on github](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js/08)
+- [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • Complete previous worksheets
+
+- CREATE • Complete your array of objects two week assignment.
+
+- Optional: EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to your sketch.
+  The DOM elements should control some key aspect of the sketch.
+  See if you can learn something new about your sketch thru interactive controls.
+
+  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+
+- WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 - 11.3
+  - [thecodingtrain createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
+  - [thecodingtrain video-photobooth](https://thecodingtrain.com/tracks/pixels/pixels/video-photobooth)
+  - [thecodingtrain pixel-array](https://thecodingtrain.com/tracks/pixels/more-p5/pixel-array)
+
+## Preview of Media Weeks
+
+- [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2025-Media)
+- [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md)
+- [thecodingtrain pixels](https://thecodingtrain.com/tracks/pixels)
 
 </details>
