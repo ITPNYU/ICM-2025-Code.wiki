@@ -444,7 +444,7 @@ What could the code look like?
 
 </details>
 
-<details open>
+<details >
 <summary>
 
 ## Week 5 • Oct 6 • Organization with Functions
@@ -497,7 +497,7 @@ What could the code look like?
 
 </details>
 
-<details open>
+<details >
 <summary>
 
 ## Week 6 • Oct 14 • More Repetition with Classes
