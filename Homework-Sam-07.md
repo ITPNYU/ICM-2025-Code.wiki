@@ -326,7 +326,6 @@ With this in mind:
     * Include [questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions) that can help me give you feedback on where and what you are confused on.
 
 
-
 </details>
 
 <details open>
@@ -342,6 +341,23 @@ With this in mind:
 * (maybe) The DOM
 
 ## Links and Resources to Review
+* Read:
+    * [A Sea of Data: Apophenia and Pattern (Mis-)Recognition](https://www.e-flux.com/journal/72/60480/a-sea-of-data-apophenia-and-pattern-mis-recognition), Steyerl 2016
+        * [Mean Images](https://youtu.be/LYF891n223w?si=OZL2bHp3g8Voe3FR&t=685), Steyerl talk about the AI Blackbox in 2023
+    * [Chat GPT is a Blurry JPEG of the Web](https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web), Chiang 2023
+    * [GPT is Getting Worse](https://franklantz.substack.com/p/gpt-is-getting-worse), Lantz 2023
+        * He has a good series on AI in Art: [1](https://franklantz.substack.com/p/well-here-we-are), [2](https://franklantz.substack.com/p/unpluggers-deflators-and-mantic-pixel], [3](https://franklantz.substack.com/p/unpluggers-etc-part-2-deflategate], [4](https://franklantz.substack.com/p/unpluggers-deflators-etc-pt-3-why)
+    * [The Age Of Average](https://www.alexmurrell.co.uk/articles/the-age-of-average), Murrell 2023
+* AI Tools: 
+    * [Incident Database](https://incidentdatabase.ai/)
+    * Open Source [AI Tools](https://pharmapsychotic.com/tools.html)
+    * [Tiny Tools: Machine Learning](https://github.com/everestpipkin/tools-list?tab=readme-ov-file#Machine-learning), Everest Pipkin
+        * There is a full site of [tiny tools](https://tinytools.directory/), not exclusively AI
+* AI Artists:
+    * [Holly Herndon](https://herndondryhurst.studio/)
+    * [Sam Rolfes](https://www.instagram.com/sam.rolfes/?hl=en)
+    * [Jon Rafman](https://www.instagram.com/ronjafman/)
+
 
 ### Slides and Demos
 
