@@ -350,6 +350,7 @@ With this in mind:
 
 ## Assignment
 - [ ] Be sure to check your feedback / grades via individually shared docs at this time. 
+- [ ] [Book office hours](https://calendly.com/samanthaheckle/30min) if you have any questions about the material so far. 
 - [ ] Review [ICM Week 7 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/07_dom.md)
 
 </details>
