@@ -346,7 +346,7 @@ With this in mind:
         * [Mean Images](https://youtu.be/LYF891n223w?si=OZL2bHp3g8Voe3FR&t=685), Steyerl talk about the AI Blackbox in 2023
     * [Chat GPT is a Blurry JPEG of the Web](https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web), Chiang 2023
     * [GPT is Getting Worse](https://franklantz.substack.com/p/gpt-is-getting-worse), Lantz 2023
-        * He has a good series on AI in Art: [1](https://franklantz.substack.com/p/well-here-we-are), [2](https://franklantz.substack.com/p/unpluggers-deflators-and-mantic-pixel], [3](https://franklantz.substack.com/p/unpluggers-etc-part-2-deflategate], [4](https://franklantz.substack.com/p/unpluggers-deflators-etc-pt-3-why)
+        * He has a good series on AI in Art: [1](https://franklantz.substack.com/p/well-here-we-are), [2](https://franklantz.substack.com/p/unpluggers-deflators-and-mantic-pixel), [3](https://franklantz.substack.com/p/unpluggers-etc-part-2-deflategate], [4](https://franklantz.substack.com/p/unpluggers-deflators-etc-pt-3-why)
     * [The Age Of Average](https://www.alexmurrell.co.uk/articles/the-age-of-average), Murrell 2023
 * AI Tools: 
     * [Incident Database](https://incidentdatabase.ai/)
