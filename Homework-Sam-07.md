@@ -365,6 +365,9 @@ With this in mind:
 * Demos:
 
 ## Assignment
+- [ ] Pick a reading from the slides or from the links (above) and write a response in your blog. 
+    * Write about how you currently use AI, and strategies you might have taken away from this class. 
+    * Think about ways you use AI and how it might be incorporated in your artistic practice in the future.  
 - [ ] Be sure to check your feedback / grades via individually shared docs at this time. 
 - [ ] [Book office hours](https://calendly.com/samanthaheckle/30min) if you have any questions about the material so far. 
 - [ ] Review [ICM Week 7 Notes](https://github.com/ITPNYU/ICM-2025-Code/blob/main/weeks/07_dom.md)
