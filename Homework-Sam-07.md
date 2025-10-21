@@ -327,9 +327,9 @@ With this in mind:
 
 
 
-</details open>
+</details>
 
-<details>
+<details open>
 <summary>
 
 # Week 7
