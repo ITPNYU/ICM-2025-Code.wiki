@@ -348,6 +348,7 @@ With this in mind:
     * [GPT is Getting Worse](https://franklantz.substack.com/p/gpt-is-getting-worse), Lantz 2023
         * He has a good series on AI in Art: [1](https://franklantz.substack.com/p/well-here-we-are), [2](https://franklantz.substack.com/p/unpluggers-deflators-and-mantic-pixel), [3](https://franklantz.substack.com/p/unpluggers-etc-part-2-deflategate), [4](https://franklantz.substack.com/p/unpluggers-deflators-etc-pt-3-why)
     * [The Age Of Average](https://www.alexmurrell.co.uk/articles/the-age-of-average), Murrell 2023
+    * [Trapped in a GPT Spiral](https://www.nytimes.com/2025/09/16/podcasts/the-daily/chatgpt-ai-delusions.html)
 * AI Tools: 
     * [Incident Database](https://incidentdatabase.ai/)
     * Open Source [AI Tools](https://pharmapsychotic.com/tools.html)
@@ -357,12 +358,21 @@ With this in mind:
     * [Holly Herndon](https://herndondryhurst.studio/)
     * [Sam Rolfes](https://www.instagram.com/sam.rolfes/?hl=en)
     * [Jon Rafman](https://www.instagram.com/ronjafman/)
-
+* Other links we talked about:
+    * [I Am Not A Robot](https://neal.fun/not-a-robot/)
+    * JavaScript Style Guides: [MDN Docs](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Code_style_guide/JavaScript), [Node.js](https://github.com/felixge/node-style-guide)
+    * [Array Functions in JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
 ### Slides and Demos
 
 * [Slides](https://docs.google.com/presentation/d/1T94lFO5Wt09gWnSYghcuTo7zr_SbzWEFabOC0D4jVEs/edit?usp=sharing)  
 * Demos:
+    * [object review](https://editor.p5js.org/samheckle/sketches/hHi3SdE4d)
+        * reviewing `{}` 
+    * [objects vs. classes](https://editor.p5js.org/samheckle/sketches/uDYr5ZDo-)
+        * classes are templates of objects, if you find you are often duplicating objects = make a class
+        * `this` only exists inside of class `{}`
+    * [arrays of objects and collision detection](https://editor.p5js.org/samheckle/sketches/YoIkNKzUB)
 
 ## Assignment
 - [ ] Pick a reading from the slides or from the links (above) and write a response in your blog. 
