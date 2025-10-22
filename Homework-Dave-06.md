@@ -4,8 +4,8 @@ insta: @ColonelPanix
 [office hours:tues](https://calendar.app.google/2nAff3QxJkH5og1D9)
 
 ## Week 8 through 15 will move to ICM Media Github
-- (ICM Media GitHub)[https://github.com/ITPNYU/ICM-2025-Media]
-- (Dave's ICM Media Homework)[https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Dave-06]
+- [ICM Media GitHub](https://github.com/ITPNYU/ICM-2025-Media)
+- [Dave's ICM Media Homework](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Dave-06)
 
 ## Week 7 - Due Oct 21
 ### RESOURCES FROM CLASS
