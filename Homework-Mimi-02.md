@@ -14,6 +14,7 @@
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   Betty: After watching coding train 8.6 I tried to do the worksheet but after opening the devtools I can't even find which line is which   element of the NYT homepage so I gave up
 
 #### Questions ([example questions](Example-Questions))
 
