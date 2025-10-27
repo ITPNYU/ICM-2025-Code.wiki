@@ -152,8 +152,8 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
   <!-- - [Coding Train Video 11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
     on capturing your webcam ~10min -->
   - [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
-    on video photo booths, pixel mirrors, painting with pixels, and slit-scan
-    video ~1hr 20min
+    (OPTIONAL) on video photo booths, pixel mirrors, painting with pixels,
+    and slit-scan video
   - Video with machine learning pose estimation
     - Technical context: [A visual and intuitive understanding of deep learning from Octavio
       Good](https://www.youtube.com/watch?v=Oqm9vsf_hvU) (0:00 - 9:40) ~10min
