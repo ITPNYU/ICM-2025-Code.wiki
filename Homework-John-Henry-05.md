@@ -7,7 +7,7 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 - [Week 5 • Oct 6 • Organization with Functions](#week-5--oct-6--organization-with-functions)
 - [Week 6 • Oct 14 • More Repetition with Classes](#week-6--oct-14--more-repetition-with-classes)
 - [Week 7 • Oct 20 • The DOM: HTML and CSS](#week-7--oct-20--the-dom)
-- [Week 8 • Oct 27 • Pixels: Pixels as Data](#)
+- [Week 8 • Oct 27 • Pixels: Pixels as Data](#week-8--oct-27--pixels-pixels-as-data)
 <!-- - [Week 9 Video](#week-9-video)
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
