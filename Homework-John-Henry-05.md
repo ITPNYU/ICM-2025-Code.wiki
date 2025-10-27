@@ -22,6 +22,8 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
 
 </summary>
 
+### [Week 8 Slides](https://docs.google.com/presentation/d/1bUM7jSSBGwehwvlDCEeb8rs59ThoAJLzLC5t7zDNZyE/edit?slide=id.p#slide=id.p)
+
 - [Week 8 sketches for codingtrain videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 - [thank you Ellen](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-8--oct-27--images-pixels-color)
 
