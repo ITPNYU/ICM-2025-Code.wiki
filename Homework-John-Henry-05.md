@@ -149,8 +149,11 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
   - [Working with video](https://creative-coding.decontextualize.com/video/)
     tutorial by Allison Parrish
 - WATCH
-  - [Coding Train Video 11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
-    on capturing your webcam ~10min
+  <!-- - [Coding Train Video 11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+    on capturing your webcam ~10min -->
+  - [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
+    on video photo booths, pixel mirrors, painting with pixels, and slit-scan
+    video ~1hr 20min
   - Video with machine learning pose estimation
     - Technical context: [A visual and intuitive understanding of deep learning from Octavio
       Good](https://www.youtube.com/watch?v=Oqm9vsf_hvU) (0:00 - 9:40) ~10min
@@ -161,9 +164,6 @@ ICM Section 05 • Monday 12:10PM - 2:40PM EST in Room 408
       - [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~22min
       - [Hand Pose Detection with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/hand-pose) ~16min
       <!-- - [Hand Pose Detection with ml5.js](https://www.youtube.com/watch?v=vfNHdVbE-l4) ~16min -->
-  - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
-    on video photo booths, pixel mirrors, painting with pixels, and slit-scan
-    video ~1hr 20min
 
 </details>
 
