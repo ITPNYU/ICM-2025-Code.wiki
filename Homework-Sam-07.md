@@ -8,6 +8,10 @@
 | | [Coding Lab](https://codinglab.itp.io/) |
 | | ICM Help Sessions Tuesdays 3-4PM (Room 426) |
 
+## Previous Wiki
+
+[ICM Code](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-Sam-07)
+
 ## Homework Submission
 Homework is due at the start of class time.
 * Submit homework [here](https://forms.gle/dj6errUB2sdpnda86)  
