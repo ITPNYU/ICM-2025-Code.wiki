@@ -68,7 +68,7 @@
 * Noora -- [Chaotic Breathing](https://editor.p5js.org/noora0816/sketches/jRJSmp2NY), [blog](https://www.notion.so/WEEK06-287400f5c18680579797d7f89ef387a9?source=copy_link#28d400f5c1868026971fc8b283bcd482)
 * Kassia -- [Bubble Bath](https://editor.p5js.org/KassiaKang/sketches/JfiIOZOi-)
 * Richard -- [Worst Dream Ever](https://editor.p5js.org/ludwig.peking/sketches/_h9U-w-bL)
-* Minglu -- [Midterm -kitty pong ver.2](https://editor.p5js.org/mz4281/sketches/RPMIAnTfU)
+* Minglu -- [Save Hearts, She Loves U](https://editor.p5js.org/mz4281/full/MiO8kR5Mx),[blog](https://www.notion.so/06-Save-Hearts-She-loves-U-2852233dd55a805e9539c55515fb3d27)
 * Kurt -- [Fighting Alien](https://editor.p5js.org/kurtqian2002/sketches/T4sR6ZhEG)
 
 
