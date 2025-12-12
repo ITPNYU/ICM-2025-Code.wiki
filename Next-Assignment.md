@@ -40,7 +40,8 @@
    * Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List) you will use. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
       * Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
       * Use techniques from class to help us understand how it works. Comment code in and out. Change numbers around. console.log values.
-      * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
+      * Prepare diagrams to help get your point across!
+      * You can refer to notes, but they must be handwritten on paper.
    * OPTIONS FOR WHAT TO DO:
       * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
          * Add descriptive comments.
