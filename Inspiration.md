@@ -132,7 +132,7 @@
 
 ### Text / Typography
 * [Sosolimited](https://www.sosolimited.com/work/reconstitution-2008)
-* [Office for Creative Research](http://o-c-r.org/), [And That's the Way It Is](https://vimeo.com/51650488), [Shakespeare Machine](https://vimeo.com/55963191)
+* [Office for Creative Research](https://o-c-r.github.io/), [And That's the Way It Is](https://vimeo.com/51650488), [Shakespeare Machine](https://vimeo.com/55963191)
 * [The Oblique Strategies](http://www.rtqe.net/ObliqueStrategies/OSintro.html)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
 * [Font Walk](http://www.fontwalk.de/03/)
